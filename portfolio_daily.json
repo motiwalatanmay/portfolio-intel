@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-12-13 14:16:40 IST",
-  "window_start_ist": "2026-12-06 14:16:40 IST",
+  "generated_at_ist": "2026-12-14 14:33:25 IST",
+  "window_start_ist": "2026-12-07 14:33:25 IST",
   "window_days": 7,
   "ticker_count": 30,
   "tickers": {
@@ -10,11 +10,11 @@
       "name": "Bajaj Finance",
       "price": {
         "status": "ok",
-        "close": 1096.0,
-        "day_change_pct": 2.11,
-        "week_change_pct": 1.48,
-        "volume": 5974095,
-        "as_of": "2026-12-11"
+        "close": 1097.7,
+        "day_change_pct": 0.16,
+        "week_change_pct": 0.89,
+        "volume": 4868008,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
@@ -24,6 +24,38 @@
           "tier": "B",
           "published": "2026-12-10 03:52 IST",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUGs3RzYzb0taWmQ1RmE1TDM0dm9GU21QRlMwcWJnLU9keUFmSjBHVlU2Q08yVGxNZVpvRXpaSF9uVV8tN1ZxN01hYkk0aWpXVEVhb1hXejE0YXNUNEV4Y0NKXzVfeEwwOXlCdjAyVlFoWFMzNVhFRy1JSkFPMW41WFY1SlRiT2JhcVRKb1FlSkpRRUF1RWhtSjFhTHBuSXpDajdaY1FPdVFoZXFlZTJYMW5Jejh1ckE2QXBmMG1zUnA1a2cxWGVpalo2ckFmZEhPYlZQRWdsTnBUYmhpYVlBamx2LWZBQU1R0gHuAUFVX3lxTE9ab2ZjeGVOLUkzLVJOazc5LVNjdm9YMEFfU0JWT3MzQW1GUEVSaFRhcTZjVHMtcjljVnFrd3dmeDVLMzRCQko2a21ucXBEX0lBcVZlOWFjanRwa3JfcXZmNzNmaEk2QlVOXzB1NmQ1UElwMUZUTV9hQXNvM0ZkMVFodkdla3JGWjRqVkFfdE1UYUdpZzQyX1pUZnF0MGV6aDV1aXRENVZ6WnRRSlJ6bTQ2bkt3TnVDaV8zYVA3UHVYeHJYWEgzQTJWUXBQa204bjRPYkxpXzZLQ2dBTVJUVnJFRkZkTHQ0bFdJT3d4OEE?oc=5"
+        },
+        {
+          "title": "Shriram Finance and Bajaj Finance up FD rates - BusinessLine",
+          "source": "BusinessLine",
+          "source_url": "https://www.thehindubusinessline.com",
+          "tier": "B",
+          "published": "2026-12-13 20:47 IST",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc3ZqWmxTUm1VSlBLcElwS25MbFNTN2oxdDlfbTNDWlBYcUJ1OG8zUEM5aVF1TmgyM1p0aFFLdDUyVUlodkNXc2NaemhFRlg3clhkV0tZTWNmc3JlcjhqZU54RTlYSUN4ekZRSkZoTnlJNk5NUEpzcTd4djVnVi1WaE5rX29Qa01yTlNxY2w5Mk9NSXIzS2NMUlk1X096eXd6RGh0MzBtYUJJSVMyRjB6Ujl2bHZJUzM2Wk5XMNIBwwFBVV95cUxOMDlkV2lGbmwxQmVDLXN1azluYUhxd2dYMEdoTGUtUnRWcl9vX1JLNmlDVVRfWm5Xc1MyMWx4YURvZE1QZnRYWS1fcGtxTndpLXpRc3NoUXRGaUpvS2lGaTlYUTU2ZVpQeXR2cjAyaktib1Fway12WFdFNXFyaEFZYkY2S0s0VXhuRGtCSEFTa25nNGwxSG4zcTd1Z2Y4eURrODREQzZvWVJmWU9jZ2hFWDJGMWUzVUpQdlVCdUlRNFVzRk0?oc=5"
+        },
+        {
+          "title": "Bajaj Finance offers up to 8.60% on renewed fixed deposits for seniors - Business Standard",
+          "source": "Business Standard",
+          "source_url": "https://www.business-standard.com",
+          "tier": "B",
+          "published": "2026-12-12 14:12 IST",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTUtWT0pNQnp1LTlPaWpWVms2MDRDck5Db0x1UlZ6SkprTGhSbVN1bzczTWh4UmJNbVJuRS12ZVFSRXAyWXFNdDV2MEFiUGdneHhFS21YOFpTa2k5anpneXhTN2VmMy1mMHJfeDVleEk0X0R0aFNRZElyQ1RnRG1CVC1WaGxrSVZ0eDhzRmpqYmU4amE2emJHZkJwV3RfNkN1VjhtSVR3TVFJeVd6MVRGOWxTQmdRWnZNd19qQzREN1pVTU9jdC1OWGttWXVLTTdvU2RyTUpHR3BaUnl5ZTNOU0gwUm5qMXhnQmFicDZkYlDSAfYBQVVfeXFMT3JhemVaSmY4ZGxONS1QVW10UzdnN0Z0QVJTd29FQzdlaWotMjcxLXRUNTNhOWZMMmpmakxha0VHdkFMTXl0b1hqTWEyanNzZ095cFZoT21heDNtQ0J1bmdZMExwMGUtbWxxWUM0SVRXclp3S3hxaGFaZVh3X3pwWDkwdDlvVUdDZFRNWUwtVWEwWjJ2OEl6ZVZocW1LZkxOVmg1UnhoYWNiTDZlcml5bmlvbUV2WTNBWl9ibWh4dG8wY0pqZHowa3JtcERfd3FnNlJMT3I5NFE4cllHUjEyR1Myb3V5MXczT3lCR2VXdVlnYUtHWWdn?oc=5"
+        },
+        {
+          "title": "Bajaj Finance Ltd. Share Price Today - Bajaj Finance Ltd. Stock Price Live NSE/BSE - CNBC TV18",
+          "source": "CNBC TV18",
+          "source_url": "https://www.cnbctv18.com",
+          "tier": "B",
+          "published": "2026-12-11 15:50 IST",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNODU5Y2xkN1gxcTZKUkw3RUVvVzFwQlFXcHBKZmlUa2lSbmpfVnlkc0JEWHZGdWZJX3hYdy1TRllhQXRCdVJBTTctUmYzV1lQRm4wSnEzdUhjbkl5dzRyRGVpRmt5ZlljY05DenZzdnJ3X2d1M2Z6MXZsOTJzVU83cnNn?oc=5"
+        },
+        {
+          "title": "Why Bajaj Finance's ambitious roadmap has left investors cautious - Livemint",
+          "source": "Livemint",
+          "source_url": "https://www.livemint.com",
+          "tier": "B",
+          "published": "2026-12-09 12:55 IST",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQajBidWNmWl9TendfbjlGZ3U3WC1wbkxLajJVeWNwLUpKUDRvcHFxU2xxcGxmaGF6X0lmTGZVM1FlSlZWUDVLZ0dhZUl4bDZfQXBRdTBGaGJxeDBaUDlMLXRkZGhxWUZwZ01mTS1uT1kxd01FMWM0WlU2R2kzNXI0eWE5MmJWZGdfZ3N1dGpDTExrTkZYbVE0eEx3c2dWYUVULTZydkN2Mk02UmFLTmpSQ0JaRTY0WXJKZ21NRzlOTDJucFEzU3fSAcsBQVVfeXFMUFNvOHUtZ3JQRXR1LUJrYnNYcEtlVlp4OG0xM045SHFuNm1QcjVGakNTbDluQllPdUQwNThZT2FNWHBZYlVBUml4MkJ3RTd4U1BuVUxIcTRwZ2V6NG8ySlVYVUlaMUltUnJTM25KWm9pZmsxSFZDUGhCT1RrR2RZWEZYS3dybkhQcS1Dd0xhYmtHSXEtRURTRGd1MWhKbVNTbG1hSmJLSmtEN2dacEh2SXNuVER6NmVLTWRXVGNvNW5jNUxKXzRBaF9UTDg?oc=5"
         },
         {
           "title": "Bajaj Finance raises FY27 AUM growth guidance to 26-28% on rising demand - Business Standard",
@@ -42,28 +74,20 @@
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMFVkV3JaTDNtQXpGQ3o1VTNNQ1lGM04taDRKa1cya0RGX1RseGhXeHkxdnA1bDdSOFl3aEk1WHBNcFdOenhLODJoRkFuR1piSUxfcUpaRlJYUldMbmttQ1ZjcUt0VTlSODV4VlBtOUl0VzZqb2RDMEp2aUoyNXMxY0diQXNfV0VHWUhVZ25lbGFLY2NDQkNUWHE0U2xIY1dDYW9ZOWYtTEhtUktZaVNyQ1hnYmUxcGhKNmowOW9wbkNnb09hbWY3VTdLZ1pmSkVVUlh5ZE9XUEtYWGpSRi1INGt6XzMtcmlsZ3k4V9IB8gFBVV95cUxOTzBoR0wtUWc3cmNMLWZOSG9QOVVsLUl6NjVjRFdaNFhhbzFYQndZQmRkdjNZSGxmTDlhdFg4VkVESFR3dmdCamxtSm1uTG5hN3IyUXoybTZuY2YwVDFXU3VQUXc2c2t5N1h0UFVUdUJpY2ZGOUxmYmF6UElSTXBZYm5ZZFpqZHFPOTZWYW1FMG9pbHlfY2F4aVU1akxNQTFSbnpQS1Fub0NvOG1mR1N5akpQMXBzc1g2SFpYZFBRVTBzU19ONm02YkJkanBMbGpRZ19lZ1BJYUk0cDRLeVZNQ0pNM1BlRkwyNUJJYzNZYnVyZw?oc=5"
         },
         {
-          "title": "Bajaj Finance, Bajaj Finserv Shares: Motilal Oswal Reiterates Bullish View; Check Upside Potential - NDTV Profit",
-          "source": "NDTV Profit",
-          "source_url": "https://www.ndtvprofit.com",
+          "title": "Bajaj Finance raises fixed deposit rates by up to 35 bps, senior citizens can earn 8.60% - CNBC TV18",
+          "source": "CNBC TV18",
+          "source_url": "https://www.cnbctv18.com",
           "tier": "B",
-          "published": "2026-12-08 09:20 IST",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeV9Cb2ZxWnpwYmQyMmhjeFNhbkVwaWt5UUk1M3pJWGZkbWxqR2hyS3FZZEtXbFl1U2dFWlc1Z3hQamRzaWN0Qk8xeUEtMHVQVVFlbmtjckw3MFJBTngtNzB0d3JtT3NfUDBzWlN6UG9TeGVBRW1wc1daczR5cng0MFNwbmtHYmltczgwNnAwMktoeXZ1akhwcG9BVEtaZHhfR3pfcUNEQm14VUlfbElIUVF0TzNjMFR5aC1BM1U3MmkyT3VPbGNCWVRndTEtN285aXNQeUJR?oc=5"
+          "published": "2026-12-12 14:42 IST",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPd082MWRvUU5ZWjcwOUNLLWlOZjAxd19BZmVZQjZKemNDNHBTNFlxM0d0TDFxNl95ZHdQTzg0MmpoUFpTbVdqMkRkWkx0aXc5ajZZeGVHaEhoMzRpaFJmeFYyc3RsTXBBMU5VMWt4SUtUdHl4dkQ0RHZZeklNdWJCeUl0R0E5YXV1VDFiX1FTZjlOaDJUdE1SVVZHQWxBaHdJS0JkZmlOV0RIZ1A3VE5kd2E0TDB5Z0FXeWpseVQxc2RITk14c1R1b1dPYnkyX3RiUHBfLU50cUk2VXMyVjAwa2w3U2FKVVgzT0JVcDRkTzJwUdIB9wFBVV95cUxObzFURUppXzdyOVlMT1VqMmtCQWFYNG11OHNrNEpqWGRIMjRjRm5xVXhjeU1zckxTTWNXTXhLeE9zUDRVUEdXNkplakVZZjhOcXpPQjN3M2UzLURnRG45c1BaN2RyWmZkVVVLeEdjRE01UHNlQWRSZktKdmVQT2cyOGxmUlNzV3g5dkVUOThFUFRjXzQza2UxTGxGTk56dGVoSGNCT3hPMVIzY2ZwSjRXNGR3Q3htWk1oT0hvdmpGa3VJR3AxNG5EU3NQNVJaQ1VlcHMwaGI4UGh0bkNWMFFlRWZ6S1RMNVZPTGhpUk9CbXN1SlBMTEZn?oc=5"
         },
         {
-          "title": "Bajaj Finance offers up to 8.60% on renewed fixed deposits for seniors - Business Standard",
+          "title": "Bajaj Finance, Shriram Finance raise FD rates by up to 40 basis points - Business Standard",
           "source": "Business Standard",
           "source_url": "https://www.business-standard.com",
           "tier": "B",
-          "published": "2026-12-12 14:12 IST",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTUtWT0pNQnp1LTlPaWpWVms2MDRDck5Db0x1UlZ6SkprTGhSbVN1bzczTWh4UmJNbVJuRS12ZVFSRXAyWXFNdDV2MEFiUGdneHhFS21YOFpTa2k5anpneXhTN2VmMy1mMHJfeDVleEk0X0R0aFNRZElyQ1RnRG1CVC1WaGxrSVZ0eDhzRmpqYmU4amE2emJHZkJwV3RfNkN1VjhtSVR3TVFJeVd6MVRGOWxTQmdRWnZNd19qQzREN1pVTU9jdC1OWGttWXVLTTdvU2RyTUpHR3BaUnl5ZTNOU0gwUm5qMXhnQmFicDZkYlDSAfYBQVVfeXFMT3JhemVaSmY4ZGxONS1QVW10UzdnN0Z0QVJTd29FQzdlaWotMjcxLXRUNTNhOWZMMmpmakxha0VHdkFMTXl0b1hqTWEyanNzZ095cFZoT21heDNtQ0J1bmdZMExwMGUtbWxxWUM0SVRXclp3S3hxaGFaZVh3X3pwWDkwdDlvVUdDZFRNWUwtVWEwWjJ2OEl6ZVZocW1LZkxOVmg1UnhoYWNiTDZlcml5bmlvbUV2WTNBWl9ibWh4dG8wY0pqZHowa3JtcERfd3FnNlJMT3I5NFE4cllHUjEyR1Myb3V5MXczT3lCR2VXdVlnYUtHWWdn?oc=5"
-        },
-        {
-          "title": "Bajaj Finance Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-          "source": "NDTV Profit",
-          "source_url": "https://www.ndtvprofit.com",
-          "tier": "B",
-          "published": "2026-12-10 13:30 IST",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQX0VCVFgxTDV6d2Z4NWFIWUtZRlRmQTZHN0ZRZjg5bVczTlN4R1VlaUtIcWZoV1RPaG4weEZVcXhNeWFaTFR0Q1dsLTZtdmRLSzM4OHF3eVdHRDd5U0RXbTZCMDV3N2NwdkExVXlpRGtaQko2ZWcwVXNB?oc=5"
+          "published": "2026-12-13 20:56 IST",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRDJGM2FWb1NCSDk4X0o0RXNZRGZOQkpCYzByUDE4X2E0MTF5cEh0LTJtNFJQZUtNQ3ZCXzFpa2kyS0dBZjFPNFg0SWhnUGpLZjUwX2xaUkJ5Z0FlcEhHUE1QeU5DazRsaXh2OVRLVWpJYS1Xd1Q1N0g4aHdYNmNSTnZOSUE2ZEJTNVl2YjVLVGJmUGhpWTg1MVk2aUk5N3ppZko0bUR2THRQbkxwU2xPN3p3VlduQjVEbjF4VzNkZlNmdDY1RnF3bFg5RWRPYTlPalHSAdcBQVVfeXFMUFVCMHZxbEVLa24xT2d0Wl8ydmpQSjNPU29ldXpKQ1pRVWdzdWszSGEyZEpORkNSdHNNeGhlelhfblNlcXRGTEQwRkY5eC1aNUFfQXI1TWQ2d2tLMk5WUkswTXZIMEhqWGVlQzlNMlNRbndUU2hhWHpYQVdNYmM0bjFjM1psYzFTcGVoUWlYZ3c5OTVpdzdJZzdsMGt3WFcwNUNXb1ZDd0Q0aW5YWF9ESXRjSU96bmJtY1JyY0R6aGluejhraFk4Q0VMOFBIaW1WVXhpR3lXOTg?oc=5"
         },
         {
           "title": "Bajaj Finance raises FD rates by up to 35 bps, senior citizens get 8.5% - Business Standard",
@@ -74,12 +98,12 @@
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWFZyQ2xtbnBubUNqMFNlZjMwSHlfSEFYY050cWhLcnRfeDFNQjdUN1RDa0dCLVRySGtEck5Ca1RrUTUzM3VRV2R0NGFHcDZDSUJ3dkkxdHJJX3V0cWRBZDdONi1ScjdrR3pqbTNuYjR1T1F0UzZSSDN5eTlpQ1BHSXJLVF9lam02Z19td19sSk51aVdUQkNuT29aSTB4d09udXdXZVhPbnNOclltOE1IUWpMS3MySE1DRXNha0RvRjgwaVVwTks0NkNJR2x4aGdpMWVXNlFfZGJ3OVNTNURsNnFn0gHnAUFVX3lxTE5KWjRRSlNWZWt1M2lXRU4wN1JNVVlvTWdNNXRJUjdXWF90UHMxVFZLZG9CUnN4VEhsR0xFOXFLMm5XZVpabjNpUW9yV2l5dkktOVcwWkt4N0FFZ1VCS2JpVlBlRVRXdk0wUFFEOW1zQ0dHRmZHNXBpMjh4RjBvdzdrTFNzZ0NYanJzYlpvcWV2WTA4MVMyOWVyVmRNQ1ExZTlIMmlQNEJsR0IzREZkZEwzWmVpX0toaWVvY0x2S1VkWmlvTWZEMzlpejFFVFoxeUFmRU5tcWxjeXVSOUlZSWtxMEd2Wmd3NA?oc=5"
         },
         {
-          "title": "Stock Picks Today: Bajaj Finance, Fortis Healthcare, Tech Mahindra, Bharat Forge And More On Brokerages' Radar - NDTV Profit",
-          "source": "NDTV Profit",
-          "source_url": "https://www.ndtvprofit.com",
+          "title": "Bajaj Finance has a strong market position, comfortable capital level & adequate liquidity: S&P Global Ratin.. - bfsi.economictimes.indiatimes.com",
+          "source": "bfsi.economictimes.indiatimes.com",
+          "source_url": "https://bfsi.economictimes.indiatimes.com",
           "tier": "B",
-          "published": "2026-12-08 06:38 IST",
-          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQcVJpc3ZTZXJXZGJ6dEd2UkJnRUE1ZFhkb1BvYk9MUE9mdW9xOFlIQUxLT2Y3QnFBanRIN0VsR3BSQmt1NElMTnRRLUtfMkV1a1NtR29LQkVtTHRDWENkZzV3LUh5cTlvVVNFMlhVV3gwMExUTnRrYVZSZUh2X183UEFqa2ZxalpieTZfVzkweHBmdUF4YXY0UnVvRDBaNEdyb2UyWlZNeVJHbmgzY09UNk1oNjlLa2VFdUlZZnVXR1UzaEhSRXZYUC1UYk53TzhTT2dlUFZKQmh3MEw2V0dSdUNqbVdiS3ZORk1LLTk0ZEJYN25zNVhWTmtZOEFXb1dQQUtfNWF3NldBanBpbWV3MFZEUjBSLVVUMUdHQnBTd9IBpwJBVV95cUxPQ2lNdDgxZFBjLURjVFhzdHNNbHlMTmpsbER5STh4RDRlOC1rOVVBb2pGRnJZaWxjbEZRUFZ3WWRYMUpnRXpfVEQwYnVsdmlFNjF2MlVwcVBHb2RpSXpqelNqM0t6VFRoUVYtaU1GdmFNRldhSlVLWldkU0gtMkI4Z21FakItVXN3ckRwSllMNHliVEw3cmRjMVdZaUVPZHZpMFB6TFB6TXlyMV9Sc0ljX283RGFFXzdtWGFVQ3pyWFFhdHFRakxqZkxGSFdXeGptMWlVLWluMTh3bFUxX3NNdTBPblpFNDFwN1hlWDI3RHk0R3V3emo5Q1dCT3NoXzlvYTdUMmRSU0xDSk5ndi11SjduNmpRUzdrYnZBMDlNek9yemFTX05J?oc=5"
+          "published": "2026-12-12 04:40 IST",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQeTdDM1hrXzl0YTROWDJ5d1RyS0Y5WGl4cTdtaFU5NHFzc2VJazlwc2JRcjRPdVF2UV9GbmJVaHNDc1FYUHJSOEI3OHBhNnd2RW1jRldySFpCV1Bqak5yTjk4N2lmZjJMWjRiWHlzNFlEeXI1UmZKbUc3bW13MURxWm9ZOGptWTIzd2J4VkVuSy1VVV9DcURxazJock80ZnZUTzFuVUNzX2RDeUhES0lyZHpDWG9rd1N4cGFrYlhOYzc4aVZXbUxmSkRpZHVtdVJlOVppQ0FCcXo1NXUtWmV5N2hCQ3NHUUVzSzlEYVlJY0ZJVnPSAfgBQVVfeXFMTUl1R3Jnbjl3NzYxbi1nb2lQVjdiV3lxV3NINzJsZ3dFTTdRenVvQTFsTEJUNnZoejVXOU02a09lclluMTQ1TDlXMS1wdm9SNDRtOG5QRDR1eXdYVGU3TFpIVjdXTHFudFRmUG1tdnRBWFhzSTB6N25jZVBsWWZNS3REeHh6ZzJLT1F3MUdSN0lQYkE4SHYzVmlKSEhJOFRNUlQzanFlSDRId1A5MmNXVVdEcW0tWW9GMlZCOEItQ1FrbzN5d0M1LWY1RXUwNXFGTUZCNG02eWd0NlE3Q1V0cWh2T1dBX1FpYjlJeFpVVjVNZGs1dFFhUXQ?oc=5"
         },
         {
           "title": "Bajaj Finance targets AI-native operating model by FY29, aims to double employee productivity - Moneycontrol.com",
@@ -90,49 +114,25 @@
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRHE1Z2NwM3JLLVVKZ0s4TThncWhpUk53SlRVQ3h6czBBNHZEMEJXaUtaei1KdU5jYXp6VFJNN2VUOUdZaTFuY1E3bWpOTXBZMmJGcURCNDJNRFRYQzRRd0o4d29PVDhnZ2otdTg4dUpKOHB4RkY0d0dTSWIycUdlMkFlUXBiem90dWYwNTNyUjBpVVBzd1JBV192X1I4ZkttdFRSY0htQ0lUSFhybVNQM3pmaG9QMkxyMXBSTEJZMk9LaHZyMUM0VWwzM19vM0RCb0FJNW82UVozbzEtRklIRTJiQXQ2WXpORVZz0gHwAUFVX3lxTE0wV2g3OTE0RFhvV180eVZZRXZWb2wxRzBuYnJfUjU4QXVMNExNZENVTl9ESlZZdTBMTVExWDd0OEx4cmZ0cWFteTBPWWtYeEpDYVY3SXRkTnhMaVdDb3BsbGR0TzlRYWhqT3lHU2pCQzR4NFJSTkpwemtrRzRRTlNfTWNVcEctS3BSWG9Sc1ZtN01vM056WUdBWXdrNUI5QzNuVkJ0V0tBRHhjWEp5ZnllMGY1bTRsVm5tT05ma19vLUFhai1UWWFKLVhWcmFWN01ieDFlMmpaN05NZGpUa0FLZmY1Q2NpWGM5OWw1WHJkVQ?oc=5"
         },
         {
-          "title": "Bajaj Finance raises FY27 AUM growth guidance to 28% on stronger customer base - Moneycontrol.com",
-          "source": "Moneycontrol.com",
-          "source_url": "https://www.moneycontrol.com",
+          "title": "Bajaj Finance raises FY27 growth outlook, targets ₹16 trillion AUM by FY31 - Livemint",
+          "source": "Livemint",
+          "source_url": "https://www.livemint.com",
           "tier": "B",
-          "published": "2026-12-08 12:11 IST",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObkJNMmZ0UnV2VTJINVo0U3M0Ui1Sa0pacEpERHg1b1ZmdjZlXzJzcEVYTlQ3YTRpdG43Q1FRaVFhUmI1ZVdtN0dEZkNfWjFPMnl4Z0dObXktLWhKMk5SZU1uT0xqV25nRGxBQm04NkxpS1hJM0JoaXByWGlJNlBlcWlBeUdDQjdES0Rjd3hnQWI4N3NaSi1KQ01TREQ2SWhTSXF0UzI5U1BSY3U1RXNEbmd3dDl3YVJOZEFEcjJGVmwyMkdyV0lISTlsaUpjVlRwQllTakdXTdIB3AFBVV95cUxOYVJYQkZ3blhWdU9vYjcwRnRZRm9ieEdNZ201ZFRSODQ0RkplN0hMTElpcXVJUnpPd09ZWnY4a25BUGZTa1dZM09uQnA2YmxkQ1c3QUV5dXRmZnB5VG03M1RVbGJ6d0gxQks4UlZxb1loeHlFM3l4eHljWEZZUG85X3lQQ0FGZnNSeHBPWDNlZXlYb2xYdWFwQ25tNndzRXRrSmhUbUUzUUd4dTluREJzOTByMHVNVk9Idk1FUjZyU3N5cjA4dGtrc09hLUpGb1pncElweDNxQzZ1ZDNt?oc=5"
+          "published": "2026-12-07 21:59 IST",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY1VRSGVtbElRRnFJYVROMVhwNDl2U0xQUm9zNVoyNmticmhnZTJWNTNPVG4tdzhHd2pBdmdQRUtMMkIyV0JabjdvUjZpaVBjX1Z1TllVZGZseFpxNnZ6VlhjWGRMXzliZGEzdVJpY1hWRXFLSWZEWno2QWVLVlhYZUUzV0djZ2RGN0swVkNEdHVPZThyNElZZEpSSDBCMEUwZTRWS2UwYVVHM2JNREVhdDVDRFd1QTZHLXV6Uk93Qm9oYS0tZHfSAcsBQVVfeXFMT3VYR0l2RE04NG9DeG9Gd0EwWlY3cFI2eG5jS3I3TjEtNHlxdW9zOHRKaGU1RmxLSXh5MlNScHFoOGNYSU0tVm51WHhaNVNkRDRVbjhrLUNudmd5ajVTMHk3cV94NkxJWkZCRV9WbXNMSlBqTXRsSUlMSFJWeFZLb1V1YTgxR2M5TUNacExWdUd3alhnZWVnT3VOVC1uUVpxeEhfQnp0NXlDb0lyOWtCa2Z5aktoNkx0eDZYT2MzVUNuNnFJcjBKbzJTQlk?oc=5"
         },
         {
-          "title": "Bajaj Finance aims to more than double gold loan branches to 7,500 by FY31 - Moneycontrol.com",
-          "source": "Moneycontrol.com",
-          "source_url": "https://www.moneycontrol.com",
+          "title": "Stock Picks Today: Bajaj Finance, Fortis Healthcare, Tech Mahindra, Bharat Forge And More On Brokerages' Radar - NDTV Profit",
+          "source": "NDTV Profit",
+          "source_url": "https://www.ndtvprofit.com",
           "tier": "B",
-          "published": "2026-12-08 12:10 IST",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVUNsQTRyUjRJd1VCbzVfZ1Q3dHdIUmFtNmx5UkRlUjV2MjVoalAtYm1ldXJDUlYyY2E3QkJnVi1KeWttd3NQbkt4bG5IQkNibXJLYUR4T1A1ZFBOZGEyVXZ0aEJ3WEpnQXB2S1U2cUE3dE5jTDQ1TXlfLW13S3NWZk5qVmdyQTl6MFJUOGFVZllkLWFaUHppYkxPc3pPUVVnWGlfVFNNYkswYTBSR2NRaXRUcnFJdnVsaHRIU1BwYXpYQlZqVlFkN3gxMTg2dnR5VkZV0gHYAUFVX3lxTE50TkJIVkpvUWIxZy1DRmVuZHBkcmJDcGZvSF8yVXBGdS16aGR0MnFjX2tjRUx3TzVtTnVLaXFWMmRYZWFOWS1JMjJPQV85cHJWS1c0cEhKUUlYZkFkbWZlUUFtYWFCSUhheExUUnJ5ZUdJbk8zZGJrOXRHbUZ4QjFrZU5XMzRVS2hzbzNkZUEtMlctQkY2WGM0NElPU1RtVWQ4ZHFsdklseHNqUkt4cGtKVTZyMGhXR0lkLU5Xbm84SFc4SDlCeHB4N2hzS0tRYXpiVDZJckhsZQ?oc=5"
-        },
-        {
-          "title": "Bajaj Finance raises fixed deposit interest rates by up to 35 bps; senior citizens to earn 8.5% - Moneycontrol.com",
-          "source": "Moneycontrol.com",
-          "source_url": "https://www.moneycontrol.com",
-          "tier": "B",
-          "published": "2026-12-12 19:12 IST",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQWkdYY0FjVHRxSmU1UVItLTZ0MXhxSjZaSFFtMEJyNzV3TThUS1hvS2d1ZTc5ZU1vUmlDVjE1YnlZWktBSUFONW9haUp0TWRuTUdQanBmZW1nOEgtcUw0b3BFaXpDOHA4SldYQWQwbkExZTBMX19WM2p3Ym1yaFFhRjB2TGgzdFNCeXpHX2xvdUNGYTBTNFRqOHU2ODZxT1VuMDNjYXkySGhTV0c2RnFLMkEtcGtrUzJfeVl3dFRvbWdrRG9iSjBBcDFxTWk1Sk9hNlBfVmd1STBOTFN5azd6Zm5nbnV5N1BLRVFGYkVTa1d6WU9qemhPNm5WZ9IBgAJBVV95cUxPaG5abXdzVHB4SU5DZ1ZGc29BNTFaZS16UG9MZXFpUE9pcFRnODI0Vm9yX0U1S1cxUTE5TFRkNEpjQ2V4c1oxeFBKWFRZMTNVSXlmbWFXUW5NYUlxTVBxZTM1VkwzME9abkJJbkEwdUNkeEZTcFNXeUEzamppUnR0ZTRFVDlzMzgwZFZCNURzZFZWTGFMdEhMVnVNZlVVaUo1SlNGdXN0Z3JfYlVUdkg0Z2VZczJ1Q2EtQTd2NGNwemF2ZEUwR0ZlWWxoVHZreXgwNUVqdzNTY2haV25vOXhOclBSSE5WbW1PU1V2dmVwTGdPLVVOY3dyRjRrOE4xcmdR?oc=5"
-        },
-        {
-          "title": "Buy Bajaj Finance; target of Rs 1250: Prabhudas Lilladher - Moneycontrol.com",
-          "source": "Moneycontrol.com",
-          "source_url": "https://www.moneycontrol.com",
-          "tier": "B",
-          "published": "2026-12-08 09:50 IST",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaFR2WkFGZk4tLVdud2MyT1BPUVdmT3oyVnVydjVTenk5S2VVRjNWeXRtYjVUSW50Ykp3Y3o4TlZVVEdLTjZhaFp6UEhmVWdkNDlITVV1R2pfZF8zNi1COXRlcEJjX0tBQm9KM2VZM1VDSE5NbnItbmxnYzB0MmdOdEJ0Zmh6MUFpZDNHU3FHZlBnZmtManYxMHROUkRUSU1JUWxtR1hYdzlnQmFTUHFSMzBSRFpveDlMSWpn0gHAAUFVX3lxTE1TT0pZRDEwRTVHdmI5UFRlSFhBTk9odENsYVF0MlZwZjdXTDFaNTBrc2VEbDE3OE8xR3cyTldCei1PTHdPR2t5STZqcF9rQXpCX2puZDlGekRDNVpHSnNNc0ZITDI2Njltb2F6Z2VsUnBBMm13TVkwRkcyVU1RVGF6Qjl2dUFwZWxvUHlVSnJfemFRVlN4WHRPOGtINnlUakVJRm1iY1A1cXJkc1hKcjdnVEVhS2dqY2pDMnhkNlVZZg?oc=5"
-        },
-        {
-          "title": "Bajaj Finance raises fixed deposit rates by up to 35 bps, senior citizens can earn 8.60% - CNBC TV18",
-          "source": "CNBC TV18",
-          "source_url": "https://www.cnbctv18.com",
-          "tier": "B",
-          "published": "2026-12-12 14:42 IST",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPd082MWRvUU5ZWjcwOUNLLWlOZjAxd19BZmVZQjZKemNDNHBTNFlxM0d0TDFxNl95ZHdQTzg0MmpoUFpTbVdqMkRkWkx0aXc5ajZZeGVHaEhoMzRpaFJmeFYyc3RsTXBBMU5VMWt4SUtUdHl4dkQ0RHZZeklNdWJCeUl0R0E5YXV1VDFiX1FTZjlOaDJUdE1SVVZHQWxBaHdJS0JkZmlOV0RIZ1A3VE5kd2E0TDB5Z0FXeWpseVQxc2RITk14c1R1b1dPYnkyX3RiUHBfLU50cUk2VXMyVjAwa2w3U2FKVVgzT0JVcDRkTzJwUdIB9wFBVV95cUxObzFURUppXzdyOVlMT1VqMmtCQWFYNG11OHNrNEpqWGRIMjRjRm5xVXhjeU1zckxTTWNXTXhLeE9zUDRVUEdXNkplakVZZjhOcXpPQjN3M2UzLURnRG45c1BaN2RyWmZkVVVLeEdjRE01UHNlQWRSZktKdmVQT2cyOGxmUlNzV3g5dkVUOThFUFRjXzQza2UxTGxGTk56dGVoSGNCT3hPMVIzY2ZwSjRXNGR3Q3htWk1oT0hvdmpGa3VJR3AxNG5EU3NQNVJaQ1VlcHMwaGI4UGh0bkNWMFFlRWZ6S1RMNVZPTGhpUk9CbXN1SlBMTEZn?oc=5"
+          "published": "2026-12-08 06:38 IST",
+          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQcVJpc3ZTZXJXZGJ6dEd2UkJnRUE1ZFhkb1BvYk9MUE9mdW9xOFlIQUxLT2Y3QnFBanRIN0VsR3BSQmt1NElMTnRRLUtfMkV1a1NtR29LQkVtTHRDWENkZzV3LUh5cTlvVVNFMlhVV3gwMExUTnRrYVZSZUh2X183UEFqa2ZxalpieTZfVzkweHBmdUF4YXY0UnVvRDBaNEdyb2UyWlZNeVJHbmgzY09UNk1oNjlLa2VFdUlZZnVXR1UzaEhSRXZYUC1UYk53TzhTT2dlUFZKQmh3MEw2V0dSdUNqbVdiS3ZORk1LLTk0ZEJYN25zNVhWTmtZOEFXb1dQQUtfNWF3NldBanBpbWV3MFZEUjBSLVVUMUdHQnBTd9IBpwJBVV95cUxPQ2lNdDgxZFBjLURjVFhzdHNNbHlMTmpsbER5STh4RDRlOC1rOVVBb2pGRnJZaWxjbEZRUFZ3WWRYMUpnRXpfVEQwYnVsdmlFNjF2MlVwcVBHb2RpSXpqelNqM0t6VFRoUVYtaU1GdmFNRldhSlVLWldkU0gtMkI4Z21FakItVXN3ckRwSllMNHliVEw3cmRjMVdZaUVPZHZpMFB6TFB6TXlyMV9Sc0ljX283RGFFXzdtWGFVQ3pyWFFhdHFRakxqZkxGSFdXeGptMWlVLWluMTh3bFUxX3NNdTBPblpFNDFwN1hlWDI3RHk0R3V3emo5Q1dCT3NoXzlvYTdUMmRSU0xDSk5ndi11SjduNmpRUzdrYnZBMDlNek9yemFTX05J?oc=5"
         }
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=500034&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=500034&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": [
@@ -156,20 +156,20 @@
       "name": "Narayana Hrudayalaya",
       "price": {
         "status": "ok",
-        "close": 2103.4,
-        "day_change_pct": 0.67,
-        "week_change_pct": 6.02,
-        "volume": 457880,
-        "as_of": "2026-12-11"
+        "close": 2086.9,
+        "day_change_pct": -0.78,
+        "week_change_pct": 1.48,
+        "volume": 83914,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
-          "title": "TGSRTC conductor dies as bus overturns on NH-44 in Wanaparthy district - The Hindu",
+          "title": "Detailed Project Report will be prepared on priority for construction of elephant underpass on NH-75 in Karnataka: Gadkari - The Hindu",
           "source": "The Hindu",
           "source_url": "https://www.thehindu.com",
           "tier": "B",
-          "published": "2026-12-11 15:51 IST",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQjVhVXh2SldFVUJJZnMwQUp3eno3czlYRnlCTlBVUGlVYi00REFQcWtZa0ZOWmpGQk1DdmVza0VZS1hTV3N0R0JhQnNZYWxSTURDSVJMXzRGUnA3MHE0UVJhRFdHaTh4MGdIelYwZFZ0MEdWZ0ZENTc4VHJmYW5xRmJoajczMWNtWEI1T1dOc2Y5TFRRenBvV0tBSFQxOHR1aEtnTng1dTN1QjRMZHotdjZ3YXJtRlVueWVBN2o3MjNPaGvSAcoBQVVfeXFMUG0yX2k4WFVXWHo4U0hEY2lEVkt0aXJ6MGdFUk41VGQwMFlsNjcwclFNcHhaYkpSNm5pRjRtQjV1RHo1N290RkRnNzZ6TlBVX2lCVmVkXzVycTVKV29mdlp4am5jcDF2X05zQWVjb2tlWVptUk9SWERJQzRhazVLUFB0WFI4V0xrdlMxdVhEUEVpN0x0TmRfV244cm1xWHpiLXN5ZGdHNWFCcDhyTFRhLVJkbGhkdklNZFk0WVZKdXh5MDdwSS1DQ3ZJZw?oc=5"
+          "published": "2026-12-11 17:35 IST",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOSlIyWkNiY3JkZzdMcEI1blNpODJvdEVEd2VENVhJT0UzcUY4djZZU1dieWpnS3hodXh1a2NDWXVEZ0V5d1F0eTRSSjdicmxBaVRPZDljQVh4RFlOcjQtUTdwNXZkQjVnVFFRaFE5UEJIeExrQUE4dmdVY1FyRHVtN1hvWG1uWVBoMWpncVE5cVZweVpfVG9lMHR1bG1LcWZGSzI2UE5Cc2RnZkkwLUlwUzRtbzdUYXhDM0RtNHBoNmJOQlZxanZJWENMRVJfZVBZTW9iTkVMTUNoMy1RYjAyNjVwWHhGSVowT29wWmV1eDE5TW9qZUlXaEtiWXB2eGfSAYYCQVVfeXFMT01kYkh1ZkZPUnloRm13b0hOcTZzZXQ2X3N1bERTTjN2TS1WRFVJZVF4dG5wNkM5UWpDcHJ6cUVweWtfNkhFVWFOcTAxdVVpbmlPZnRGVVZTVEdyYkJaM3NTWXcza2JLaVNWYmFJVnR6YkdVa2dZY3FnZEJvX2VvdXZ6YVFweEZ6NTM1Nm5xWXlfblBoMU9fTXRqY0tzb1N6dEJKZnlFVWJyRDAyZXNSNGhoeTdEbGxhR2RlVFBENm1XVnc1a09JWkh1YzRFbjVqYkNTOXhMRmZhaU9BaUdnS3ROUVhlTnRPTnc5Z25xVHktejdNZkttRGk5WUxFYnEwbElsOEp0QQ?oc=5"
         },
         {
           "title": "Snowfall blocks 264 roads, NH-05 in Himachal; 671 power units hit - Business Standard",
@@ -180,12 +180,20 @@
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWnN0dEMzNFJ4OGNfaXBLaWtUSlNEWEFmM1ZpS1NLeVh6UXBZQVpyYjFrVUZ2MHZGelRsZjRXcXk0X2E3eXZpTnJGamstUEgwb0F1MEVoNG1SWW1oTTM1cmhtRWhuaDlPY1FwVzk0RUFqc1pGam5rZ2lRYjEyeXBSb3kzU2xiTDh5QW9IQk1aSUxyT1YzdDdTdXJWbkpKN1pvdzJZSTQ4cjViQUtmanc2cDJPcHN6NDNKcXMtRnU3Znc0V1ZlN1A40gHMAUFVX3lxTE1hNDdwQUxVZ3NNNlFjV1dFOGhvV0xQbGZlaGN4UXR0R0c1S1ZFQkJkMkJsc1R3Vm4yVmxYcy1ES1VBbDY0Mm0ybXhzdXJXZlNOQXF5ZW5hSm1lLVhxbFMtX3RLdWlCSkxCY0VkdHZRbDFwV3otcHJKdUVnTWNJM3BGaWJkZ1FRbjJiTVpkV1l5TklxRjNhVG5qdzJFUmtYVEtfQlBISE5jZlduMUxfY1ZLUk5pM0ktRktqZjRNcEQ2Vm1tMXlKUThUM25hRA?oc=5"
         },
         {
-          "title": "Detailed Project Report will be prepared on priority for construction of elephant underpass on NH-75 in Karnataka: Gadkari - The Hindu",
+          "title": "TGSRTC conductor dies as bus overturns on NH-44 in Wanaparthy district - The Hindu",
           "source": "The Hindu",
           "source_url": "https://www.thehindu.com",
           "tier": "B",
-          "published": "2026-12-11 17:35 IST",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOSlIyWkNiY3JkZzdMcEI1blNpODJvdEVEd2VENVhJT0UzcUY4djZZU1dieWpnS3hodXh1a2NDWXVEZ0V5d1F0eTRSSjdicmxBaVRPZDljQVh4RFlOcjQtUTdwNXZkQjVnVFFRaFE5UEJIeExrQUE4dmdVY1FyRHVtN1hvWG1uWVBoMWpncVE5cVZweVpfVG9lMHR1bG1LcWZGSzI2UE5Cc2RnZkkwLUlwUzRtbzdUYXhDM0RtNHBoNmJOQlZxanZJWENMRVJfZVBZTW9iTkVMTUNoMy1RYjAyNjVwWHhGSVowT29wWmV1eDE5TW9qZUlXaEtiWXB2eGfSAYYCQVVfeXFMT01kYkh1ZkZPUnloRm13b0hOcTZzZXQ2X3N1bERTTjN2TS1WRFVJZVF4dG5wNkM5UWpDcHJ6cUVweWtfNkhFVWFOcTAxdVVpbmlPZnRGVVZTVEdyYkJaM3NTWXcza2JLaVNWYmFJVnR6YkdVa2dZY3FnZEJvX2VvdXZ6YVFweEZ6NTM1Nm5xWXlfblBoMU9fTXRqY0tzb1N6dEJKZnlFVWJyRDAyZXNSNGhoeTdEbGxhR2RlVFBENm1XVnc1a09JWkh1YzRFbjVqYkNTOXhMRmZhaU9BaUdnS3ROUVhlTnRPTnc5Z25xVHktejdNZkttRGk5WUxFYnEwbElsOEp0QQ?oc=5"
+          "published": "2026-12-11 15:51 IST",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQjVhVXh2SldFVUJJZnMwQUp3eno3czlYRnlCTlBVUGlVYi00REFQcWtZa0ZOWmpGQk1DdmVza0VZS1hTV3N0R0JhQnNZYWxSTURDSVJMXzRGUnA3MHE0UVJhRFdHaTh4MGdIelYwZFZ0MEdWZ0ZENTc4VHJmYW5xRmJoajczMWNtWEI1T1dOc2Y5TFRRenBvV0tBSFQxOHR1aEtnTng1dTN1QjRMZHotdjZ3YXJtRlVueWVBN2o3MjNPaGvSAcoBQVVfeXFMUG0yX2k4WFVXWHo4U0hEY2lEVkt0aXJ6MGdFUk41VGQwMFlsNjcwclFNcHhaYkpSNm5pRjRtQjV1RHo1N290RkRnNzZ6TlBVX2lCVmVkXzVycTVKV29mdlp4am5jcDF2X05zQWVjb2tlWVptUk9SWERJQzRhazVLUFB0WFI4V0xrdlMxdVhEUEVpN0x0TmRfV244cm1xWHpiLXN5ZGdHNWFCcDhyTFRhLVJkbGhkdklNZFk0WVZKdXh5MDdwSS1DQ3ZJZw?oc=5"
+        },
+        {
+          "title": "Kumbalam-Aroor bridge on NH bypass to remain closed to traffic for 15 days - The Hindu",
+          "source": "The Hindu",
+          "source_url": "https://www.thehindu.com",
+          "tier": "B",
+          "published": "2026-12-08 23:18 IST",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPenp5SHczUnNkSnhlUTRaOUhTeFFOdnZka3FKWVJlOEVHRmRkLW1UUERmbE0xX2pyeXBCQ3BqcGJmUEtDVzJjUHFEQTZJUlFxamdIMVVnWHU0ajdVczdKdy1qRld3RjRMSmptaTQ2SzlHQmlqWHZPaXdrVjl0RGctVTNfVEJqRnM1VmU0dDdSWnZDUzV2bkFqRXhMZGRLZE1TU0xUanhrVG1yTjFIZGk3bFNmT296NEtlZzBmQkRiVTd1MUFyMi1oMld3ZFMtbGgtN2ZBcHF3SdIB3gFBVV95cUxNS2s4cThEMVIzQ2tGeHpHdG9SNDlaWWFJdTR3VFFBbi1XRHZZV0dPLWNMdDdSSnY3VmNhZnE0UlB2bmJaZnh4Yk9SYXBNbXRURHNXMEZtZUxIc011eGlfTmx0WlRYbEE2cWhFaHY3WWpIalZ1V3lKMGVGQnNYM2ZzbXJhd0F2UkhOZUM5aEQxckV6Z0R6akl6NUhsR0VlTGxoQlNIS1hVaVBFVzNyOFk4Y3BQSXBiNUtFVFNXQ2wzUzhoTC10WG4waE5qb1hwOTlhNVBaSlNmc0ZIeFhVemc?oc=5"
         },
         {
           "title": "Hyderabad couple killed as car crashes into parked truck on NH in Kasaragod - The Hindu",
@@ -198,7 +206,7 @@
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=539551&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=539551&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": []
@@ -209,11 +217,11 @@
       "name": "Divis Laboratories",
       "price": {
         "status": "ok",
-        "close": 12721.0,
-        "day_change_pct": -0.09,
-        "week_change_pct": 2.06,
-        "volume": 388703,
-        "as_of": "2026-12-11"
+        "close": 12852.0,
+        "day_change_pct": 1.03,
+        "week_change_pct": 1.4,
+        "volume": 283192,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
@@ -243,7 +251,7 @@
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=532488&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=532488&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": [
@@ -261,16 +269,16 @@
       "name": "Godawari Power Ispat",
       "price": {
         "status": "ok",
-        "close": 213.13,
-        "day_change_pct": 0.15,
-        "week_change_pct": 2.96,
-        "volume": 1666242,
-        "as_of": "2026-12-11"
+        "close": 210.65,
+        "day_change_pct": -1.16,
+        "week_change_pct": -2.39,
+        "volume": 423571,
+        "as_of": "2026-12-14"
       },
       "news": [],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=532734&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=532734&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": [
@@ -294,11 +302,11 @@
       "name": "Titan Company",
       "price": {
         "status": "ok",
-        "close": 4811.8,
-        "day_change_pct": -0.04,
-        "week_change_pct": 4.48,
-        "volume": 1239462,
-        "as_of": "2026-12-11"
+        "close": 4748.3,
+        "day_change_pct": -1.32,
+        "week_change_pct": 2.34,
+        "volume": 586078,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
@@ -310,14 +318,6 @@
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTzB2dEZqQzhEdi1nSHdwYU0xNzlUT2N3MW9EMDNNbVVkWVBuOVB4b1pmR2F2UTdDVjdHNDdVMXlTbFU3eGk5U1U3NkFpbV9lal9HV25RNjFpRjN6U2VkRmtRUXNJRFdzZmlocGFOMld1ejFzVTNJWkhsY3ktbm5GNHk5a3J6RVd5VDBhT1BlbHlVSHNMUElYUF9DSGhLMDdFQlRrdDNISHNRd0dQdkhVSURnS0pVempYN0wyNTJ3NWVhQzlYWEHSAcsBQVVfeXFMTklkRDd1T0d2RXQyTUJQNkgtRTFuQzFxT0FtRGZkZjFIeFI0dHZRMzNrYlhwQnQyXzB5S1ZIZENfdm9IbmVZeV81VWtQMWNVLTlYOVh5ZzhQZ0VWTURIcUtFdl82YmxOWXVRZkI4OEtMbHVUWk0weERpc1lGclVHUl9yUmtkMmhOOTBPcjJnRGZSYTZ1ekwxWVpnLXlnaHJCQ2xMbElsMjNUYnVwMVhWQlpXbjBNX2RteDI2VFduR2otakZzQVdiZy1OTU0?oc=5"
         },
         {
-          "title": "Stock Picks Today: LG Electronics, Tata Consumer, Titan, Star Health, Eternal, And More On Brokerages' Radar - NDTV Profit",
-          "source": "NDTV Profit",
-          "source_url": "https://www.ndtvprofit.com",
-          "tier": "B",
-          "published": "2026-12-09 06:47 IST",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQUEdfbktrR1ppSjhLLW9GcnFMa3V3eThDSUJ5WXU3V0Y4TU1kaFBJYm5aMkNlM2ZjM290VWV4ekVQMTFpSTVtbTdzQ0lFc19yaGRKcThSLVlhRWtTdDkwemVuYVZRWnV4cWp0cWwyYkVhRHh0VjU1Q05jblZfMzNWVkdnbGR0UHBZLUEyN3M3RUtmWVl3M29OdmFybXNGcWxpSkZydGZNYlRSbHlBdXZOZGtNVERQR0ltZUlrbFpEUWtZMHM4ZDc0Y0lqVHprMkl1WWdqak5PQTJLM0xMZFVVRWVvM2NwaU9leDlISVNjZVI3WEkxbkNKV2ZYUWRMdlFyak56eVQzeWlRZE11NlHSAZYCQVVfeXFMUFJ5TnhWWmp5NmdqNkg3cnFtSVZjX1hzZzRRT3ZKWXVYeWFaZ0sydVZfWUw0cnhfOFdRQTJDZHJLdG9mNmdpcElCV3dIalRvRVdsUnFab0EyazF6Mk42aU1jRnVoaTFPNF9GY3ZQX2NTb2lHOW1CV3J3TU1XdDcxUzZoNGZNYy1hM0J0NDJVOHpnQlVIazU2ckxEOExwbjdZRHJIdjV5XzdtZkVzYU1nSWZiQWVselB4SGJVSDNhc3hlV0hTTHdhSE93cnI4SUZ1T29PdmpRTllmaE1oZ2FndzBwRnE0NE45ckkwZ3FDZDhMT1ZQM01CcjRIdWdjYUVvOGluR0ExSGcwRVB0VlY5ZjU3MXJHZUE?oc=5"
-        },
-        {
           "title": "Kalyan Jewellers shares plunge 5%, Titan falls 1% as gold prices extend losses amid US Fed rate hike fears - Moneycontrol.com",
           "source": "Moneycontrol.com",
           "source_url": "https://www.moneycontrol.com",
@@ -326,12 +326,20 @@
           "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNN1FyM09jbUJQVW5EVHFQbkw1MmxWR3lpSk9BRXZnMkdtRk1xQnFPWll6VThYOEpkU1RkZ041V3JqeFRuaXRCajVBMHQ4WHBqS2dhcGhlZWswc2pVRlpEX3Z3UW1MTjJmTS0zY3E5MVp3ZFRzTE9oRG9pVU9qdWlBckMxeEVwMDZJZXlyN2VrVk1vb0lsTWIxT1lNR0FTZWZkQTNVTVFFaWc2bmhkMFA3UURZMWU1MnUzdkI2X3plNHhCZzV2ZDBQOEdUbmkzbDhicmNONkE4Z29mWFpmdjQtdklEd09HRFJwRldlU1ppanFyRVRBcW9qNDVFdnrSAYICQVVfeXFMTTlJb1lueF9MYzkxdWhJcTJnVGR0cHJPSE5NaDRIVWgyakJ4SWFIbWVEZEh2dnRtaEVyY1Z4dW5qYVZUYnBUdngyZ3ZMUHFzV3c1b1VrZmFZbElrM09GYkdGLVBnUWI4VDRmWmJwVGtxRVZTb3ZxMFptSTNEdzIyamlKSWU0WWtYVFdOWUsyRTd3TGRkVjVlU1pKbEJOQ1ZjNFFodEtoOUFFYTg5Y0Q0bVcyaEE4UFJrMjVTcnVCZGxyaHRwYTdmZ25jd0djaTVacTluS2tyMTVHUFBZLVJjaHp1am42ek5uSlNTbVdWeHMzVmZiQnI3Uk1Yc19oWk5tMTl3?oc=5"
         },
         {
-          "title": "Titan shares slip as gold price eases ahead of Fed rate decision - BusinessLine",
+          "title": "Stock Picks Today: LG Electronics, Tata Consumer, Titan, Star Health, Eternal, And More On Brokerages' Radar - NDTV Profit",
+          "source": "NDTV Profit",
+          "source_url": "https://www.ndtvprofit.com",
+          "tier": "B",
+          "published": "2026-12-09 06:47 IST",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQUEdfbktrR1ppSjhLLW9GcnFMa3V3eThDSUJ5WXU3V0Y4TU1kaFBJYm5aMkNlM2ZjM290VWV4ekVQMTFpSTVtbTdzQ0lFc19yaGRKcThSLVlhRWtTdDkwemVuYVZRWnV4cWp0cWwyYkVhRHh0VjU1Q05jblZfMzNWVkdnbGR0UHBZLUEyN3M3RUtmWVl3M29OdmFybXNGcWxpSkZydGZNYlRSbHlBdXZOZGtNVERQR0ltZUlrbFpEUWtZMHM4ZDc0Y0lqVHprMkl1WWdqak5PQTJLM0xMZFVVRWVvM2NwaU9leDlISVNjZVI3WEkxbkNKV2ZYUWRMdlFyak56eVQzeWlRZE11NlHSAZYCQVVfeXFMUFJ5TnhWWmp5NmdqNkg3cnFtSVZjX1hzZzRRT3ZKWXVYeWFaZ0sydVZfWUw0cnhfOFdRQTJDZHJLdG9mNmdpcElCV3dIalRvRVdsUnFab0EyazF6Mk42aU1jRnVoaTFPNF9GY3ZQX2NTb2lHOW1CV3J3TU1XdDcxUzZoNGZNYy1hM0J0NDJVOHpnQlVIazU2ckxEOExwbjdZRHJIdjV5XzdtZkVzYU1nSWZiQWVselB4SGJVSDNhc3hlV0hTTHdhSE93cnI4SUZ1T29PdmpRTllmaE1oZ2FndzBwRnE0NE45ckkwZ3FDZDhMT1ZQM01CcjRIdWdjYUVvOGluR0ExSGcwRVB0VlY5ZjU3MXJHZUE?oc=5"
+        },
+        {
+          "title": "Titan shares slips as ₹2,500 cr debt issue in focus - BusinessLine",
           "source": "BusinessLine",
           "source_url": "https://www.thehindubusinessline.com",
           "tier": "B",
-          "published": "2026-12-09 12:25 IST",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR2YwYzJTWC13RXVwWXVVUHFtdHU4RnNzZDRyTWtHTTBMbU53U3drZnBMTTJsWWNOMTBOQmJHenRkMk5NZzVQSmVKZjZKUWQxN0pCdVpzRUxkd29rYjlER1F4dHo4RDE0NmFzNXJaWDItSGdEbTV1c1RZb19oRjlyeEV0TVpkMjkwQ2gyUDZQTWpfRHd1YWFuVTBzNUc0SWlaQk9QaTRVY0ZuRzJybGpFbzhZb3JOeG9nRUNJMG9aSWY3UnBEbV9wYk82bG9xeDk1djhORy1lUDRqOUXSAeIBQVVfeXFMUDNwenhSUFliZWtqM0RYcTE4Ti1ORFdlU0dFbzlTQzhuQkFWZEhnY3F2STZ3RDZEanFCNkVLQVJQdk1OdWVlRnZSQnZ0SnFhY0VvMU5raHBVM2VEY204ZmhfRWdaZEJadllLbWNHa0hVNERnN005a0I1UktOUVk1Y0ZWRnJmS3cxU3Bocmp3U2ExdTlZQ0NiZmhZU0dHNER6R0tjV1BtYVRDWUlaRmh5TlVCR05oTG1sYWstUk1zSDhZNTZLWC00bTZYbV9VNDBFdDB6SFhBSXRncEQ5TVVmaElrUQ?oc=5"
+          "published": "2026-12-14 12:50 IST",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdTE0aThvUGUyTTJiV2FFallYVFp4bHBNRE8wZ3cwOFR3cHNtZWFTc0hQUF9KN3JmbXJHZFBQdG1oV3Q2NS1GSl9ULU9TTkRDLTdsNmo1OVNrNHBjWUVLakNwMHMtbGNjT0xjQWUtRGVqTkx4WTNabWpwMnZPY3liYUxsYmkyeDRFcTdhT1BTanFUaDZCemk2T045XzF1R2I2UVlaOGcwOVZWR0tJMTh1MV9rZ2R1cXNCbHRCNEJocW9NQdIByAFBVV95cUxNZ3M2ajZISWNjazRrb1NlM0ViZEVvbk82MlQ1MXZPc2RtWGJwMW14MmgxcUxNWFg3cmx3bDJUWkV0ZVMyaExEa29lLUZVY0dicHBoSEpUTlIydmJQNWRKTFNGaHU2XzhWVTlJcndwUDRXMkJ4a3VFQ0oyVlpnYjV0WDBTVG4yVDdjRjBMUU5MY3hwWEVROFBJaXpLSkF3OWJ5cFJHa2RiZGlCOEtzQU1ZOXQyMW5QNGt1Qi1MRHZVd1Jvb0JXX01BNA?oc=5"
         },
         {
           "title": "Kalyan Jewellers, Titan Company, PC Jeweller, among others tumble up to 8% as gold extends losses - The Economic Times",
@@ -350,25 +358,17 @@
           "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQVWt6NkhORmpkMm5qRG1EeGlEMUhFX0VVNUJjdEJXRVc1R1FhZ1pvbWJheThOeUx4Q1R6UjBTR1NYS0hITm0zMDRHRWp3WTM3WGNqbGV1WnhEM1JWUU1SR0ktaXB2Y2ZvSDFCMTRfUG5sWHdhVEhNZk93ME95MjFRUjl0cWw0dzJQZmdFckFoV01IY0NUemk2QzE5Mm1iSHMtN2I0NWE5eU9qRlgzeWcxTDRhQ00zUXRZZ2t0WGpIc01jdlowNHFDdU91bExmQ0xab2xKWVczLVpiNW1kbXk5Zjc5WjBhVjNrSnlKc0xMTEI5Rno4d2IzbTlzT1dObFhmTkHSAYoCQVVfeXFMTk0tZHZIM1FhdlNSN2NZUzZ4YUJEeFFhZEY0azVzMy10TnhPb00tcWpYVjkxaUduSU9YQW1hVjRhdXBkbW5EeVQxSnYwNmtlMTdCRldpQ3lmRm5YRGhhWGdGeE5MSEJzbGwyZWpjTTBYb05USlZBYTRNbTBwOGRmOFJLaGk0ZEhuZ29hWF9PQTdNbTRSMUZ1dWlWQVBsU3htMmJVMFE5dWpkY0RsVTFtdFVrTGhxQlpMemExSThSQ2ZTRmptY0s3Sjg2WUlhR1RQSlh3dWpUVFFCdDBwUnVWYTZHOGZXMTV2bS15V0xQTmFaRldwV3lOLWlOTzRHbzJ4aTFkczNnSzM1bEE?oc=5"
         },
         {
-          "title": "Titan, Kalyan Jewellers And Gold: ICICI Securities' 10 Commandments Investors Should Know - NDTV Profit",
-          "source": "NDTV Profit",
-          "source_url": "https://www.ndtvprofit.com",
+          "title": "Titan shares slip as gold price eases ahead of Fed rate decision - BusinessLine",
+          "source": "BusinessLine",
+          "source_url": "https://www.thehindubusinessline.com",
           "tier": "B",
-          "published": "2026-12-09 11:23 IST",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUkd5bnRYUUZwUDMzdExXSGRnbDFGWU5xZExjVE9FUFcteHF0S1FUb1oxeGN4WlJmQ1BVcy1aUUt5SjdvbEQxVy1hYXN4dDlzYjdnU3FYcHp5SHR0d3M1aHBoUkNzLWl2Nzh0cnBaRHlMdlFRSVliREF3Y3dZbXduaTF4WmY0eEhUUU1vRkVENVp3YXFlVXVFdUpFWl80QnhGWHJQRWI5M212bmdQT3N0VmdHazA0WWk2RmdaRTUwdVl5N0lsY0F6QnNkQThaM1lV?oc=5"
-        },
-        {
-          "title": "Jewellery Stocks Rise As Gold, Silver Rates Edge Higher; Kalyan Jewellers, Titan Lead Gains - NDTV Profit",
-          "source": "NDTV Profit",
-          "source_url": "https://www.ndtvprofit.com",
-          "tier": "B",
-          "published": "2026-12-09 09:36 IST",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEQ0Y3F2YnBUWFNoRmpFVUpUUjFOem8zaXFpMVdRQ2RyT3k5emhuMmtUdHJ2bGdGT3ZQNGw0LTRYVHFQTXpUaFA1dE9GV0h1dVlsX3k0RnZMZ3pJUWxyZ2tXN1U5XzJ2anVVVjZYR0hwRzBhOGg2bUJsVWFmc3FyTU0yZGhocVEwSXNGZWlxN0U3cFQ2QTZzbmRTcHo2aldVbEQyMl9CZkdmcU96Tjg5NdIBuAFBVV95cUxOTEZiRzctZUU2S3hRQ1hBdFk0SDNWaktPdzV0OEZ2RFlHdDdvd0NhWXlabzZiVThYNkNISjRuZlJWYUQyX3RfQUZXdVFsMVdycmZrX1A3bmR2bEp3LXJLM04xZFpIa3hQY0RGREtXS3hsb2JIajJObUFqX1lQOXVPZDl5Q3ZiUzAxS2dLcS1XSm9UMzVfeXdrN2dkSDhwTm9NVFJzR2xmQjBWSnpJeV9BUTZRQ0FyZ2tN?oc=5"
+          "published": "2026-12-09 12:25 IST",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR2YwYzJTWC13RXVwWXVVUHFtdHU4RnNzZDRyTWtHTTBMbU53U3drZnBMTTJsWWNOMTBOQmJHenRkMk5NZzVQSmVKZjZKUWQxN0pCdVpzRUxkd29rYjlER1F4dHo4RDE0NmFzNXJaWDItSGdEbTV1c1RZb19oRjlyeEV0TVpkMjkwQ2gyUDZQTWpfRHd1YWFuVTBzNUc0SWlaQk9QaTRVY0ZuRzJybGpFbzhZb3JOeG9nRUNJMG9aSWY3UnBEbV9wYk82bG9xeDk1djhORy1lUDRqOUXSAeIBQVVfeXFMUDNwenhSUFliZWtqM0RYcTE4Ti1ORFdlU0dFbzlTQzhuQkFWZEhnY3F2STZ3RDZEanFCNkVLQVJQdk1OdWVlRnZSQnZ0SnFhY0VvMU5raHBVM2VEY204ZmhfRWdaZEJadllLbWNHa0hVNERnN005a0I1UktOUVk1Y0ZWRnJmS3cxU3Bocmp3U2ExdTlZQ0NiZmhZU0dHNER6R0tjV1BtYVRDWUlaRmh5TlVCR05oTG1sYWstUk1zSDhZNTZLWC00bTZYbV9VNDBFdDB6SFhBSXRncEQ5TVVmaElrUQ?oc=5"
         }
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=500114&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=500114&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": [
@@ -404,20 +404,20 @@
       "name": "ICICI Bank",
       "price": {
         "status": "ok",
-        "close": 1674.0,
-        "day_change_pct": 0.84,
-        "week_change_pct": 0.42,
-        "volume": 7872422,
-        "as_of": "2026-12-11"
+        "close": 1672.6,
+        "day_change_pct": -0.08,
+        "week_change_pct": 1.56,
+        "volume": 5483796,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
-          "title": "ICICI Bank Share Price, ICICI Bank Stock Price, ICICI Bank Ltd. Stock Price, Share Price, Live BSE/NSE, ICICI Bank Ltd. Bids Offers. Buy/Sell ICICI Bank Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes - Moneycontrol.com",
-          "source": "Moneycontrol.com",
-          "source_url": "https://www.moneycontrol.com",
+          "title": "ICICI Bank Share Price Today, ICICI Bank Stock Price Live NSE/BSE Updates - The Economic Times",
+          "source": "The Economic Times",
+          "source_url": "https://economictimes.indiatimes.com",
           "tier": "B",
-          "published": "2026-12-13 09:48 IST",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbTJJNG9Cdm9JcGMySjJpMnQ3dm1hTVd1STMwLWtUeUVVa3JiV1ZFQmM0dl9icDFodUZFT1diUm9WU2JDb1BDYVVBS3IwNjlhRjVlWnVoandKaG00UEFXc1J1TGd6Q3ZFRDNyRzdvSGV0NFZWbFo0S193SmJGN2liQXk4OHloQ1dFUmhkZUR4eFY?oc=5"
+          "published": "2026-12-11 02:00 IST",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX203dWxrZzRtNEZVQVFkRUVXMVdIblBYdzRjQmw5em14S3g4MVlqQkZreTRzdUtfR2oxdEplVnQ3dW1WSWl3bjNPeG5EWVhwU3dBanNmT2RReDRoRWZnRkdOamNfdTdDMUJaYmFreW0tUEduS1NmRjFUX1dyelVSbXd5bw?oc=5"
         },
         {
           "title": "ICICI Bank to stop SMS alerts for these small-value transactions from January 7 - CNBC TV18",
@@ -444,6 +444,14 @@
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ0w4WmY1Qm5aZ1U2dnpVb2pMZmtvcGtUZXQ2U05YcmFFdmF4OGJCUTZnZmZsUDNKWU9CbFM4RkpzNGZGTDBPM0VTM1VkTXNMdHpGQzlZU3FIb0FyN1RWdks3R25INmljYURwT1JubmFDckZteVhvRlduZWdfQkY4ck9Yck9pUTM2SlN3UHlxQnVNQk9hQnJnREZTM25rbFNuRmF2OVU1OERPRFY2c0NBVVVoQnFtUS0xMzB4MllmTW9vYTBWVUlsdndTN1ZDSzYwalcxN9IB2gFBVV95cUxPMnNfa25pUHlNdlQ0OW9TR25Kd2tsSGo4bGZMZGdSOFYzai1SNG9MZUQxY2NZUl9XaGNoSHVFZk80WS1QTk9lVHBuOE1JbnE5SW0yYmxaVFRGTnlzR0tncWdlclFrS1F3bmNoeGRDOWdkVFczX3lyT2RHQmM2ZHdneFphZ3haUmt0Vm1vc3QweG50UkpaRU9iTEpNVXJmM0E0enFJUDYwRTkyOXZQT0c0WXM3SUJFbTdQeXN3dHlnRFBNdUxrcEtIWllpLW0wSmZkODdvZW81aWxNQQ?oc=5"
         },
         {
+          "title": "HDFC Bank, ICICI Bank, SBI: Global Investors Are Warming To India. Which Banks Could See Fresh Foreign Money? - NDTV Profit",
+          "source": "NDTV Profit",
+          "source_url": "https://www.ndtvprofit.com",
+          "tier": "B",
+          "published": "2026-12-14 07:46 IST",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQkszT2Z2cmpMQWl1VTNnSXY5MVFVQ0FVdG9uWG40MEpIT2RmWnZuM1RrSHFFT29KZ2JHdlVBWE44U29WdFdnN3NnVmtieFpvM1NiQ05tWlB0Z0pGYVlSaWdSRG01a1hYbk92NWhQUXAxZzBSZDc2NkI2TGF2TzhLd2loMEJsT2lJOHA2UlFmZklZYXYzYkJfTDMtQnEwLV9rdkxpeXFhODhSeER2dVNVTGM3ZmtmQ25LdTZtX1BIeE80UXpEXy1IcmNPOVpEc0V3YkdYbzVlN19LODBhN0g2UThHNlZ0SlZfdEdGTDIyc2JSRzJsbWZuRFlWONIBgwJBVV95cUxQNnFfa3RpUW1lbXpBRzIxdzBqd3EtX0gzNHBfVGFQbVFtRHRKWHFyN013ZXdXMUdPcUdoWHl3clI0SU03Rk1RN3JJQmZGbzdQOHVPWTNkc1ZnRnJpa1FaS05LS2NRa2NpekpVWnJQN052b3otTDNodTAyajc4SkpnNTlScUFaU0dQa2pUYjYyTUJ4TkY5OW9kLThzQmpNdWVlV0x1ajc3cjZ0ZDlrSWlWXy1zTXM2ejYxRjRWdmpBMmM2SjJ1UDM0eXJVR2dHeTNpQzlWcU9rWk8xQ0s4S2M2YVJWaTJBZzFTSHRfUklKRXNPTE1qTXVxMFNodkhfc0tNZTBJ?oc=5"
+        },
+        {
           "title": "Not SBI, Not ICICI Bank: YES Securities Picks 4 Bank Stocks With Up To 37% Upside - NDTV Profit",
           "source": "NDTV Profit",
           "source_url": "https://www.ndtvprofit.com",
@@ -452,17 +460,17 @@
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbmdvbXlCTGxrQWw4cDhNRXpTN1JVNXhFLVRHci1lYTg3N1dZOUpkSEt5OThuQ3VHcy1OaFMzZXZNZ0U0M29KYndxTWM4MlYyTjYtdGdhN2k5cFM2WEZiSDNpY2YxdENrcVoxSXBnUlJuaExxdGFEbGZQQjJ2WWMyc1AwM29KekFQRUVXelJ4RXdoeTZDeGNJWjRVZlR2dmppZDFtZ25jTWVDSk15c0R1MVpjWGlIYzFDS3BYTzEwb9IBxwFBVV95cUxPa2R4NFdjdjJuSmF3TlVMc05SN2xNVktTLUsxTlZKZVpoeUR0UnlzcUhTLTliTlh6bkdTcjE1RTlfYS1ROXR3OGpXV29oYWY3T0xJM0RPeEZmcVpuaDVVOE90ZTV2a0JBVkhFeTFidDA5WkozdnBZNGc0R3BWNjR3XzJGMkxQM2ZXUHMwWk41U19IcFFNNTZFeEZHNVlGYlo3WEYtNF9lNjhMOWpIY2NZYUt2ejNQdmJjUXVsMHdBM0o4R3BZOXlr?oc=5"
         },
         {
-          "title": "ICICI Bank Vs HDFC Bank Vs Axis Bank: Morgan Stanley Sees Strong Earnings Growth Ahead - NDTV Profit",
-          "source": "NDTV Profit",
-          "source_url": "https://www.ndtvprofit.com",
+          "title": "Bank holiday today, 9 December Wed: SBI, HDFC, ICICI Bank branches closed in this state – Know why and when they reopen - Livemint",
+          "source": "Livemint",
+          "source_url": "https://www.livemint.com",
           "tier": "B",
-          "published": "2026-12-07 09:03 IST",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR1VMTXFueUg5a25sZ3dUUmdqRFVlVnlfeWZnSGtGX2pJLWhRV19Da2p0alo0NlpodFd6MkVCU0V6TFlFSWRUcWpVbHJrRWZ2T2Ixc0llOVZEUTVWOVVhdXZWNGZYNkZDUG5oMlM0NjBsSWt2NEpRcXJZS1lUMmVYaTRkemEzRmNuUDJUcVdBR0Q4RXRTV1RIX2dSYlZ1bVVnRDhhbUYzQTZxaVN0dVAxWGN5R3gyQ2xmMUJrMVV0dGNkbTZZQnRyRNIB0AFBVV95cUxNSUpEWDlkd3VranJSdnM4cldFQXR2SG5veVF3MzhPVEpCamVEU1owTElvT1NWX1JvQzVwWVU4OVA1OXNaZ2JfRkQxZjBPazBRM0dJRUJuXzNGcjd2N0dTZnBob3lLLUJzNlZhSXpoVWlhQVI0Y0JUcFg3bmpYNzlNWmctamY1eXJ4eTl3UG5iSTh4c19pN2ZtWW5NVlNSNGdtRWkzc3BZbkZLazdONXBWVThNQkxiU18xNk93Sm1IVDYwMjZZdEl0aVdSdXZIYUxp?oc=5"
+          "published": "2026-12-09 07:12 IST",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSjZ0Z01ZTlUyNEpsMjd3RGZZYzN4d0tOM0QxOVNvcUV4WC05UXlBRjJwb3MtV0NBTk9hTHRsN3RYZzgwMG1GcGdOd21xWkJnS0ZMLUtlZ09SMndWQ1dPMEJFTnFJMWZXWTZ0OXRiRUp0LXFVdGlickg5eE1iYVFRbXJ2elh5Zm9VVTdPYUV6NHFBUVl0cVowQzVZbW81V042RXBBTmxDM2lwMDhRLVVYLUk5VHk4S1Ftc3B0SU90Tm9Kay1RNEk1WTU2TmhwOEhlT2tZa0NaTHl6TURNWjZmREVyU18xY3BBNFl4QzlzU1cxQVVPZ0dobzZ5M2JUQzMtSlAwOG1IUldwZ1JxY2fSAZMCQVVfeXFMUGdJcWMzOW5NNkR1MnZ2cGZ5cUFxaDJkOVdyWkowS2VnZTNnbG5takZwb0xscE5aM29sOTNTSHZUZ1dxbkJKcHlVSDVpMzUtSFdseXRwUmNFTkx5aTRVT0IydGR1S3lLdFFWRi1tVDlPb3BRVkk5dHJxNVEwSjViaFdUVWR0NzFfZnVtSlB4dWktNFlWaGVZT3BwWnJNOXRCczBMVURkX2pfLXJyRDFZWXQyeDdQYkdFZjg2RHdEc2dWVUZQa09WZzdWME5Ec3Q0LUFYM1FjT0hXR0QxR3B4cHk1dTJuN3ZFQjdoaU54YUFIamoyLVNxdVJKOVdyOG9LY2V2Z1FQNW1QOXN6aTV1SFlXY2s?oc=5"
         }
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=532174&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=532174&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": [
@@ -498,11 +506,11 @@
       "name": "HDFC Bank",
       "price": {
         "status": "ok",
-        "close": 867.65,
-        "day_change_pct": 1.6,
-        "week_change_pct": 0.56,
-        "volume": 26261620,
-        "as_of": "2026-12-11"
+        "close": 872.2,
+        "day_change_pct": 0.52,
+        "week_change_pct": 1.75,
+        "volume": 10981329,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
@@ -514,41 +522,25 @@
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPejBjbzZWOE0yN3J4bnB3UU9QTWQySFgxejVMWUlIaGdlaXQwaGpnNlJyX0hUUTRnNkxxX0R4VW9DX3lPM3J6SjZEVmY2Y3ZxbHJ4UDZHNm9UdldCcVpDdjBLN2xHdE9hRkVsRkJjUzU2VG94U3d0V0cxMjBCWmp4cnY0Z0pxbV9Wck9aUnJNZmxsVjRYdm5JZmpoY1hjODBGdUZ5WGZQRjM0RVp2Q2ZBdUFCNzB0V1HSAb4BQVVfeXFMTU9CYzZBQTQwTWlFYVQtTkJUdjdIbFFsUXBVS2xPak1IWjZ3ZEg4SEJqTzFjbTI3WlB6RTA4QkZTX0hQMGcxYTNBRkdEdFBvTjRZNnBTVzVqQlJzVUt4eG1FOTVwdmozelZXYXpiTVBRZEcyUVBBMHJpWWpFdmhhY2RYeVZ0WTU4Z0swRmxFMWE4SG9Ma0lLVUplUjF5T1RRS0xiaTVCVnlURUwwUTZ4dGVwVkd6alVmR1VMbVhnUQ?oc=5"
         },
         {
-          "title": "HDFC Bank senior management exec Rakesh Singh resigns - ET BFSI",
-          "source": "ET BFSI",
+          "title": "HDFC Bank senior management exec Rakesh Singh resigns - bfsi.economictimes.indiatimes.com",
+          "source": "bfsi.economictimes.indiatimes.com",
           "source_url": "https://bfsi.economictimes.indiatimes.com",
           "tier": "B",
           "published": "2026-12-09 13:30 IST",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaTVwd1N5ZjBUZ0toZXl3amdXSTNRalpnQVpEUFBvaERIZF90NGYtNjVHb2J1b0dMU2l2NnZSYUkydUxYWjZaaXItVTVZSklQaVdtMzdXSHUwM2NpTHpuY0x0a1VNalpzYmhldlVicF9KenNrU05GYzd5Unp0d1NRUDAwblktUTNEUk14OEZ1U2lSYzhuYV9SV1NiUHNfdFBPYXlGQkVpeGZ4bE1oR2ZlR1FBRjbSAboBQVVfeXFMT19xWWpmdUwzWnoydXctR0l0WFpZRkxHRDdkZFo5Z1V2OEh5aXJrVWFsbjVLMEYwb3F6c0RITWs3Z3NwczN0Y2dtMFZxRWtaSHFFcHBnclJOVGdwSXZUN1FUWHQ2UC1lWFJzZHlsR1U5QW15TWdOMlQ5TW9Mb0pkWmp0QVJMQnZXN25fQjRtc1V2VFlhaS1lWlZSb2oxNjNpczhJWFJibzF3bXNsOGFCaVVWOHk2MENDbWFB?oc=5"
         },
         {
-          "title": "HDFC Bank gains modestly despite senior banker’s exit - BusinessLine",
+          "title": "HDFC Bank shares holds flat after early gains fade - BusinessLine",
           "source": "BusinessLine",
           "source_url": "https://www.thehindubusinessline.com",
           "tier": "B",
-          "published": "2026-12-08 13:03 IST",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQczQ0U1JxN2w0b2R6REVpWlJ3b1g4ZHRLRlF4T0VvVnNlb0ZoNFNOaktCQ0tKal9IUFdES1BRbWhVU2k1b20xNW5NR1RwZlJpbzdkcTd1WlZqeDJIdW9VcGo5MHZfeHN4VzU2VTFsMlNJMHFQU3dwWmVvcW5EeUlITFcyVldLME1YUEdCTmhubzBfLXVxYUdBSmxMX0tEN2J3S3FDM3pvM0ZheXFZeGlkT3drZHo2UTBCZnBJZmU1XzVOQVFwWTNjVGhGd9IB0gFBVV95cUxONEZZUDZ6Yi1VamVOdTZmUFpiUjJHMS1xbDNobnJGRjY4X0tmVmtyOVlSeTBGRERTRWRBN0V5QlFPZVRIUXpXWFBnQ2JiQmdKMVhua0djWjQ3cGlkcUYwRGw4UVhwQ0Rpa0RaQzZsVjl2M0xVLUtBQlBPWUszS05MeXVEaHV6Njc2WHpqOVN1cHN4TG1haF9UNmtvSE9GWkNlQVppeEI4TWFEblg3ODFhLUxpNGtLZXZqWWhxUmFaS24zN1RicnFLTDFtb1E3eHJOekE?oc=5"
-        },
-        {
-          "title": "HDFC Bank, Times Internet launch entertainment focused Pixel Times credit card - bfsi.economictimes.indiatimes.com",
-          "source": "bfsi.economictimes.indiatimes.com",
-          "source_url": "https://bfsi.economictimes.indiatimes.com",
-          "tier": "B",
-          "published": "2026-12-09 22:06 IST",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcFJFX3JpME9WRTR1YzVUNUFrbUUyVjFxdTd3bWQzUDAweXFmUlN4dWdyM3J5V3p5VkpIeUZMS3c4c0pJdFZ2elRqY1QzOG1GTk0tWmpCMzFxUjJYelpPTENtU3VseGJyeDRIV1BQTC1wNGhGb0RfWFVlT1N3XzR5S3dJRzNacTdyMW0xZHJCU09JM0Vhclh1ckRRUVJUc2hYekV0aFdydlZRbjNWcVFVWUpVTEwxYUM2NllUWnBmNE1fVE9iaGVFSTdHRkhVTS01a2RnVNIB2gFBVV95cUxPWVhtYTNNTXItRzY3c0NNYUpBUjFTeXpjNVAxa2F1QTY2dDRXVVM2bURDVHZ2YzU3YnZsaWpYcDFNNkd1NzJDX2hYc0JmQ095YVBLSVNNOXhRT0xDV2tCY0FGdF9KX0lEYVBuSHNvLVpfeW9FYUhrNGJyY0ZXbmJxYmFhV29PTHBnbVFUUzNLblFUQW1LOXdpZnJZZ1h0bk9vc0ExZ0I5MmY2OFpoSVZhSUJndkFpSHRtTHhNWGY2Zm5Nc0hDRkZaSTFjWTZ5U1BxUFlKcE1uRnA3dw?oc=5"
-        },
-        {
-          "title": "HDFC Bank shares in focus as Macquarie flags management churn - BusinessLine",
-          "source": "BusinessLine",
-          "source_url": "https://www.thehindubusinessline.com",
-          "tier": "B",
-          "published": "2026-12-10 11:00 IST",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdnJ3ZVRmNkRFRHd4aWNRS3VXRkVGeldOdG9QUklxSFhJY0lYRmo3THJYeFdyX2ZCWjVZYjZ0UGY4UWNZUW9JQm5HWV83WXcxakJydWQ4SzI1WXhRcW9wX2xUYS04MEZNbWZ1SnlqamxtNGFndV9PY1lDd0dOYXRXcTlLQlJrM3RDRi1ITEs2MzJDVFlnQ1o4cWQ2a0QzNGFpUTltdTRQVWp3bzBLZUhuSFd3bGtOcXgxZXdlOWNCMThodnpN0gHLAUFVX3lxTE5sVDZOOWlaRGItTnlIeFNFUHc5Y1Y5SFU5YkFiZi1oNHNQNGEyakZMZm5heDE1SWpYdFdEMUVkdWVpTXM2bGpYdjVjRnBSa3lRMzNiWUZHYWdKcFRCLVFOUDAyb3U3MmdONmpSSElZNUxLbVNqNVFxbHJNU19ITUhpNnhWSExiY19Kd19KNEFoZXk4a1hKcHlnNTFjMjhROWoxeEE1NkdHRlNvT2hqRUZIbkJFMl9NNkdOMUNuUFJkQ3VWWjZ6OW1YNjd3?oc=5"
+          "published": "2026-12-14 12:32 IST",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNHRoQWw5UndUMFZjRkFqTS1kVlhBSjFIdHhUWmtYUWE1Wno0YlMxZnMxdDVGTVdFUWpTdTNfRk9JaC1BLTE4dUxQaGxQT2Y0d1hfWEFhSE9yNkg4WFRpYkpVQng4NWowa2F3VGoxOHhkMFh6M21WZUFfV3U4VmlyWE9RZHdCWVgwaXRxUGlycnJjVWFKQzhLWFVpQW1lZW5USGJoOTlYMUR0RDJYaGhJZkxUTW9QMl9neTRMc0Nad9IBxgFBVV95cUxOZmhtNWJLMTlTNUpIRGxIS3VyUzNfamR2WGo4WUhjUzlQOTBObXZBSWF4SDdILWZxb0RGdk5lcDNoZUl4MUU4VWg2Vms0emJ5M2U2Z0tFSmdLdVBLbzVsa1VfXzNsU1F1WVNjQzBZYzk1cERCZWY1QUZuN0p6eVpGZVJrSVhKVE9KTXFrNHZKc1d3SnJxdzU1NFpHcVN6WmNabHhmc1Zoa2JkbWUxSWlCTE9XcG4tMFZ3eVktenBvdGZvelRXOVE?oc=5"
         }
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=500180&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=500180&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": [
@@ -578,21 +570,13 @@
       "name": "Muthoot Finance",
       "price": {
         "status": "ok",
-        "close": 2491.0,
-        "day_change_pct": -2.97,
-        "week_change_pct": -0.76,
-        "volume": 1631896,
-        "as_of": "2026-12-11"
+        "close": 2469.8,
+        "day_change_pct": -0.85,
+        "week_change_pct": -2.57,
+        "volume": 370071,
+        "as_of": "2026-12-14"
       },
       "news": [
-        {
-          "title": "Muthoot Finance, Manappuram rise up to 4.5% as gold rises for two weeks - Moneycontrol.com",
-          "source": "Moneycontrol.com",
-          "source_url": "https://www.moneycontrol.com",
-          "tier": "B",
-          "published": "2026-12-07 12:41 IST",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUGdVSV90TW5HZ0lQZHl1ZkpwQ3FySndSMjlxTzd2VWcyVVFNMTI3eTd2QThIendsZmw5dlA3WXNoQm9FUURtVUVxUC1wVFZ6NmRUdG1TVHQ1Z3d0X2ZSUkF2dzZWNmxZRHJhWHlBT1V6MU1UR0pDRnJPbGh5end6czF4SFdrYTE1akw3N05VWVNQWGhhaHJiX0k3Sm9xYVk2RXFndUdYWkJNMm9DVjFzMnFjd0kxNnlnLXhzOVYxUkE4QTRmakVpMVBob1pBOW_SAdQBQVVfeXFMTjdxMEw0T3JvX292dHlrb2dzTEZMM2hTaUVLcnp1QlpJWmtDd2I2cFh3RjdTb1h3Q0dXMjIzX1djcGlfSXpHQ18zUnp4X0Y3NnU3Zkd4eDZ0TVl4azdyamZBbGlmby1uZEpHUzdqYlkteFFFMUYxWVN0SXdvMUxZWk1rckh2Rk85TVBlbnBweENzeV9NSmx6NUxGaWdGcTdoSUs1TDBMQ1N5VEVQY2pYLXNIajFXcDktaC1HTXNVNFlLSVN4RTRLVzVjY3NKWjlJZm1TOHU?oc=5"
-        },
         {
           "title": "Gold, silver prices crash for 2nd day: Muthoot Finance, Manappuram, Hind Zinc shares decline up to 4.5% - Moneycontrol.com",
           "source": "Moneycontrol.com",
@@ -608,14 +592,28 @@
           "tier": "B",
           "published": "2026-12-09 05:36 IST",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZGtFa1UyWFk0bEVBVnZ1M1V6VFN3Q0N2bGdYOTNMVThVd1NJc1h3LUsydFFqOC11SVNnNjBJakFXZ0d5bElrdlJ4ejkxZzI2ajhkaGlUdzRaVTdiRk94RjZ6TndqWEFBN2QybHdiZGJTWVQ0OVdVcDZFNERWSVRWY0lleGIya2JuTVJMdjdJeVVoV0hkT0loQXpBYU5Da294YnNtTHB0clRxTnQta0lka1pwQU1ubE9H0gG-AUFVX3lxTE5fajQzdTU3SVN6aTlYUjU1LWt5STNEdG5Uc3Z3TEZfSml2aE5BVlRUZUJkbDRCZUEySEdOMXpzR2Q2aVl2ZHIyMTZkY2JIZlB5TEtZMnpkTG1xREVqQld0UWFnalluWGpFQUFYcGhWWnJZRFJkRU5ySkptdUJpUG5ray15YWt1aERyUEpGVi1taVBSTm91MGFWZDhqNkNSQnF0dFBzSHFIcS04bUk0SGRXaWdHVmNEOEtBREJGaUE?oc=5"
+        },
+        {
+          "title": "Over 500 candidates secure employment at Samagra Shiksha job mela - The Hindu",
+          "source": "The Hindu",
+          "source_url": "https://www.thehindu.com",
+          "tier": "B",
+          "published": "2026-12-13 22:33 IST",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYnc1cFU3SGhRS3dURHZzUDJSVnNVeUZXQW5PUFZaUlhrbUg4WDExZ1VNY3hSV3BfYjFqVXFLcTEzNkN1d1BrN2N1Q2VWRTE3anVCelYtYUNFZDAwUV90MDdVUXE0T0dRTXlsMXBVUHN1d252V2UwVGRGVkNXcjktajlIWDBSNkJ2RjdYRDZnOTRVcUYzMkpuXzNUYVVLU1NOdGw3Y1RHazhpVWV6Y1FhNUl3V0JvRF96RUN1bi1mYlZncEx3Tmo2bEt4NWxQQ2dheWltLTRB0gHWAUFVX3lxTE9idzVwVTdIaFFLd1REdnNQMlJWc1V5RldBbk9QVlpSWGttSDhYMTFnVU1jeFJXcF9iMWpVcUtxMTM2Q3V3UGs3Y3VDZVZFMTdqdUJ6Vi1hQ0VkMDBRX3QwN1VRcTRPR1FNeWwxcFVQc3V3bnZXZTBUZEZWQ1dyOS1qOUhYMFI2QnZGN1hENmc5NFVxRjMySm5fM1RhVUtTU050bDdjVEdrOGlVZXpjUWE1SXdXQm9EX3pFQ3VuLWZiVmdwTHdOajZsS3g1bFBDZ2F5aW0tNEE?oc=5"
         }
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=533398&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=533398&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": [
+        {
+          "headline": "Clarification - Financial Results",
+          "detail": "The Exchange has sought clarification from Muthoot Finance Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following:  The response of the Company is awaited.",
+          "date": "2026-12-14",
+          "attachment": "-"
+        },
         {
           "headline": "Copy of Newspaper Publication",
           "detail": "Muthoot Finance Limited has informed the Exchange about Copy of Newspaper Publication",
@@ -630,21 +628,13 @@
       "name": "JM Financial",
       "price": {
         "status": "ok",
-        "close": 109.79,
-        "day_change_pct": 1.49,
-        "week_change_pct": -0.38,
-        "volume": 3139233,
-        "as_of": "2026-12-11"
+        "close": 110.0,
+        "day_change_pct": 0.19,
+        "week_change_pct": -0.09,
+        "volume": 1976480,
+        "as_of": "2026-12-14"
       },
       "news": [
-        {
-          "title": "JM Financial Share Price Today, JM Financial Stock Price Live NSE/BSE Updates - The Economic Times",
-          "source": "The Economic Times",
-          "source_url": "https://economictimes.indiatimes.com",
-          "tier": "B",
-          "published": "2026-12-13 02:44 IST",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWkVfYl9zQjkwdkxBOTJObklVaDNGOE1XUHhoX0xIUFhabG44UUc1ZlJLZmpxNjctOWdqV2xmdWE0bWdzOXFvUXl3TGh6M1ZUT2lQTGN3aUh5Yk1fVS1HV3hsbEd1YkppOVNuT1VxZVNOTVI4emhRLUMydGRfOEJyUGJqWkFXWTA?oc=5"
-        },
         {
           "title": "Dixon Technologies Shares Tumble 6% As JM Financial Downgrades To 'Reduce', Slashes Target Price 16% - NDTV Profit",
           "source": "NDTV Profit",
@@ -652,30 +642,6 @@
           "tier": "B",
           "published": "2026-12-09 13:15 IST",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMDlaTnM2YllOblNid3lnT1dLSjEwLXQyZ3lTVENfRmtjLVItRHBnNGxuRVNxZUZrYkc0ZzBTemUwRnA4ZW1jVlE5bnpkLXplTWxYN1U4c0lnZ1BoUTJvYzRIWWZTSGg0RVRvd3AxRVVJbVpZejJlWVF3LXBVdjdUWkt0cFAxYTc2OUpBVXlZR3Jlcm4zTjVYb3J3U2hUbHlUdVY0SWRCcG9tcHZPTU9JaVRqWW42ZG9HVmV3TFpqRDZQU3l0MUw3cXRid2FJX2t3dkFSckVQYWF2bW5iWEI5a2hYQUJFdzczYnhJ0gHzAUFVX3lxTE9pMk85VzRyX3RaTkQtR21pX1FENE1WWmlfWkYyZHRweFdSVlkzMFR4UldCRG41UWlIRXJpLXBwaUhaVFJDUzFLN0dwUDQ4ZnoyNnhIVUVNaEdVdjY1QlltY09RX1lxeWF5bk93ckpTVTdDcjVjRjluZ0pYVHFfbnJKMkttOU45N2Nfdzh0VGZuMVdBaU5Bc2JzTlJPRmlvWHVVWUtvZ0hZejRMSlZoTWc1UDlKU2o3YTd3ZTE1YzRqMmJ0X1VXcTQwRkxoYU92Vl83bzViNzhXUlZwTG5mUDhrb0RmMHNPRTJXYUVwcmNzaVg2NA?oc=5"
-        },
-        {
-          "title": "Dixon Technologies shares fall 5% after JM Financial double downgrade on two key headwinds - CNBC TV18",
-          "source": "CNBC TV18",
-          "source_url": "https://www.cnbctv18.com",
-          "tier": "B",
-          "published": "2026-12-09 10:28 IST",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRWxJdl9OZGpqUldTQWdkdG1GZzBiN0REMTNhM0c3THA1UzNWZE54NnFLVHR6dGk0Q0RFQWhuTEFUSXh2Y2dyaWFPZlYxOHRXd0tyYmFtQ0RhV0tBamY0YlZ1bzYyVExFU2pHRkI5TUp0UTJfYmsxSXFTYThZbmtaanlDZUNzdmlHS2cwc2prZzBRQVNhR1p4Si1MUERTeUd5eFVWVG93UWo5WFA5RXpWNTFBN21ZQ0pwWnQzMjRYbzd6WkRMTXRxWnBfUjRLQVZxV1lKY0ZYX0JRQm9GOXROS9IB5gFBVV95cUxOclNfNDRqUU5CMXBfUnUzS0ctOHJKaHJ2WFo0a2ZkU0dBa0NXZS1LMURBT0c1RFRMOV90bHJyNmVBbWY3c1d1NVRaaTVYd0NVTmVSV1ZIdU1LNVZtN09PUUE5WXdLT0xNRmFkOWVqNXFjMjNfRFRDdEdoRXRicGstR0VOM1BnN0NSNmp3dXZKaG1LUG5kQ2VJcE40b1NYM1doVEFRa3JHODJYM0o5cFp3c3JyS2lzQmdra0xtUU5YNDZaei01VnlhSnQwWGZWOU9taXNwY3VxQ1QzNDh0cEJmQlRZcm9SUQ?oc=5"
-        },
-        {
-          "title": "Swiggy shares rally 10% on Instamart scaleback but JM Financial is not convinced. Why is the brokerage cau - The Economic Times",
-          "source": "The Economic Times",
-          "source_url": "https://m.economictimes.com",
-          "tier": "B",
-          "published": "2026-12-09 11:39 IST",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQTEVkNkxncEVjbm00ZmxwX3ZCZjE1OHZQblNLZ1RSaV9IZ1F4VklFbHFBYUlqeU5YNjg4UUZMNEpyX3JIbWhJTXdHUjhIQkR6OXA0ZGZwMGhiOU9SdUpIdWR3VC1mb2pEVjNTTHV4dWZPaGZKeE85VkRJbF9ZQ0JLVjNSanAtS0dQa2ZEUUdOTXd6LS1lREJhSmhXQTAtdHgwN1FDVTFuandpMmhBVzVfQlRWTEV3SlZhdnFBMFFXQmFLb3lGamVhNmdkR3JxTWl3VHFIdV9hUkRqdFgzZlgxY1hoZlJoNnktTVRHZE54NlpPaDJFOXp0ekZBVUNoSzJEZEVHVGhVTlJTMi12RTRsMDBFZ9IBmAJBVV95cUxOU1hNcHJJV19oYnJjZG9RQjFUZXVQcTA1dWg1Sm5oYm0xVml1LURFNjd2LWtKTlIxZ2JjQ2JkdkZibURZd2k0N202dElsYjlQOVVCdjFDeWdnRW1UV3FxdEZnd1BhREZYOTB0b2E5c3YxbFZJTlVJaWdRUEpya2VubVVvMFlkM20wZFN3ckV6aUI1R1lESm5iT3l6Rks3X2x0eTJuaS1KSC1SU3BDODdrUU5uQVJKSEZjNWhYQlNyV2YxV1VLSndYajgxbUlrV19Xb3doLTh5M0paZWIxdnc0aTZFVl9aYWpsRm5IY09CbkRpV3ZQbDExck5lck9laEhiMzNGRkJ5UnBELWNwR2UzOWNza3RWVm5E?oc=5"
-        },
-        {
-          "title": "JM Financial upgrades Data Patterns: Can new capabilities and AMCA trigger 21% upside? - The Financial Express",
-          "source": "The Financial Express",
-          "source_url": "https://www.financialexpress.com",
-          "tier": "B",
-          "published": "2026-12-10 16:12 IST",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaVhLNS1TOHFIZkZ4VHhIZWNLcEZ1bUJZRV9kWGhQRm84bm5pZkRpRG0xLW9SWm8zSUV1clQ5bXAwN1NJbEJxMUtrS2hTdm96X1A1RVpyZTdnRmd6Y2tkSVpRR3JlRXJLNDlwaUpOVU1QNTV3LWRIaXpEc3p4OHNsZE1aUVhFSFhLTXNUTmdSMnRldEZMSlpmZHpVeHJmd2hEUWREOGZVV29CaGF3aW1iNHlrdWFoMlZxaEpZX1pnV3R2TmxIcGtidFk1VVLSAdMBQVVfeXFMUDRlVzR6eXAzVTlENjRfSExRWGotOVZJeHh5N21PYVNkX29wVG1HR2JZRG9MeDFsNzA3cG13c3g3VzJlY1B5amt5V0RSejh5NnpnZzFqRDRMRWZnM0NyZmkyS19xY3NDc2Z3dDNDWWVBTmZwM0RQZHlJaVZTZEs1QkN0MnNtZ2dPb2R5T1B6bm0tMEdHRWdteFpfeWhlS1MtR1U4NEVBbzJYNkFkamVjZ1VxVVdLd2t5NElrZ185NjJjVHFOU0x6eUgxTHNsNnY0djBjZw?oc=5"
         },
         {
           "title": "Dixon Technologies shares fall 6% as JM Financial downgrades stock to ‘Reduce’; sees 9% downside –... - Moneycontrol.com",
@@ -686,20 +652,12 @@
           "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQX0tVc29rTjF6QlRwZVJlbVM1em0yZXYxWGlzSTNCM0RLeFhVNi1LRy1WWkJkUnNtODh6MTFqS0JmQmRiRnIxM09wWEIxYjF1ajdVZnBjSzNuZFFIYUgtYjA3TnZBTFBiZ1lzRUNHTVVqSTBNVEVvemFSNVhkMnFNbTJwTmQzQ3pYclRielRoVWczTzRFSzdPUkptY250Ry1RRFNsYm12dnlZZl9IQkRHSVRnSk8wZmpLakE1amhEWmdUbGFGQTlIQndmcHNQR2tKY1ZPbk94bksxMUhjcGRyN2RxTWhzTFh6eThKTTFSejRNSGhHTEFCNnppUmE2YmwySDlBclBURzBlTGxyaDYwRdIBlgJBVV95cUxPZndDcHhveWx2SXY1STRWakJSS0pacE5nTzgtTjZldlA3eks0WVQzZnJPN2VOYWtxUWFkdEh3TmE1aFVyYjBWUkRKWk9yekUtbmNDc3VMWGhtM0pOOVhhN25DVHJ0R29lTENoNExSdXRzdVlDOTExd0ZqSGlQdnQzRGdxeFRkSkJ6RnNrcEJQS09vcUpybTl3ajk0LXJqeml4V1dKTTdfTmk5TWdlTnFsVmxFMUg0SHRvX1ZqUGNKdG1BcUFUWnByNnZ4VVlabjREMlJQLVRjTkFieHlpbHIxb0JlWnhZZk9vNS16X2RZWEkwck5NM2RIR1hqYjNBM1BzVmtEUHBISGlvVEY1ajZRb09NWERIQQ?oc=5"
         },
         {
-          "title": "Defence Stock To Buy: Data Patterns Gets Rs 5,600 Target As JM Financial Turns Bullish On Rs 50,000-Crore Opportunity - NDTV Profit",
-          "source": "NDTV Profit",
-          "source_url": "https://www.ndtvprofit.com",
+          "title": "Health insurers face a test of renewal persistency as post-GST boom fades - ET BFSI",
+          "source": "ET BFSI",
+          "source_url": "https://bfsi.economictimes.indiatimes.com",
           "tier": "B",
-          "published": "2026-12-10 09:59 IST",
-          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOcHppOTZGNnZVdC1DbmxJaFhQUzZqOTF4cFZWaWp2S0FmaHhsX3Fkb3JoV1VkV2R0Y0RtM0tXdjlNUmMteHVkaXhYZFg3MG1vSmt4SEM4UUh0SEZqVXRsMzRXVGFmSl8xc1N5MDZKcl8ySU5TVHFVLS1FcTkxNURQX29lN0paYnZ4aV9LVGdybzJUcnZFYTkyVEtha0JTTU1Wc2NodEhaZWxjVlo0b09ieG1wN3JoQnQ1aDNkMjgyZ09oeGdNU1NvN0ZfT0czTTNvaC1qVGVFTWVMQmg2UTY2dHVpOEVKang0YW9nWTliV3pscm9iVzFFQ2Y0Tmdhb0tPOWtFNG9nWGFlTnJMa01QMnlDU2owMU8zV2tkX0x3NNIBpwJBVV95cUxNdjh3a0ZfdGdKV0ZSZWlham9Fa01vS3hqM3JONGstNHV6RFk3d3JvSUZvNk1lNTdjejBDWnBobWN4a182eE40dlRBU2dPN3VRNzl1aHBFbzNoT3hiTHNRMmF6ZTBkM09PSnFiQk5leDdrQTBKRjNFYzJwWFZ0cHNvcHBRRGI1TzBCZlVuNkd2YlJFN1VYaUMzczdMbkZBcmJwWkQ5TkRyRVZoZGRIRmNJRXFJeFp6WEdlcUxaTlpMbkhKSFgzLUIwLS0zSnI3MzNZWE5lYUxEQS1MVVNQRjhCOER3ZGlIc3RvaVloclBRM3FUa2lmNFQtazh5dnFyQy1uRmROYW0yV3RNM2hlMlhwOTU1X0hrX3h4VWstRjRzUWIyZVYtWFA0?oc=5"
-        },
-        {
-          "title": "JM Financial initiates coverage on this ‘growth engine for Anand Group’, sees 28% upside - The Financial Express",
-          "source": "The Financial Express",
-          "source_url": "https://www.financialexpress.com",
-          "tier": "B",
-          "published": "2026-12-11 16:24 IST",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdE94WXR5TVRWYThtMWdaSEQ0YjhxMEJaS09pazNlbFdKNVVYMGktcktnX1JSNnM0aFpzQS1YWlptQ1ZlWkRJX0FHM3pzdDlVVnpTLWtWX2JMdU5vZkFjSkhKdUN4MUVUWUFPZGo2ZnNkVUZNZ0FRS3FrZHpQdjN3ZWN5RFQ4QV9fcHpsNmVhQXlyN2NQT2xBajl2Skduc0NfZkMzaGFRMFJfN096bk1Tc1FOaHd4THpvLXJMQ2o0TlN5cDZ6T0xPQURmQ2JSd9IB1AFBVV95cUxPZGVhSlJna3Z2ajhRdzc5Ry13OWlzWTJ5bnItelZIRnQ0Ri1kZGdFODBBU25xbklrTkpBZGxDcTZRTkl5SjdVZVVXZHpQZW5tcUhUZmdvRnRncHhaYldEbDNCWl9BTzVUT205N3JBcE9qSV9JR0M0d0pwVGxISi1VNGZFdUVlaFh2d0RPRWM4aVg2MkVJLVhzRDNSV2J5dk1taGZpVldYbWxoWWFwVUMyX2dOaE5qakNLTnJmdzlCbFk1b0JzdE9EakNjZmN1aVdDTy00RQ?oc=5"
+          "published": "2026-12-10 01:35 IST",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUDdOZzJ2MGtHVTZtQ3E5b1hyZGFhUEpEYnpMd3NKS2NzTjUtN045UkRsM3lsNF9ncEJ6eC1tMWRJT0ZFRWVmdHZra1d6OXA0OS1ZTkc3bXJVRW5Pb3BNenYycjYtSlJJS0FJeGVjakNBbHhiOHJNRlQ3N2xHSjdZR3picjNjTFdSaTVuMnAyU3k3Q1d6VHNIQ3NacFdiX2dZRlo4T2tucEhCeVpkX3ktTzBYYVBQeVhZWUJQajl2cTZkMUVaeGJSaWhLTWlYelnSAdQBQVVfeXFMTU1YUDFkRk5ZU2FoamJ0aUNWSFcxRVp4Z2pmaXhYbzhEVkFOYlNrSTMyeVFXRVBLZ0ZjaWNNV245X3ZsZUI0WjFxVnB2Y2FsX1Z1RHpGeWdYakpZZTFlMWkzSjQ4ZzFxWkFjdGdRc1pEeTVwLWJVT3laSkVKWTNHWjNMSHFuaW1TLWQzYkpuM2xaOUxaN0RYNnlNbDFpWF91blR1T0c3WGtzSkZCMWJxbU5DOGJJRFdWOTJSYk1RbFZZc0FaQ0tZUExlbjZDSWVxNVBkdUI?oc=5"
         },
         {
           "title": "MSCI Rejig: NSE, SAIL Likely To Be Included In India Standard Index In February Review; May See $1.9 Billion Inflows - NDTV Profit",
@@ -710,33 +668,33 @@
           "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYXRtX3BjSnpDMjVfZUNtaEVHb2VYaWdmQ05oRTNkZ3EycWwta3gyRjE1VHA2dzdLNUstcmVHaEZSRXlHcWR4V1ZxMjFZVENZalVOOHJ1blFySGVmcGtmUzBCYlNtWXVIOTJVajdNNmU3MnFveG9WTS0wa3FSeFFIU295eXhTVjlHS2hvRXNHWGVoY3dyeFJFSUtUQVQ5Z3RsUlV1WGIxNUVXamFJZkkzMTNocW1nVllDRTZXWi0weDZBVEtnckhKdFl1ODVlQV9xWGZkQV9QWXdURTdadVJoUHZJNURuVzBPZ0Y5SEhuN01XZWJXUGduczhCQzlmTGPSAYcCQVVfeXFMTTlvaEROLXUxS1dMVTl0U3pqQlBsdTlDcVgyNEJadndnUmxGbWhvZHhvZHRtdUpYZk5URFRjQXNKNlFqZksxVzI4QlN5R0h6YkdYOGlQdEtFTV9TalJRNHdwaWJuQXhfbUtSZWZFYVVMQ3gyN0U0bTk0dDVMMXU0LUY4N2hodUw2eDg1dzRaTVpYUGY4c0dycGc0bW50TmxfX2dCQ0xoOWxoUHkxb0dOYUJSNUdMbjlaUV9XRy1TZHBkLW9Vc1dBWjdsSk84VDJ4dXBBWDRoakt2S1p1VkJjRTcwVE16ZmVleEc5VEQxaWVvbTFpZFVIS2NsZmczLWF1YTJvQUlvc2c?oc=5"
         },
         {
-          "title": "LIC, Government of Singapore’s GIC, Government of Malaysia’s Khazanah among largest investors in Oyo paren - The Economic Times",
-          "source": "The Economic Times",
-          "source_url": "https://economictimes.indiatimes.com",
+          "title": "NSE and SAIL likely to join MSCI India Standard in next review, could see flows of $1.9 billion - Moneycontrol.com",
+          "source": "Moneycontrol.com",
+          "source_url": "https://www.moneycontrol.com",
           "tier": "B",
-          "published": "2026-12-10 21:38 IST",
-          "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOZXdRRHBkajdwQ005S2RCNWNvekhfeWszOG9KWUNtUnVKSTNmTlVlUFhHdnphSUpKamwzQ2JUSzduMUwxYXlJWTNFVU9iWTFSTXd5RWhxOGlmU1JqSUF6bmRHR0s2ZTFGZW5ySFdQOE5KWFF5bk1OQmZlSTNaTHZEUHlHTVlOZEhQWDdnbjFxQVdHZjhFRkFZY2l1MEhwb2hkX3FWc1NPQ2FJR2VLWXpOWHhxaTN1dlJyWDNMQ3VDaTFWeFRVam9BT2pSWGhwcW1UWlA3ems3LUdub2ZONklUMWZiazlzbzlQT08yTFRCYUlSa2ZTMmFLbjJacHp4aVJLMzRjanRIU1JLdWxSWHRQSmZ4QWVVdGFub25KUzByUV9kdldIYWk0bHBvMjhZUlFK0gGqAkFVX3lxTE5ydHY3MFlvNFl4WmxhVFV4Q01DbUJQeEg1QmxhN3ZlNG9sd2pRWXZkczFuYlEwajlVX1Qyem03UmswcDRZSU9PQ2kyT2lmRk5DdzEtY0tvdnJxcUY3a0J1dU4yMzRXaDI4dzB1WkUzT1VTOU45QmtOcG53MW1mWGFzOUwzaGg5bm9UQ041UkxxaEFVV3p5dVFrWTRCWWhFaEZzZ1JpbC1LdWJNTzhxcVhITjFPTG1qM2dQUDF5dWE5WnR0TkxiMFltTXlIMl9PR1Jvc3ZWYmRDemJoS1BRRTItVENHRWhVRlprVi1Ua0ozc2hvYi1mbG1OMmZFYTRRdm9MbW92aFhwamRLbmtBSnNBSDN6cU5WZ2w0Zmxyc0Y0SFg4dGZQYnd3ZHc?oc=5"
+          "published": "2026-12-11 11:08 IST",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVmdMQm9VbW1hSnVwZFN6aW11MTZBVloxa3ItQjdXLUJQblRRbms1bnZMd294SFpueXhfX2ZXYzFOM2diZzdsRm13alFQVzluQS0zTGVvZ0VYVkozcHdkNlZkZS1mUEN1bHRLMVYtQkkxcGVxbXFXVV9wMTFnaU1XZjlJZTJOYThKb2pSZkp3bndIdjUzRkMzRzlxTkp6R216S1NjeHItdFowMHhEMmhDeG9oWU9BazdqVTBTRnA1QmIyYlZDNVJuNkh5dk90THoxM0lkdTdLWHRjcVdIV3dUMUdMQ3VhTk4tMHNkWExBZ9IB9AFBVV95cUxQVjRoSl83cVA1aS1qcHFGRUtNVG1ILTNpbnBiU1NBYlQ0SlVYMkFHTGdNbG9DOThqYzNhVmZQX1lEdXJmbnhaVkNudUhiREdiNGhXSE5zS2dFQ1l2WGl6dzRsUW1DY1RZSUptR29hbkhSNEpWYWloR1hiLVczc2pPLVp6TlFIeDdTVS1RNHBiOHQzNjR3OExpcHlSa3ktbEtzRktZVndwN3g2b0RxVk1kaWJvOEljR0hDbURrVEdIMWZrNzN6cm40MkxobC1wa0JQRm5rRE9kaTkwaWJfZzJWYklPRXhhWmZrT3AzLTB4LVhydnZp?oc=5"
         },
         {
-          "title": "China is eating into India's textile market share in America. Can Trump's tariffs turn the tables? - The Economic Times",
-          "source": "The Economic Times",
-          "source_url": "https://m.economictimes.com",
+          "title": "JM Financial upgrades Data Patterns: Can new capabilities and AMCA trigger 21% upside? - The Financial Express",
+          "source": "The Financial Express",
+          "source_url": "https://www.financialexpress.com",
           "tier": "B",
-          "published": "2026-12-07 10:54 IST",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTnhLeHJ4ZWdORnVTMW84bU5UZlBJZEVVR01MQ2NuZnR3UXFrSmVReGNwSk1EWmpfTV9Za25zZUFUYnFPczRFTHJZQ0ZjZmVuQWlyRDRWaENoNm1ZR3lFZ0FaUWtwdzNPQTBRcFNqSU4za1FWdmVlSXU4SkhsTHc3emp2cm9rVFo3bU04OGVON1lJRl9vTkROOW5fR0JURVZic1hxaHBwWW1FUnVyZWU4S3lSbHN3LU9nRjFVU2w0OG9YMFdwYjJYWTMteTJXa0dJdHhvYTUxTmdYYWExNDRvbWZ3dlpRclVMVFA0VVZnZC1MVnNydzMyaWlQVkjSAYICQVVfeXFMUHVDdmZ2MUFfRlF4c3Q2Z2FLVUJvNUJvVmdjVjN5MHNwN1ZnVnhQb2tYV2E2cUZqX3NiZWt6cU5OVDdJejVRM2NHX1dHR1RrX1p6VFNhSGtSd0R5Vmdodl94STFHbHlDbzl1X1owSjJlYkN4cEhQcEhzdHVUbHJtRkozRDZVQ19jamRManpBRDE1YnhpY0djWUhSd1hISXZqNldsMU1jYUI4bWNWQ3V0cFhHN2VLSm9MbnU3bWxHZnluUzB0TTF5Z2lGQ0dHQW9SY2dVZ3VXbGJoTHY4MlNzNUlVYXRjTnJ5bFhsRkVkcW4tajB3VHBmWHNBdjVfcXNlRjJn?oc=5"
+          "published": "2026-12-10 16:12 IST",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaVhLNS1TOHFIZkZ4VHhIZWNLcEZ1bUJZRV9kWGhQRm84bm5pZkRpRG0xLW9SWm8zSUV1clQ5bXAwN1NJbEJxMUtrS2hTdm96X1A1RVpyZTdnRmd6Y2tkSVpRR3JlRXJLNDlwaUpOVU1QNTV3LWRIaXpEc3p4OHNsZE1aUVhFSFhLTXNUTmdSMnRldEZMSlpmZHpVeHJmd2hEUWREOGZVV29CaGF3aW1iNHlrdWFoMlZxaEpZX1pnV3R2TmxIcGtidFk1VVLSAdMBQVVfeXFMUDRlVzR6eXAzVTlENjRfSExRWGotOVZJeHh5N21PYVNkX29wVG1HR2JZRG9MeDFsNzA3cG13c3g3VzJlY1B5amt5V0RSejh5NnpnZzFqRDRMRWZnM0NyZmkyS19xY3NDc2Z3dDNDWWVBTmZwM0RQZHlJaVZTZEs1QkN0MnNtZ2dPb2R5T1B6bm0tMEdHRWdteFpfeWhlS1MtR1U4NEVBbzJYNkFkamVjZ1VxVVdLd2t5NElrZ185NjJjVHFOU0x6eUgxTHNsNnY0djBjZw?oc=5"
         },
         {
-          "title": "Rs 100 crore boost for Swiggy: 4 reasons why exiting 10 cities could prove beneficial for QC giant - The Economic Times",
-          "source": "The Economic Times",
-          "source_url": "https://m.economictimes.com",
+          "title": "JM Financial initiates coverage on this ‘growth engine for Anand Group’, sees 28% upside - The Financial Express",
+          "source": "The Financial Express",
+          "source_url": "https://www.financialexpress.com",
           "tier": "B",
-          "published": "2026-12-11 12:02 IST",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVzFKZWhVczYzb0NZZmhYeEpLeTRrNUYyR0xkUHhxam1kZk9IdEJ3SkxMRGtZcFhIb2FoQ1A0XzdqejBoNnBNY3NYNjFXenNXTVdCd1hRZFhtYnlQajFPbzlFbVZLV2NoTWpwZHVVZVY4YUhkUWs2aHFMNThDa2kya0tIQ2NFc1JCQWVOVnl5a3ByTUk2WFpMWmNOOWJOUUxxeGFJalBLWmFNczV4b0ZKc2xhNGk3WlBtWmt4aV9FM09ZckpleVFqRkJZck4za2ZJb3NBV2hqMkprVGRwdV9nUVFIOGNHQzkxYUU3WVVFZHBOdzNMc0ttd3pPWUZaOWxE0gGGAkFVX3lxTFBYREZpRk9SazZVQnRSdnJyQ2FiNnJaUFY2VW1PaWEweVo3QlMyTXRJU05MYjBYQzRpV1JyN19MQnNUSTAzVFB1eXVtSVdFZ2wwNXFSN3hfaUlwN21pZmloVTJPLUxiUjhLVjZaeklYZ25xbDJPZjhweVJhNkZ2all6TVo2a0piTDBkYmVRN0JVQUdRNzVlYUszTU9Sek9HR3NQWmdfc2MtdmJzejVuWlAwVXhmN1hXaGgtQXJwQWhCRkdac1FxV0VJN3pFZDFhdjIza0h6Y0d3SUpzR0FuR25LeWNTR0x0Y1NqbDZCVWVYanV6VENlQThsUjJQWC02VmlKV0FjQ1E?oc=5"
+          "published": "2026-12-11 16:24 IST",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdE94WXR5TVRWYThtMWdaSEQ0YjhxMEJaS09pazNlbFdKNVVYMGktcktnX1JSNnM0aFpzQS1YWlptQ1ZlWkRJX0FHM3pzdDlVVnpTLWtWX2JMdU5vZkFjSkhKdUN4MUVUWUFPZGo2ZnNkVUZNZ0FRS3FrZHpQdjN3ZWN5RFQ4QV9fcHpsNmVhQXlyN2NQT2xBajl2Skduc0NfZkMzaGFRMFJfN096bk1Tc1FOaHd4THpvLXJMQ2o0TlN5cDZ6T0xPQURmQ2JSd9IB1AFBVV95cUxPZGVhSlJna3Z2ajhRdzc5Ry13OWlzWTJ5bnItelZIRnQ0Ri1kZGdFODBBU25xbklrTkpBZGxDcTZRTkl5SjdVZVVXZHpQZW5tcUhUZmdvRnRncHhaYldEbDNCWl9BTzVUT205N3JBcE9qSV9JR0M0d0pwVGxISi1VNGZFdUVlaFh2d0RPRWM4aVg2MkVJLVhzRDNSV2J5dk1taGZpVldYbWxoWWFwVUMyX2dOaE5qakNLTnJmdzlCbFk1b0JzdE9EakNjZmN1aVdDTy00RQ?oc=5"
         }
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=523405&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=523405&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": [
@@ -766,13 +724,85 @@
       "name": "Shriram Finance",
       "price": {
         "status": "ok",
-        "close": 905.85,
-        "day_change_pct": 0.65,
-        "week_change_pct": -1.0,
-        "volume": 6520648,
-        "as_of": "2026-12-11"
+        "close": 896.0,
+        "day_change_pct": -1.09,
+        "week_change_pct": -2.08,
+        "volume": 4558444,
+        "as_of": "2026-12-14"
       },
       "news": [
+        {
+          "title": "Shriram Finance Share Price Today, Shriram Finance Stock Price Live NSE/BSE Updates - The Economic Times",
+          "source": "The Economic Times",
+          "source_url": "https://economictimes.indiatimes.com",
+          "tier": "B",
+          "published": "2026-12-11 02:00 IST",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObVljMllFcFhwUlhJdlA3aDJoS0Y4bUNIQmh5SHJGYkl6ZEwxX21pc0VtbV9BQ1paNWQ2N0hZTzZmSW9IOWNWVWY4SWNlQWNYYnV5WmtsV0w0S043cTlxalRqUDA0clhPT1VNZnYyUW1YUjRYc3VwQTdJLThwWTdTdzhqUV9PY1BFR3Q4?oc=5"
+        },
+        {
+          "title": "Shriram Finance and Bajaj Finance up FD rates - BusinessLine",
+          "source": "BusinessLine",
+          "source_url": "https://www.thehindubusinessline.com",
+          "tier": "B",
+          "published": "2026-12-13 20:47 IST",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc3ZqWmxTUm1VSlBLcElwS25MbFNTN2oxdDlfbTNDWlBYcUJ1OG8zUEM5aVF1TmgyM1p0aFFLdDUyVUlodkNXc2NaemhFRlg3clhkV0tZTWNmc3JlcjhqZU54RTlYSUN4ekZRSkZoTnlJNk5NUEpzcTd4djVnVi1WaE5rX29Qa01yTlNxY2w5Mk9NSXIzS2NMUlk1X096eXd6RGh0MzBtYUJJSVMyRjB6Ujl2bHZJUzM2Wk5XMNIBwwFBVV95cUxOMDlkV2lGbmwxQmVDLXN1azluYUhxd2dYMEdoTGUtUnRWcl9vX1JLNmlDVVRfWm5Xc1MyMWx4YURvZE1QZnRYWS1fcGtxTndpLXpRc3NoUXRGaUpvS2lGaTlYUTU2ZVpQeXR2cjAyaktib1Fway12WFdFNXFyaEFZYkY2S0s0VXhuRGtCSEFTa25nNGwxSG4zcTd1Z2Y4eURrODREQzZvWVJmWU9jZ2hFWDJGMWUzVUpQdlVCdUlRNFVzRk0?oc=5"
+        },
+        {
+          "title": "Shriram Finance Revises FD Rates, Offers Up To 8.75% Interest - Check Latest Rates - NDTV Profit",
+          "source": "NDTV Profit",
+          "source_url": "https://www.ndtvprofit.com",
+          "tier": "B",
+          "published": "2026-12-13 15:27 IST",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ1I0U1BYT3h0UFZFZjNJODBUTmZJY0pfRi1SV3hudnhpY1dNby1SaVBpT0ZFV1N0eENCWV9DRjJMd1hOZTN5NFZ2QVg4QmVVeXVNTTRtS3hKOXJrX1UwYkhoSjhuZ2Z0R1lGcXpTQS1DMlBwSTB0X09sQjRtOEZUc0hNTmNqai1McVd5Y0ROa3IxOGpWTVlob3FWSHh5eV95VE9VNDY2WFVMWi1pRmQ5VVEtYUdVSlY3TnlIZGljUnpQSE1rUVlqV3VTb9IB0wFBVV95cUxOdFg1bjRNVUF5NWNwZ2ZWZlpqdXcwRjhpbHFaTnpycm5RZ3NZZ2JhbE40dWQwRW03YVZOLVduWDBYZWhzZmlFeUhuaTRvZjV3NUhBeWRVNUhlNlJGdm94QkdqQUdIcjRYcnY3NGVYMzQwUHdsN0I4MUFlaVBjNjdzNDRITXVOMDkzU0FUSzIwMXdoVnBXSG05c0ZWeXFXc0phNmFERVUzY2J6emE5SGdObm1oN0ZQbTd5MlY4akhHbFNPWWtjN21JeXM1Y3JjdVFpZ3lJ?oc=5"
+        },
+        {
+          "title": "Bajaj Finance, Shriram Finance raise FD rates by up to 40 basis points - Business Standard",
+          "source": "Business Standard",
+          "source_url": "https://www.business-standard.com",
+          "tier": "B",
+          "published": "2026-12-13 20:56 IST",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRDJGM2FWb1NCSDk4X0o0RXNZRGZOQkpCYzByUDE4X2E0MTF5cEh0LTJtNFJQZUtNQ3ZCXzFpa2kyS0dBZjFPNFg0SWhnUGpLZjUwX2xaUkJ5Z0FlcEhHUE1QeU5DazRsaXh2OVRLVWpJYS1Xd1Q1N0g4aHdYNmNSTnZOSUE2ZEJTNVl2YjVLVGJmUGhpWTg1MVk2aUk5N3ppZko0bUR2THRQbkxwU2xPN3p3VlduQjVEbjF4VzNkZlNmdDY1RnF3bFg5RWRPYTlPalHSAdcBQVVfeXFMUFVCMHZxbEVLa24xT2d0Wl8ydmpQSjNPU29ldXpKQ1pRVWdzdWszSGEyZEpORkNSdHNNeGhlelhfblNlcXRGTEQwRkY5eC1aNUFfQXI1TWQ2d2tLMk5WUkswTXZIMEhqWGVlQzlNMlNRbndUU2hhWHpYQVdNYmM0bjFjM1psYzFTcGVoUWlYZ3c5OTVpdzdJZzdsMGt3WFcwNUNXb1ZDd0Q0aW5YWF9ESXRjSU96bmJtY1JyY0R6aGluejhraFk4Q0VMOFBIaW1WVXhpR3lXOTg?oc=5"
+        },
+        {
+          "title": "Shriram Finance hikes FD rates by 0.25%: Compare fixed deposit interest rates for senior citizens, women across tenures - Livemint",
+          "source": "Livemint",
+          "source_url": "https://www.livemint.com",
+          "tier": "B",
+          "published": "2026-12-13 15:20 IST",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNN2lNaW93MUoxUkNLckczUTBLcUxhT2oycHh2Z0lFQk9oV3VQUkt2MF9yNFRDQU5wYWRmeWN3TUkwMFdEdjNxY1FBbGxZbFVNMngxc0RodERDVFlUSklIWXJTNU5yUXd3ZDE0M3liRW9EY2RDZF9ITGdsNWRPM1VSUEs1bkZKRmVMWDBmMVB3VTN3ckpjakNiaC1yc1ZGS0Z0T0x4MDZWdk4zV19MWHByazN6clZBcm80SE15VUhYTVBheHdIYmdVUVMxZ2Z3b1pTdkVzV1YtcURmRF9iMnFaelp3ckxYR0ljdFFsTk1lanQ2VHRRbnIwQ1c4UlFmUmxRY2lFMVowaWhHWVJZendYVUpn0gGXAkFVX3lxTFBjNFRXekFvcW9hWldWYk1vakp0UF9BLVdUZXBYbjczTlprTjRtSWpvcTlnUkgzRVEtZjNDVTZBR1BLazZjOVJ3WmF2NmJ0cXI5R0VuVml0M1BpZXp5Mmd6M0NYT2NfSjAzZG9Kai11QUJDNUczRDFkZ19TU3hDWmFNWnd6THd2RDNWYXdsVHdFbnIwRFlrOXZiTFZuSlNmMEcxM2d6Q1RZckZGR2VxUm1zVzBZaGlMZ3hOOV9KMlphNjRqQ3JHTWtTSVl3ZkJ6ako0WmRTZFhoQTNINGdBUDVOQ2lKYnBtc1lWc0tnc0pQX3dJcUZrV2l5ZkRxYzFna0FYOUl1TV9TR0ZoLVdHdEtQRi0tbjhUWQ?oc=5"
+        },
+        {
+          "title": "Shriram Finance raises fixed deposit rates by up to 40 basis points - CNBC TV18",
+          "source": "CNBC TV18",
+          "source_url": "https://www.cnbctv18.com",
+          "tier": "B",
+          "published": "2026-12-13 18:48 IST",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbWJNVlhseFJOdEp4LWNCcWplYTE2VE9rblNNN3J1czd1bW5VSTlNQTJ0U2ZhMml6ZWprRDRDUmdqallONXpndVpLak11c2N3eE1hOXJ4RkFUMk8zRWlrczVvbGxWeWJheklraGc5d2RfckVNRTk3dUJaWGJwTXN6N2VPSC1fMnhwUFdxUHh6Vi01dUlOM3h1VERBOUdxMVA5ck11Vzdjcm1GR0pqWXdoQVJOWHNHdjRmQnpkdm5ER0dpY01H0gHEAUFVX3lxTE9tYk1WWGx4Uk50SngtY0JxamVhMTZUT2tuU003cnVzN3VtblVJOU1BMnRTZmEyaXplamtENENSZ2pqWU41emd1WktqTXVzY3d4TWE5cnhGQVQyTzNFaWtzNW9sbFZ5YmF6SWtoZzl3ZF9yRU1FOTd1QlpYYnBNc3o3ZU9ILV8yeHBQV3FQeHpWLTV1SU4zeHVUREE5R3ExUDlyTXVXN2NybUZHSmpZd2hBUk5Yc0d2NGZCemR2bkRHR2ljTUc?oc=5"
+        },
+        {
+          "title": "Shriram Finance raises fixed deposit rates by up to 40 basis points - bfsi.economictimes.indiatimes.com",
+          "source": "bfsi.economictimes.indiatimes.com",
+          "source_url": "https://bfsi.economictimes.indiatimes.com",
+          "tier": "B",
+          "published": "2026-12-13 17:02 IST",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeWwtSFNwcFFWQV9Pb0pERHVQX3dDOHNxVDd2b3dSdi1sWUF1REwtYmNmY2pIdElIZU4zSkFUNWQ2Zm8wMHhYeXFLTnVSaEQ5WVhoVVFWOXpEel9zS2FXMXJ6X1FOWTZnVUdZMmtKQ0NDNHBIakNtM0Y5Q01PM3Z4RndKb0FkbFhIOUNFZXF2T2JsY2wyMWVqNHNvcGxDeFJsQzFNcVVfUERZZzEzblZmaTVXbGZJelJONUJDenAxSlZOSkZhT2cw0gHMAUFVX3lxTE5GTmF3N0ZOOWVzUlVlYlFtUFpRNy1vYmNlV2pGSnJtWTBVdWg0NWljbktHMC1WVmZRdExpNU1wWWV4NEtTLXUtdHBDR3FoYTBjb0RDV1lmRXR5YXZVYW1EckV6OThtSExhUXUxSy05LTRIYS00cWZQREVUTnFfQ3d4Zk5DTDJ5RHN4UWdmeTZwYWZCUGQyak1udHhBWGV4UUdJb2I0VnBqLW5Zb1RuWGdveDlhOGFPaWdGUlJLQVNNczdRM3NPeTdTN1JsUw?oc=5"
+        },
+        {
+          "title": "Shriram Finance raises fixed deposit rates by up to 40 basis points - BusinessLine",
+          "source": "BusinessLine",
+          "source_url": "https://www.thehindubusinessline.com",
+          "tier": "B",
+          "published": "2026-12-13 16:02 IST",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdXU3NDVKdTBIU0xxaDVNN1NQNVN2Vy04dU1BbWZFSnpXRVZUUVlNVnhRTzhCSXRZVVNESjJKb053STlpdWdhMGV5RC1vYVQ2cExnSG5nQnAwVXlXOWpPbmNuUFY2bi1VaE9aLTBLcC1oQmZCRmNGX0JwYjVmakM0TFM2dm1TcVN6aDZoR056SXRRNGhOdV82ZnRuSmFObU5UaHhINUVZM1JEVmsxbG9zSDk1eFNaWnRBZk1rY3dLVVdRQ2lQRlFBTGdLUThyTUhPUGZueGo1S0ZSd9IB4AFBVV95cUxNQkNHcUVZRVFjQVBOZHVRR0xPQnBtaWthVmlxTGJOaEpNV2o1VG5KMUlUVHpRblpaY1hzVkF3Rk1RcTQzakd3cDJYOTdYcTZzQ2NQQ3c1VXpZY2VsMzcwOWk0dzgtV203TXV4MnloX3NKVl8wOFNOaEVqb2gyMndURWJKS0drWTBsUmZRd2FHbEZ2WmY5MVB0LXF3SjZ0a0RLOUNiZzlGd0xPVDE0ZzRZQWlnNGJteGtQeUJqWEJ3aHRKVWFYOGYyLURPb3RTU0k1TkUyXzNUNEZFcF9laVktQg?oc=5"
+        },
+        {
+          "title": "Shriram Finance raises FD rates by up to 40 bps, offers 8.75% to seniors - Business Standard",
+          "source": "Business Standard",
+          "source_url": "https://www.business-standard.com",
+          "tier": "B",
+          "published": "2026-12-13 15:28 IST",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbC1wVnlkOXB2dXVZLWJVN1ZlVFNIVFp3TUpVSVRjNFpRbko0cFRPUlM4TE5iNU93MVEtanlReHNSZXBYX1JYUGtyczhaSXNIRHJkUTRtWTZmbllKbzAycG5LMVJ6VC1JWldrcEVXTHFRRUxrY0gxUThNdndOSVdUVllMZEVFZnh5ZDNaWHlKWG4tODd2bVoxcmdvUjY0ZzZDUjRzVktPeWxQZjlKRHJ4bmk2eDBxVm5MX2c5c1IwRnYtaEo1RUE4SjB6ajQySFhxXzVBczhn0gHbAUFVX3lxTE5oMXVsVDU0RlZESDRkRmkzZjdNZU5LSVdBemdMX05vLVFsUUtQd0NfY0VQTno2VHd4d0VXdzBoVDcxdTVLZVdNX0hhNS1OaVNTd0ZXNlJMVnZQV21NdmFuNlRSTmVUb1A5SjUybENJcmNIdUMwVnZYaUYxYVlsdXVFTW9jWUZFYU00ejM0WFNPYUw2YW1QRmFobWtHc1djNE14YmxaSlZVeENMMHRGSjJyZXdNS3NjU2lmUG9uRGpoOXQ3VDJDMVFJLVE1QUFKX09qX1Rhem11MUpCRQ?oc=5"
+        },
         {
           "title": "High FD interest rate: Top NBFC offers 8.40% returns to senior citizens | Check calculator - Livemint",
           "source": "Livemint",
@@ -790,73 +820,17 @@
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQTh5Tk91eTVEZGdidE9RYjJDVGJNSlhsdkVyUVFndkI3MVpGcWxjaGZEN3dwR3BkbVE1MDBhbGRKM1VZRkZUZy1SekNCaEJCelNRamVlOTh2c2dSQkxEeG9qRlJiSlVDYk5iOWpyS2lfUHN1N2VpdG9JMzJyTHpuVVlxdk1nMThzLUhZQ1M2OV93LWZKa0pwVHZKaWdQamRZN2NoeVJIanl6UFJwVTlURzdVbkxsNTlvTWtvREVHZW44ZjM3WXAzazY2MU1IOUVMd1dmMmFR0gHeAUFVX3lxTE5RbE5aQmJGcHRnTGlOY0tKSVZ0eV9tQ3pIRVN2T2g0Umh5aE9ZUF90MzRDcmp1MVA1VGl2dTh5YUp5YTJ3VEN3clRxZG52dXlnRUlxSE8xMjlSQ1lZcTZ2MVctek8wUGQtUmoxdWNXMGZqaEV4Yk1sUHdranNXeUZycU1PRXhzM3NYMnZvaDRkc0REcFBVdVhNRUs3aExlSy00QU5PQllMYllIcWJrblRRdm5GQ0luQ3N4Yl8yVm5JcmtfeFdVRnBRdmx2cTdSZ3plOW1rdzc3RnFKSkk5UQ?oc=5"
         },
         {
-          "title": "‘Will be happy if MUFG takes controlling stake in Shriram Finance’: Founder R Thyagarajan - The Financial Express",
-          "source": "The Financial Express",
-          "source_url": "https://www.financialexpress.com",
+          "title": "A ₹500 grocery basket in 2009. Can you guess the December bill? - BusinessLine",
+          "source": "BusinessLine",
+          "source_url": "https://www.thehindubusinessline.com",
           "tier": "B",
-          "published": "2026-12-11 08:56 IST",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdnhXYkZIUnFzOGc1NnVFUXhveFc4cTU0MjJQTndaVUZjSkRfVVpEMjc0Qy1oS2tzVWhKTEYyMFdWV1kyOHZId3pFQ3dtYVJPdDJJMWxBTWMxdmpwZExrWGpiMmNxRWJPSVo2U05ielNOSWlJMUx6X2dCRmpqVDJNb0kzckpQRk12VmVhcFUwcm9XbUhEMEtjRTVUVUlhbi02bjV3Z1MtcDhyMnlKWWlISkwwaWlOTW1MN2ZpTnVGaVFYRW9qSTU3LWJoUTdWcUhxU2ZwUzZVWXNWb0pkRGF30gHmAUFVX3lxTFB0a1ZVSWFHNS1EYmpDcmJFRGdqT1NISzdyX1E5Y25PV0dUMUJVd0NJTFlzY2gxNWt2clhIdmdvVWpobWJEcFgzeXFQMkJDVEo5d3AtYy0xNW5URzBfdU53OTdxZUlhbEt0MnZfVVZERU5HSXBZV3FiNGNrMENXTVRmTUhLUzBGT0FRSnN1M2gtZWxmMHJLRENQbU8zX2tJSGQwRl9ZY2hoelFrU1JoQm10aWJqTms3YnJzNDRxUDZHN2EwSElhT0RVdkFhOWtfaDdCYjJHd2RKdHZDWXRCbU9CQmtvS1V3?oc=5"
-        },
-        {
-          "title": "No reason to become a bank just to please others, says R Thyagarajan - Business Standard",
-          "source": "Business Standard",
-          "source_url": "https://www.business-standard.com",
-          "tier": "B",
-          "published": "2026-12-10 23:18 IST",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWkZZXzEtTHh3ZzZWcnJoX3owb1Y2dW1kbVFnQm1FMklzVEluSmgxSDlhekVLUUlITm5YZ0xRNTFIcXJhR2VhbzR2bDVRaVpRVkJiWG5QSXBEdEp3WjBTMkdkNkRickROOVRWM3lLbnZpM0gyMG5UXzlqODJ6emNqZlZQUW9zX0pEOGZaRFdWeXM3REc3WVVCdkstVDhVd2lnUFVRLVR5SjREbWY5VUdxd1J5aTV5TE5hMkZvYXFxXzZybS1xMGdEMXE5bVpnVHR0Z2xMOdIB2gFBVV95cUxNMnZBZHlIZDl3TWNDVThZT2hDNGc0UzB5QlpkaU5xLTF1LXhzc0NWMS0yejZXZXlwd0lSQzBGQ2tFNENIaE04d3BLeWlPeWRsZkpFOFVPVnVnel9kN2ttdFJidmdpOWJrWHhsdGNURWZjZjdZSzhWLVl1TnNFSGZHMkdBX3BOeFVTaFBVWmpZMFByZmYzd2h2RDM4aEVOcnZldGRPaWd6a2UwT05nazNzNXhJdFFxREhfVVJTOXhiRGZxcGJGZXdVYWZrcDNaUmctblNOMGFxQ0l1Zw?oc=5"
-        },
-        {
-          "title": "MUFG deal marks the dawn of a new Shriram: R Thyagarajan - The Economic Times",
-          "source": "The Economic Times",
-          "source_url": "https://m.economictimes.com",
-          "tier": "B",
-          "published": "2026-12-11 00:27 IST",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUmNYeFVfMG54aHdUU2s3Zi14NTU4eFRjdUJ2NHJQUTNFR3o0U291bFNyZlZkU0hpUXVBTDR3YWNsblJOWFZJbUJmNmZENlctUFE0Vmx2UFZJTC1XM3Zra3JpOHJnMmJLRFd1QmVoaExEUmRnLXlEZXJ3aEFRTi16cldZOGhUdEN1NEljd3JZdTJ4R3QzbXp1RzllYllPVENHMUYySmg1Uk1Lalo3cEpTLWFGY0tLTnRGNXBibW9CWWVRbmRzOWZMLWdiRTVBT0HSAdQBQVVfeXFMT0ZYSml6M0xacTRFRzRTTGNUeVNFMjZPbkxoZEJXLUpxMmlJaWxtSlQzblVpLVZ2RFFiUFJCUXlBRFhpd21rUVZKMEYzV2swLWkwRWY1Z1A3RlpkR3FJdjEyUVludkJaRkt0TzhsTGxha1A5dHo5RGlMR0VXWXZjbFljdG94QWhBTWNzSjBHTmh6R1pRX0tkS2xCUktzWURqRm1jQnRFQ1V1WjEtekdZc1hEaXFZZGEwdWpPMWJ2VXZOYXhGRDZWeHJjSkhFakxGb2picXI?oc=5"
-        },
-        {
-          "title": "4 small lenders with 30%+ loan growth. One trades at book value with profit up 41.4% - The Financial Express",
-          "source": "The Financial Express",
-          "source_url": "https://www.financialexpress.com",
-          "tier": "B",
-          "published": "2026-12-08 05:20 IST",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ0R4VTlHMmRJN19obFEzUWpsdjFhczRtSDhkS1ZmVk9qNDlxTWlwZkwwa196X28zVUpXM3d0Wkg0aUtkU2tGWjhFUGVNU2tpWERpdjVjb3FTRkVYclYyRC1RMENkM0g5SXBPM1JoZlVRSk1ydXpoNThPYjBOQjJkb1RVa1diY1VJNVpnaFVMYlhHYkJfSVJmdERjcmEyTzRFRzYxR2JfdXAwSWNvUHIyMkVIWnl1YmdZYmVwVlI0QmRyMGgzaEVzTkxXTmFPWmVTMW9WeHJNcElTSHJK0gHjAUFVX3lxTE9FNGtmcWNrc3J1cFhFdlg1WEVBVUh4Skg3T3lQVlVFeDA3U2xBVjlnVUoxQldIWDFzYm1SU1FKaEV5YklycHpkRXRBSklSZWZZMWtGT1dheVd4S2c0WGdqM3BfVGx2TThRZ21TdW1kWkh6d2NGNnFUZ2FfdUc4TElHRXZjenFoenJpVFZUTVNPcHlGLUlhLWhaN05yQ3pNb1NnQTQ1TkhpbkJqdUdYSUR5MWxzQnpmQ3NjYjlkVmFCZHF0X1QwbHNDY3ZFZzN4UGtwN0tHa0VUWElPRjRQc0VJSGdR?oc=5"
-        },
-        {
-          "title": "Petrol Use Up, Diesel Down: What November's Fuel Data Says About India's Economy - NDTV Profit",
-          "source": "NDTV Profit",
-          "source_url": "https://www.ndtvprofit.com",
-          "tier": "B",
-          "published": "2026-12-08 18:46 IST",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRWFVQnlacmZoUjdQcVR3NTFOOHRoWFFlOFFPZUllNHVOUTBSQkxHYWs2R195X1lCbkFLcUlGWmNnYTROZ3g5LWtNbmE3Y1BNbVNLTWRlcXRMdzBxU3ZReTlzTTdzTkF6VThRT0xhSWhEVi1faC1ISkp2b2MxNXItdzdQdnRVQ3g5eGwxT2NraGlhcHluaXQ0X2QwT3lOQVR0MDlfaEtVcGo2ZzNWLUJSMDVTTHhydUI4MkY0Qw?oc=5"
-        },
-        {
-          "title": "Som Distill Yearly results, Financial Summary - The Economic Times",
-          "source": "The Economic Times",
-          "source_url": "https://m.economictimes.com",
-          "tier": "B",
-          "published": "2026-12-08 15:39 IST",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHhHX3RqcFpBNk52TElQU3dab0tNYlhIeFJLLTlJS1FSaW1qMVFhMWY3SDlNbWljdDFJdzdZbjZpTThqanZoX1NhRGwwOENwOGIwTFc4dkNSQmJPWWRFQUxpOVdqYk95U1FGc1J4NE15ZG1peUFZTjZUUGs3ODhqeUZwdUh3R1FjQ3Vsa3RqR2p4VW8wZnZpY0RTUQ?oc=5"
-        },
-        {
-          "title": "Gold financiers Muthoot Finance, Manappuram Finance rally up to 5%. What’s fuelling the surge? - The Economic Times",
-          "source": "The Economic Times",
-          "source_url": "https://m.economictimes.com",
-          "tier": "B",
-          "published": "2026-12-07 10:09 IST",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZUpUbElNT2ljaV9uWjhid0JwTmxHbUVhOFptNVZKMVJ5bmdLRGx3THJJOXRDRXpfNm1ZMzI0VEtfenhqLVdLallwbE1FYzNBWTUtNDJ0bWkzZTFhMHIyc0RJeVczUjN5Q3I2SlY0bF9XX2N6WXEyVVF5ZEprdms0aHRFdTlNUjJMVk9uMHkyN3F6dWpsWWUzUmNRd21ZQWFGbEJONXZIOU9UVWUwS3c5Z1JPTm1ESTR5TkdldkFoMVBGVHRGTVZHWmRiUTZuUWJNb3FtZkRrbUNFWkJoQ0Q2VUg0SWV1SGw4ZHZJblJ6c2pQcHQ2VnfSAfsBQVVfeXFMUEM0VVFfdXVwdnRxQzJxVFNubnRTMVFKa00temYtX2J4b1VqQjJNY182eGY3OVJadm5MZFkzTjN1TXF5V1ExOW5DdzdJZDd0VW9RalZIOFRtMi1uSXhuWE1sRVlraXhFa01lYW12UTlZUzRNTkVreUllMjU0aHdOVzA0U1JWS0lUeklOTDE2eUk5QzlTVVFaSFpEQTZIRnNMMDdrdlFNNWJnVFFRQ2VtR3lhMWJwRTFPOUU1cGtoRHMxRmNkajRiRktUSXJsZXFDTmxIM2RNX05yOG9jNkpXcEJrSE9GLTJNalZpRzVXU0xaSXdwRmNBMWJJZ0k?oc=5"
-        },
-        {
-          "title": "These large-, mid- and small-cap stocks have upside potential of up to 32% in 1 year, according to analyst - The Economic Times",
-          "source": "The Economic Times",
-          "source_url": "https://m.economictimes.com",
-          "tier": "B",
-          "published": "2026-12-10 23:37 IST",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxObWRLV1lqZDZHRUE4cXJQWmhWUVhOWTJwcUQyRjJxVFdnSkRTaW5rQTZTaTVLSWsxWTZIX2Ficmx5X285cEM3VklZQktLcm4tYUR2NXdwdnRIY190Rlc4SDduTWZwdktFdkVBTmt0d0xoeFZRanZvODRramh4TVFXUnczOTlvSGJvMkFIWVQ5Y2NaOVZHaS05Q2VSTzM2NkFlb01nR1MyWWIycktkc1o2VWRXcm0tWlZvQ0UzRnVHRHBPMkZrQ0J1Q2F3V29hU2hVOE1nSE5HS1BtX1RrUEY3Q2V3X0ZoQ0NJcmE4dWRVXzR4NTNhbHgxVUZYWDhKZzhXZTVoN29VQdIBjAJBVV95cUxOYjhNZ25FYTI1RFpVTmNtajFOZ1A4dzNQUGwza0lMamdZTWRKTU1aNy1scmlWbV9BdnVHTzF3N3ZKMEJYNUEtdzhaQUhGZU5QRi0xaEVZM3U5dWZXd1NDVDJmZHRxeGVNOHJFTmQyMVhRM2tvVERHVGJGb1BPdGdDTDFjcVU2dUM1S25UU3ZBT2hDMkFCeWQ0ZUk3RjZQcTd2UDgySFF1ZkpMa1BEMEl3WGRLWkhyendQWklpT2VaS2RsTmxjRXpvbVJCLXhTenJRcWZhYWpJMklac1hORDhiZUdUQ0otdG9hcjJhaDIzSVF0N29RbXBRQVRXNzJyTVQ0RjJqMWxaekc0bE1U?oc=5"
+          "published": "2026-12-11 13:30 IST",
+          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNdE1JVFpRbExFZGhIODdwVmNVX0ZDRWliMkJuaE11Tktrc2FYeGFoZC1tZGNXMHNRXzRvOVl2Xy1kY1F4OC1NM2JXS2NjbVFnYlNOelVfOTJvRDBOUUVYMjNZaXM1OUEzMnBlUnJRenh2U1lKcnlnMThGeXhYU2FBTjB2S3ZsVFhCZlhrZHRheDZUeXllRGRDR0ZLMHRiSkN2RGp5bS12ZFMtUHBLemlIZDJJeThBclJQOEstVXphMDl0MW45TWdkSU54V0QzMkN3V282Qjlha1hsX3RVZjVKSXo2aEY1d1RnUEgwU1prSFltQlh5d2lfeHFnNXJwYzFvdEFqQXNETDlzZHpsSHI3ME5OSkxzWEhqOTl0alZjYnVBaENWSmxabXV4Um1XMWs5UGgtTGp6Z0lNZS1sWlFVSXRqT2t5ZG1uVVVOVTJna1ZYOWZfVll3SzE4SHEwMVF4b1N4OUdabldKNi1r?oc=5"
         }
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=511218&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=511218&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": []
@@ -867,16 +841,16 @@
       "name": "SJS Enterprises",
       "price": {
         "status": "ok",
-        "close": 2134.6,
-        "day_change_pct": 1.43,
-        "week_change_pct": 2.92,
-        "volume": 109702,
-        "as_of": "2026-12-11"
+        "close": 2132.4,
+        "day_change_pct": -0.1,
+        "week_change_pct": 1.92,
+        "volume": 44756,
+        "as_of": "2026-12-14"
       },
       "news": [],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=543387&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=543387&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": [
@@ -894,11 +868,11 @@
       "name": "Bharti Airtel",
       "price": {
         "status": "ok",
-        "close": 2024.0,
-        "day_change_pct": 1.2,
-        "week_change_pct": -1.72,
-        "volume": 4079179,
-        "as_of": "2026-12-11"
+        "close": 2003.6,
+        "day_change_pct": -1.01,
+        "week_change_pct": -2.44,
+        "volume": 2078998,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
@@ -918,6 +892,14 @@
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb0t3eFVaUkswcTZrUjBJdTBReGFhdVVrMUdYR0MtYnVaMEpPMGxWM21USU53OXNfNHJaZGEwV29MeFZuNWdhaUpNWVhjZktQVzM4U29GNkFVa1oxZ0pxSEt4Z1p3UEZsQkFPMTZ2eUUxRWpOX2Q1aUxaRmJQNEtPcVJRRWlGYkRFREVBZExjYWRic19XWTZtZFR3TGhTRDFXNjdwdmxZZGhRWV9kOTBiend2dmpkS0tUZnRnbTZOUzY3dElNTkNNanJWR0Ntci1heEHSAdoBQVVfeXFMUHNiUzZiMXJSSXBVQlljbGZjQkpRdGViOXBoZlRMVXZCMmdRRzVBbU1icnhjTFN2VEhKYUpaaFZBeWFjT3hqcE5GVWphYi0zOTBNdGRQSFVrb0hzdm1CY2NmQkRKd2N4V2RmOXlkSTQ3cUEtVzhGSmxFMjlzeHBUVlBsQ1ZQemZtU09PV1QwbmpnQ1VWdDBSeXdkR0oxN2pOa2RKSHJyZlk5SUFEakNjeHRhMFl6UE1CT3JhV2JzMWt4YURJSURoTUZBUHAtY3IyRnloTjNrc21LS3c?oc=5"
         },
         {
+          "title": "Stock markets drift lower in early trade - The Hindu",
+          "source": "The Hindu",
+          "source_url": "https://www.thehindu.com",
+          "tier": "B",
+          "published": "2026-12-14 10:34 IST",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRnpmcmg5QzNBY1phQlFTSVNtNmFRX1kycHlsemNHR0JuRmFHazRIQkphR2lWakdRTXpzX09tQXlFR25PVGM3eklLblVJRTNJM1FuMTNFcDJYd1cweXFNUHMxVC1RQmxEVW52c3hzNXNzaklJaWJrYkxBdzh2SUZyR0ZnNzh6blp3bE03NFpldFROckVUOVp6c01IVjhiOXBL0gGgAUFVX3lxTE1GemZyaDlDM0FjWmFCUVNJU202YVFfWTJweWx6Y0dHQm5GYUdrNEhCSmFHaVZqR1FNenNfT21BeUVHbk9UYzd6SUtuVUlFM0kzUW4xM0VwMlh3VzB5cU1QczFULVFCbERVbnZzeHM1c3NqSUlpYmtiTEF3OHZJRnJHRmc3OHpuWndsTTc0WmV0VE5yRVQ5WnpzTUhWOGI5cEs?oc=5"
+        },
+        {
           "title": "Rs 8 lakh crore in 5 years! SBI, Bharti Airtel among biggest wealth creators. How many do you know? - The Economic Times",
           "source": "The Economic Times",
           "source_url": "https://economictimes.indiatimes.com",
@@ -932,11 +914,19 @@
           "tier": "B",
           "published": "2026-12-10 06:45 IST",
           "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUHdZcWVGcXVIRDMyakxTc2dlaFM3Rzk2ajhqRDhGUG5Yam1idzk2cUhuWnJmTDhrVkpDRkNmU3NRSlR3NHdRNzdwZHYtQXFYbVBFbUFVVFF6Q2JrTFYtaEVqRUVUZVBaNWVYNkpKWldnQXRIZHVfRk1XZkdrbDVtRTlXZEt2QlZpTTAtNm9fazAzQmFkc2czM0VwZXhxdFlISk9mcERlblc2aGJRSDJJZmVUXy1kR1VRLXNBVnp4Y2xZSzZJWnlydFlVQWEzUDM1bDAyNGVXUTRkLVNRcjg1VjRFZDhrSHdwUFBvN3lEdFpFRGdkbmJfVnd2WnZNMjhFeUHSAYoCQVVfeXFMTllwR2w1dWlkaVkyRHc5enVTaDZsZ2VuQmFJVlFIUUNNenVadTdEajJUcGIteGRZR3QtZkZBRzU5S29RU1RveU45ckVOVWxHWmxDM05lTUZlSFBpNmlfVTNhajJDY252VDA1N0VxdTBFUGc4TWlJczd4MXJiaEFqYjVoYjFsNG5wMG1ZZmVBdHNlRVhVR0hWMlBEUHJTQVViajVDMExHbnh6QmlUaDJFMXJHVHBEZS1RSGhvZmNvdUkxa21fdVBwMHpWWWN5Qmd1RnpBalFZbHYzd0pXTjY0MW9wd2xMRHJTMk1kTU1OV0JsZXMydTRzNnBtNGF4NGhialB6ZnpzOThyV3c?oc=5"
+        },
+        {
+          "title": "Bharti Hexacom Turns More Attractive After Recent Correction, Says Motilal Oswal; Check Revised Target Price - NDTV Profit",
+          "source": "NDTV Profit",
+          "source_url": "https://www.ndtvprofit.com",
+          "tier": "B",
+          "published": "2026-12-08 11:05 IST",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQXREOG1pZFlEMEJ4bURMdlNEZHJ5cEo5Q1c2dV9vZC1sYXVMNXV6RVZ2OFdPTTIzR1R6WF9BNXEzZHlIZFNfN21EQklySHB0RzFfQ3VzMDNreUI5Q3BtOXBnWHlNZFdxeVRQTlRDbDFTM25FZkIzZ1Z1SWNRTmlrSktFamg0TzRmdWdjTEVzWmxjZk9MWXU3X3pFZ0N0bTJTaG1wMDMwWmNpT0pvVi1CX2lORjRLV0VLQWJUMVFCdDVjS01wQTBEU0xFYVRHQmxWYWdhcV95enZ3eWZYMkstTW04QjI?oc=5"
         }
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=532454&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=532454&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": [
@@ -966,11 +956,11 @@
       "name": "Astra Microwave Products",
       "price": {
         "status": "ok",
-        "close": 1784.4,
-        "day_change_pct": -0.65,
-        "week_change_pct": 3.38,
-        "volume": 262889,
-        "as_of": "2026-12-11"
+        "close": 1767.6,
+        "day_change_pct": -0.94,
+        "week_change_pct": 0.6,
+        "volume": 306998,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
@@ -984,7 +974,7 @@
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=532493&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=532493&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": [
@@ -1032,11 +1022,11 @@
       "name": "Fedbank Financial Services",
       "price": {
         "status": "ok",
-        "close": 127.45,
-        "day_change_pct": -1.35,
-        "week_change_pct": -4.17,
-        "volume": 967788,
-        "as_of": "2026-12-11"
+        "close": 126.48,
+        "day_change_pct": -0.76,
+        "week_change_pct": -2.94,
+        "volume": 496641,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
@@ -1088,14 +1078,6 @@
           "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRldFeGJCcWRMLWxNNm1PUzg5cXhXUTJmRktQQ0Y1QTJTMkZMZVd0S2p5LURwT1d6WG9lR3BpS3c3SkpKdXFyUnpXU2JTZ09maEN3STg2THBtY2RtQ1pIOEpHX1NCQmx0V3VFUlZtU0M3azJIemZjYWNtdHY5Q2dtNkwyNG9BTlRMZm96dF9USzZRMmpybmMwbllEWXltYnFTWVYwVjhCU19xaUJxVWxTZ0J5cDBBbUxWMXNzQmZiT2hlMFI1SllLUlM4em5GYnRZZXdMZVE1Q0tHaUotRy1WYS05MWROc0dsMC01QzJpMXlTd2ItMGZQbtIB_gFBVV95cUxOY1kySUJBVTBxRnFUQ3NZbi03ZXNzS3QyZzh4aTU3ZzdZS0xMcmxmY2xfdFN1cUVWaXJ5ZHpIYnVOSlFiOVozamlzQndxdDlqNWNjSl83WWU2UTNVd29TdzVXUEdiNm4tZ2N3c3BfNGlhc3JYWXdHLTZPMnJReEJVaFVUQlhoLXJHNGtmMURJemRfWGNISzBPdGVpRl82QlBGRm9tRUdhVkw0UUlTQWxLTzdmMDE1VHNscEstY3pYbjlydmtKdHJORUVLNWEyZ214b1NGNDB1Ynl2eUJQYjJUMEFJcUdTS3hZa2FuQl80R0w2aVNCVWdVa3Q4UlVQQQ?oc=5"
         },
         {
-          "title": "Round-the-clock trading looms, bringing headaches and opportunities - The Economic Times",
-          "source": "The Economic Times",
-          "source_url": "https://m.economictimes.com",
-          "tier": "B",
-          "published": "2026-12-07 07:38 IST",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNTJKR09reE9ieU9HMDA5SS13UGRoaDF1RzlKQ0ZhX0tNekN4UU4wdVRrbFZ2V0FGTldabWVxSURQWE9BcTE4WVZQM3lfU281WW5jVHNfOXNlY3dlanRjRlBxV0JXNHM1SEhzZjFjeXlhRGVad3VrVzlTN085Zi1WVzBlR3RUSENyZGdYQVZBenJsMXNRN0JzcXR4XzZGVEtNVjhFUlBObGJEVE84dnhYVGV2MzN5TUtkMElISV9uaHBRdEFYUXFlRnhlbzJzYnR1N2Q4UngtZWIzRkXSAeABQVVfeXFMUEFxWXo3LTAyMGhIUlpsT0hxQjNjcnZoTU9sTHE2SlhETVdGWjNkaGJTaTBuOWxNdDYtZEp1U2VkQ0JXUzQ4bnpIWGVTcmY0NEEtWmg2cEl3c21FVEduaU16MEpmTUJsQXI0SjVfQzFIcjNSZy1sOXhTYmdSVGpWYXBpbEFfdmp3WnJhclRITWtWZkFhZ3ZXQ1hiYWdYaEtzYTFpaWxHTlc3V0taUVY2U0JTQ1lXTm40a3FRR3hxSlNPU3Y4M0N5Y29UYnY5UzFjelpheDVRWnFjNVQtYkFld3A?oc=5"
-        },
-        {
           "title": "European shares open higher as oil prices extend decline; Thyssenkrupp falls 5% - The Economic Times",
           "source": "The Economic Times",
           "source_url": "https://m.economictimes.com",
@@ -1122,7 +1104,7 @@
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=544027&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=544027&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": [
@@ -1152,28 +1134,20 @@
       "name": "Force Motors",
       "price": {
         "status": "ok",
-        "close": 24620.0,
-        "day_change_pct": 1.67,
-        "week_change_pct": 8.22,
-        "volume": 165095,
-        "as_of": "2026-12-11"
+        "close": 25610.0,
+        "day_change_pct": 4.02,
+        "week_change_pct": 11.35,
+        "volume": 161668,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
-          "title": "Force Motors Ltd. Share Price Today - Force Motors Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-          "source": "CNBC TV18",
-          "source_url": "https://www.cnbctv18.com",
+          "title": "Force Motors Share Price Today, Force Motors Stock Price Live NSE/BSE Updates - The Economic Times",
+          "source": "The Economic Times",
+          "source_url": "https://economictimes.indiatimes.com",
           "tier": "B",
-          "published": "2026-12-11 15:57 IST",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OTzVqTUQ5OTRCUUluOHV3c3Z1QXBVRmNLeDBqci1EeEZYUEdaRjV0RzBVOVVMZTRNZlQtS21HV2dxQWR1WXNoQk9jeDl6OF9kR2I4T0JyazlaLWJ5aEJtTWNqQ3c0MkRJQ2N6WmFIdWhCSzN6ckkxSWt2cldiQQ?oc=5"
-        },
-        {
-          "title": "Rs 1 lakh to about Rs 17 lakh in 5 years. 2 debt-free stocks for your 2027 watchlist - The Financial Express",
-          "source": "The Financial Express",
-          "source_url": "https://www.financialexpress.com",
-          "tier": "B",
-          "published": "2026-12-12 05:30 IST",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaDBORjd4d1dGeE9DY1Y4eVFTX2x6UWdDbHNpRjRGdTVYWG1LdmFWMmFKWTk5TWYzaWVINUpjQ2MyaG1ia3QzS3QydWVnZUZWS0tPcUN6Z2hLam9kWWdHN2luMVN5aDVSTjJ4RDh2V0xHcThTdEstaUJfdE5KcXlLMUV0b2szblUtdWIyTFdGeGVuY3IzSHZ5NEhKaGMzVEZ2SG1TQ0ZIbkpfTnFIWG96YnJyVERiTHBqRkFmR1ZpbFlBRTZtLWRwdDBtT3plVDZ6YmNTTGp0aGowc1BoZ0h0MtIB5wFBVV95cUxNSVlpdUVVR0Fjb1JuRjA1SVppb3N4VHVuc2xfLVE1dWVlTXJtNExpYmpBMUlGMDgwV29IT0FTQVRFaEtnalVUaVN2UjlkRXBCMnlNazFYcDVQbnE3eVI1anpTWVBIT1U3Y2xyQ01XQVgzaEJvX0ZmVmFjQXFzeXVhV3M5aFRqWDRyc3ZZWi1wbnZELU5BeUlCcC1TZFA5dUMta0VxS29pWXZTWGRicUxUamgtaklRc1dDc0FNVVBjYW80Qk0yYmpRR2M5ZTctQ05qamlrNm5CZTdzREQyc183SHY3dEE5blU?oc=5"
+          "published": "2026-12-11 02:00 IST",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORDlhd3oyR0pOSWhua0J2UWVrQ0RJLWdRT1lNTGtBMG93UlBJRzR0WEFBOWg2MG1fT1lkamF0bFh0V3d4akhiN21WVHpnQ21iYW5ZbEh3VjQxZndzaVQ3WmpwMzlCeVQybEtjem5LcVhYck9JOXZsM3h6Z0VQWjJUZVl4R2ZrUUE?oc=5"
         },
         {
           "title": "Force Motors - Double the riches: 13 stocks that delivered multibagger-like returns in 2025 gain up to 463% in 2026 - The Economic Times",
@@ -1182,11 +1156,19 @@
           "tier": "B",
           "published": "2026-12-09 12:36 IST",
           "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxONl9hemRIVkgwRWlyWlJBSDYya29hS2FiaXYzUDdwX0NlWXB2ZnVJRmhZdjFCT3ZPOXRnb3BUYXFGdlJLOVBpM0sybU1hVzBvLXFLQkVLRnRiWmU3TGdPcEY1c0U3NmtHNVJLbXFXanBuWUdQUTllZUZYMmg5Rk9rWmZzV21jWEpHSTU4TS1aWmFKMlQ1RVkzcjFDbjhBd3NEMmVqcWFaSGplM0N3OHZoSGs2ZnJQa0FkSzFkZXVHN3hHOVZEak42ZUprblVtaHhuSkszaFRpZnk3WEY1eGxhTHJCSU0wU0E5cWNNLS11UUgydFZBeHVBRTlyazFRdDdFVV9oQVJPc2ExZmJ4ZTdJTQ?oc=5"
+        },
+        {
+          "title": "Rs 1 lakh to about Rs 17 lakh in 5 years. 2 debt-free stocks for your 2027 watchlist - The Financial Express",
+          "source": "The Financial Express",
+          "source_url": "https://www.financialexpress.com",
+          "tier": "B",
+          "published": "2026-12-12 05:30 IST",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaDBORjd4d1dGeE9DY1Y4eVFTX2x6UWdDbHNpRjRGdTVYWG1LdmFWMmFKWTk5TWYzaWVINUpjQ2MyaG1ia3QzS3QydWVnZUZWS0tPcUN6Z2hLam9kWWdHN2luMVN5aDVSTjJ4RDh2V0xHcThTdEstaUJfdE5KcXlLMUV0b2szblUtdWIyTFdGeGVuY3IzSHZ5NEhKaGMzVEZ2SG1TQ0ZIbkpfTnFIWG96YnJyVERiTHBqRkFmR1ZpbFlBRTZtLWRwdDBtT3plVDZ6YmNTTGp0aGowc1BoZ0h0MtIB5wFBVV95cUxNSVlpdUVVR0Fjb1JuRjA1SVppb3N4VHVuc2xfLVE1dWVlTXJtNExpYmpBMUlGMDgwV29IT0FTQVRFaEtnalVUaVN2UjlkRXBCMnlNazFYcDVQbnE3eVI1anpTWVBIT1U3Y2xyQ01XQVgzaEJvX0ZmVmFjQXFzeXVhV3M5aFRqWDRyc3ZZWi1wbnZELU5BeUlCcC1TZFA5dUMta0VxS29pWXZTWGRicUxUamgtaklRc1dDc0FNVVBjYW80Qk0yYmpRR2M5ZTctQ05qamlrNm5CZTdzREQyc183SHY3dEE5blU?oc=5"
         }
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=500033&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=500033&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": [
@@ -1204,11 +1186,11 @@
       "name": "ITC",
       "price": {
         "status": "ok",
-        "close": 305.5,
-        "day_change_pct": 1.46,
-        "week_change_pct": 0.63,
-        "volume": 15176116,
-        "as_of": "2026-12-11"
+        "close": 299.65,
+        "day_change_pct": -1.91,
+        "week_change_pct": -0.08,
+        "volume": 8135286,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
@@ -1216,8 +1198,16 @@
           "source": "ET TravelWorld",
           "source_url": "https://travel.economictimes.indiatimes.com",
           "tier": "B",
-          "published": "2026-12-11 20:06 IST",
+          "published": "2026-12-13 03:43 IST",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM25manZhWkJ3T3RLczc4QlJZS1RhbmZjUU0yajF6UDc4QTBGUWFIWEhWTEN0OEtQVG5WbDUwb2RBVWJkc1ZHV2tQVGxoOFk5cXotcER2QjlwdGx6MGplUW9rNlNJRGlMUUVZbThmeGczY3U2TU5mNS1sTktZQ0RnZURVWlhjdlNXdElhMU0xdDE1YXItd011T0l3SzJJMk9RdmFZNWZxbkFYaUJybnJSTVpBa25jdUJSd2ZxT2R2eS10MkJtSUNzS1Qta0ZXNlZta0FpZERn0gHbAUFVX3lxTE1RbTZmcVN4RkNEZmpjWGFpN0xIeWdkZ1NiX0pkMWtMX3YtRnJvWHNkNmk3M251NXR4NU5ldHVfLXdRVnRGU0ZzSkZMbHJYZ0RvUFN3M3NVODZianhHVE9VZjNKNG16RUhMZV9Xd2dyUUNkQVk4SU1UN0pQS1FyZXBFbmpid1VJY0JfUVJtRTloZllKWklCbFZvaUZqZldCTlM2NVhnMG55dmZJbmV5M0ZkYUYtS09DRHNNWmVWQUZYRUdaQU9EUmVFUFpQWXFEUHVDcU1oOWprODJPRQ?oc=5"
+        },
+        {
+          "title": "ITC Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+          "source": "NDTV Profit",
+          "source_url": "https://www.ndtvprofit.com",
+          "tier": "B",
+          "published": "2026-12-11 13:30 IST",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xeDVkak5VUEp4dFd2RFJ0d01LakZ2X05GbVdCUS1EdjdRdlZBU1RSOFdoQzlsbHZFMkszZlJVUExMZUFXR3BZb1R3NWpFdElkNWRyc1AzYVFTLXh2WXNkUjNrSHBnUkNs?oc=5"
         },
         {
           "title": "Eternal overtakes ITC, HAL, Adani Power in market cap; Zomato parent closes in on ₹4 lakh crore - Fortune India",
@@ -1252,6 +1242,14 @@
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMDlkRzZwSlJ1OFd4WnBobGUyZG52QXJQSWdjU3ZxVm44V2M3ejV0d1J6VHZZRXRiVUMzMEhnVjZtWkw3cHpUMl9qcExLUkxIZE51QlM2czZ2bkRPWTFfSThLckNlaEdmTFpIUEJSUmQ4OGZwR1VkUGMybXA2TDlDYzZSLUpTZ1F2dUlVUmFHZWNyTkpHcVBqc1pBSE5aY2g3UTVkRUNrS3lLZlNucGFxMTExOFh5bHZkcHNJOE9HVjN3UF9zdTBadUVMRHAtOXJJdGMwR3F3cmYwZw?oc=5"
         },
         {
+          "title": "ITC Hotels marks 50 years, targets 250-plus hotels, 22,000 keys by 2031 - Business Standard",
+          "source": "Business Standard",
+          "source_url": "https://www.business-standard.com",
+          "tier": "B",
+          "published": "2026-12-13 11:02 IST",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVFBXVnlWbWgxaWMyOWRSWGFQdWVhbUQtLTZsU2E1VFBObi1HUGtwemFQZ3lqMFp3ZFZHc1lkakVBc0VnSl9MQUFoM2lLNVZweUVnX1pXUVk0NmJpb0htYWpVUnlWbEtOSnZhUmlmdlptRXJSMWRfRDFGWExoeF9ZblZjTXFPT0RuRXdRaEw2Y3hXNWJzT0VfVHF5R1V3dFF3VllpVmpCSVR3TmJTYmwwUGtoWXREakU4MjNRZzJnM3pxS0w3bmxwQnJXN0RCNkUxUXVEeNIB2gFBVV95cUxNcEtadGFfSDhSOGszQlJtTmJJNXBDXzAxVlJaQUJTNS1xSVRmOF9DWVp0dk1KUzZWdmp5YnRDcFQ1MGZpOFZUbXdaVldnMXVNdTJGRzBIMjMzaWQtRmljS0lsWmppY3NSS3dOMnNlYUpUbEw3M2pOaEZ5ZWxRUU5qeHJkU3Y3bkpIeVR0RlNTU3FUZ1A2eXNmcXEwc21FVmVsbDNyaEEzNHBnNUNrYzAzOVJ5eVRwNDZQdUoyWGVIdFJvUHR2MlBhR1dSNGh4TXMzQVBoUXhEdWRVQQ?oc=5"
+        },
+        {
           "title": "ITC Grand Chola introduces 63GC – Vinyl Room and Kitchen, bringing vinyl culture, cocktails and a new soci.. - ETHospitalityWorld",
           "source": "ETHospitalityWorld",
           "source_url": "https://hospitality.economictimes.indiatimes.com",
@@ -1260,17 +1258,17 @@
           "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQUHV2QnBtNHJIcWpnV09CTWpGeDZOMGZHMnd2bGc3ME9jcVNlY0RqMlBKTGN0U0ZpNVFpV2JkS3JVV0VOaWlvclU3U3BFOENDOGh1dlBzTEZQR1NhNkhfWW1mdWxVdkJFc0ZwYkhfZXpONjNGUXRpdEZROG9IR3BwWDhnR2tpcXdhLV9fWmhKaWxoZkRfdnd6QU5wSm83RXE3d1RMSG5HbHljZzhpa2dybnJrOFFkWTZQSWJMNHk1QlYyODB3WkF1MzJRTGRMNUhmSTBKMkJ2UVYzZ1h2TWo0SDc1WUNFcXBIM1lIZVdZcTdvQWd1S0gwZ2pGRzZsRVN6LVZ6am9NeklDNlNGc1RKWU56c3BhQVlhQ19WaGFwd2RYa0V30gGqAkFVX3lxTE9Rb1d1WUpFaTBxRXlPMHpxdmtjUXctLXpGaF9idmNoV1h6Q2lvdFhVdGZMcEdQZmNseDZzS0xWZldGaWRDbHJfZG5QbmFvM2tSR3NabENQY3N1eGt6Z2pLQjI3cHN3VGFiWm9UTG9KM2Y5OEYxV3lKeUwxR2tPcjlfTzJ6bXNpRl8ySFBNS0Juem5ISEoyWU1fX25wMXJsZ3pNTWxWVk1DaHNFWWh5UWtwN00xSkhjWndrQU9tWURQUFRkV003V2M2ZFpaQmUzbEZWcDA1OTNQcFIyOTJIdk5vOUpKd1RwS0tEYzVjenZXUkFVQUs0MzlzNTBpRVlsa2tVdk9FbTBjNTB3Y1ZaVjBpeGIySy1TY3ZkZmt4UHd2NzhZWm9vRjdwS2c?oc=5"
         },
         {
-          "title": "Nomura sees stronger second half for hotels, luxury segment to outperform; ITC Hotels remains top pick - Moneycontrol.com",
-          "source": "Moneycontrol.com",
-          "source_url": "https://www.moneycontrol.com",
+          "title": "Axis Bank, ITC among 3 stocks with bullish chart set-up, says Hitesh Rathi - Business Standard",
+          "source": "Business Standard",
+          "source_url": "https://www.business-standard.com",
           "tier": "B",
-          "published": "2026-12-07 10:13 IST",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPLWR4QWdhSXgxWC1YOGlYUk1qSHZQYUxVU3JqUG1uejFsbzV2dF9CazRCM0k5T2UtcV9vMlp0MUlicUhiakNfaFp5LVJ2UHViSGlXeWRIOVhPNUtDTzFkYWo1cDRGY0hmYWhHc014bGdScmFqUzJQRlBiUnk2dlFRTDlhY0Y0TmNJc1JlaEVUVUNRdFU1akJ0NXl1SG56V0xjTThqOE95czZ4aTcwcHBsRXVsU3RneG9OM044cjdFSnRZTU1hdVVvNmNYWFc0R2NaaEV0T2F0NTJhV3NxYURwUnFHWF9RSS1SaVpGdVdFcldUV3Q0SHIw0gH8AUFVX3lxTFBPUDZHRHJrVmt5OXFLRTlNY0o5d0t2WmtjanN1X3FVOEtOSkhIa3lrTjVrdnhZR3dhZ2taVS1uXzZvT253bXBIeU1nc2tVeU1FZjZtOTVlMnl2Y3A0ZjVXTTd2ZFh4dzczek9ab0FuTzJidG96czNJYmFBcnRPajdNUUNMSnNZRl9pTTJIU1UzSFlaTTg4NGNabUZnaXJ3NllmcVJWdmtMclB2eXFqdVZwSWNKOFhXNkZlVlQ2dDJBNWxaMmRfYXVGSHlCTS1MbFFZWXNCRGZUZWlTbV9rQ3BIODBJVlpab3luT3o1MXZ3TXJfZUtiLWhnTTVyVQ?oc=5"
+          "published": "2026-12-14 10:13 IST",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWnRfeW9weF9pOC1oeDc4Y2llM0ZzeEpqLUZic3IwcFNOcU1yUTNRVXNhcFdTdE53M3kyR21ISjE5SnpsaEEzbzdqcFJvYWJnRzJ2UDJFVFR4TFM0bjZTd08zN2kyVGIwWFJDYU05MmVvTGlvVW05S2NUWnRaOEVxeUZfN0EzRHYtNGJ4bDlxWEExZDNnSEsxVVFvdjA4a1VPV0NlT0hjX1Z1aTRMQjFYYkVMMFY2LW1Qc3RXLVlKN0JXNHVKd2VpNkhoX2d2a2Yzalo0WUN30gHbAUFVX3lxTE04WE5SUW5VQUtwM1FDOTkzeVZ6emVTcklZQU96VExzR2pTM05YMW5aVVNJSWxqd2VlSWhmTmFnQ0RnZXQtYW1KR1lmbDZlczVTTElFWTVaTm5lX3pKQlhvMzU5a0swY2pXZ0RwdGlGeWJaSk1lX0VkTWdMR3hKWVJTWnFYYXFwMnRCTl8yZngwRVgtZGdIUGJzZVE1MVpNaF9iNFBURnd6MXYyN09LMUtFOWV6UlQ5QVlmZVR4LU1WXzFCRTlUVWhNQW01dERCU1Z3YTM1ZUdmMU5mZw?oc=5"
         }
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=500875&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=500875&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": []
@@ -1281,20 +1279,28 @@
       "name": "Adani Ports SEZ",
       "price": {
         "status": "ok",
-        "close": 1872.6,
-        "day_change_pct": -0.54,
-        "week_change_pct": -2.11,
-        "volume": 1814904,
-        "as_of": "2026-12-11"
+        "close": 1855.8,
+        "day_change_pct": -0.9,
+        "week_change_pct": -3.64,
+        "volume": 3457824,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
-          "title": "Som Distill Yearly results, Financial Summary - The Economic Times",
+          "title": "Adani Ports & Special Economic Zone Ltd. Share Price Live Today - CNBC TV18",
+          "source": "CNBC TV18",
+          "source_url": "https://www.cnbctv18.com",
+          "tier": "B",
+          "published": "2026-12-11 15:58 IST",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQl84SWU1MXAyc1FONmJSSmlpaHJkR1R1eTlGeC1qMDNQdVJGLURsYVBKMHZRbGZBbDk4R21XYk4wQWFMNFRDN0VUUXdYemV3RS0zZ3hGOHcxQWlrVmxiVWlYVk5DdktiX1NMVWg4b2xJSWc3VU5lclpqZUVVUF9RMjdtMDRmV05uWlhSM1pWQzFoaXA3Ym5LdQ?oc=5"
+        },
+        {
+          "title": "Flexituff Ventures Target Share Price, Flexituff Ventures Share Price Forecast - The Economic Times",
           "source": "The Economic Times",
           "source_url": "https://m.economictimes.com",
           "tier": "B",
-          "published": "2026-12-08 15:39 IST",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHhHX3RqcFpBNk52TElQU3dab0tNYlhIeFJLLTlJS1FSaW1qMVFhMWY3SDlNbWljdDFJdzdZbjZpTThqanZoX1NhRGwwOENwOGIwTFc4dkNSQmJPWWRFQUxpOVdqYk95U1FGc1J4NE15ZG1peUFZTjZUUGs3ODhqeUZwdUh3R1FjQ3Vsa3RqR2p4VW8wZnZpY0RTUQ?oc=5"
+          "published": "2026-12-11 13:30 IST",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdG9XUGh6RG9zV1NiN2VpTkpXWnh3c21CM3VKdDBqSnY3VkVNT3pFSXpQYmc0Vk52NnNXaHNaSzZXQmgydGtUcUZWWDFYR0dXWV9SbHRUYmY4RXdsNnQyMmhFTDdlRnN2ajR6UnJ5Y3RxRU82dkhvMWEtWktleFg5NldHcVhHbTVUVElnMTJRcklEVWZ4Y1QxZEJ2LXVWT2d4RTUwMQ?oc=5"
         },
         {
           "title": "Tieramet Profit and Loss Reports - The Economic Times",
@@ -1307,7 +1313,7 @@
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=532921&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=532921&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": []
@@ -1318,11 +1324,11 @@
       "name": "CSB Bank",
       "price": {
         "status": "ok",
-        "close": 286.35,
-        "day_change_pct": 0.02,
-        "week_change_pct": -2.27,
-        "volume": 810468,
-        "as_of": "2026-12-11"
+        "close": 282.8,
+        "day_change_pct": -1.24,
+        "week_change_pct": -2.48,
+        "volume": 116408,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
@@ -1334,20 +1340,12 @@
           "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObG5mMWgxYTFyZDBic0hCTVVYQmZkanVFY1hCUVBCN2p6b21Id3FIVENfM1ZKREs5QjBxajRhczF2YVF1cmlIQmZaR3RiS3BtYWtORWh6cm5qQkdMWXFTZzg0ZndVeU9ZUnVDNmsyRmtuTks5bG5iRS1KN0NyQ3h2RWRkRGZTVlhZSE9ya3Y0a0ZjTlVxMDJveUtPYWVBSGV5eEd5V2VmVjFObjJxcEt2dDk5bV9QbW9JcldUZjVoMlZITHJ3N2FFWWJMejdMRWg0aUFfdFlPUUdUVFhLMnBoWdIB5gFBVV95cUxPVlN0N2ZQcTJVMmxKeE9NMGZrNDRYRVVBRk14RUQ2U2RpamcwSFVuTWtZMHBRSmlTRFRybDNERkFKVmhiMWVVa0FtTzdzRmRjS3pSQVY1Vm4taVFzMWRaNVdPX0hZRXpMdk1Ha09RbzY4Nk1zWXVoRDIxeU9xeWNrc3ZVV29KZmk5dkpKZmQzdExqVFBRSTFjZnY1RXZGVHhrTHhMTkJyanpBekpDZ2FUUkFPdU5JM1JaT3YyYlBkdTduZUstVmYxeHM4Ulo2TXNibDcybXFrQWhMQkdYWGVlRkp3Zk5VZw?oc=5"
         },
         {
-          "title": "HDB Financial, CSB Bank CTOs flag security risks as financial firms simplify customer journeys - bfsi.economictimes.indiatimes.com",
-          "source": "bfsi.economictimes.indiatimes.com",
+          "title": "HDB Financial, CSB Bank CTOs flag security risks as financial firms simplify customer journeys - ET BFSI",
+          "source": "ET BFSI",
           "source_url": "https://bfsi.economictimes.indiatimes.com",
           "tier": "B",
           "published": "2026-12-11 10:02 IST",
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdDJMOExjTUk3ejhDM2tpOFJXekhFcm1PVDk1YTJOYmpKQkdwRHBoelE1dHo4RV9hMHBLVzdnb2ZILTBEV0RENENDUEozaE1pUlNJaWZ3R1I0Xy1QeGp3dHJIanNybno3SFFnNXp2ZXd1UGpOR093dFpWbFA4QkdUX0lzMmQ1d0FGZ1JFTnh6ZmQtamhFLU9RTUc5QW5ESUNRZ3Ywb3JGZ0pocEdHZ0ZVeFRjdE0xdXU3azBZNklMbmZGaGRLTzkwbmNLNUdGdm1uV3h0M3BpT3AxSUhQRjM3dWkzOS1ybHJlUXfSAe8BQVVfeXFMUG5JTV9mQl9aSXFGNjk4TERwZTd1Tk0tOE5vT3p1bUxIR2cxbkstSnBSZVZ6VklJbFVjZXRaRUpjSlE0Vzh6TndkdTItczhEYjFSUS1ZYTVxZGNhd2tSaWNqNmFlVl8tVzFpZ05CVE5OSGdoUy1zZHNraFlnY1BPdTFyLTQ4TFNQSFZWT0tOR2Z6X0hkdS10WDd1STRnLVY4czBrX3RGaDFOOWszVTlmdTVmRjhCUnB6aDR0WXRwbktmMEtSaGFES016SlhPaVdEWWY3SGVXMVUxQlA3VjV6SEhXUTh1bl9IbzJFdFkyTzQ?oc=5"
-        },
-        {
-          "title": "HDFC Bank, Bank of Maharashtra & CSB Bank revise FD rates; check latest returns after RBI repo rate... - Moneycontrol.com",
-          "source": "Moneycontrol.com",
-          "source_url": "https://www.moneycontrol.com",
-          "tier": "B",
-          "published": "2026-12-07 13:42 IST",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPY1VBWHB3NDVtTW1lbkRjMTA2MXk3d2tKSGtEZkhEdTlHQldOZVVFeHhtS3doVTBFNWFKeUpmY2RHTGctWnIwWGZEQjlKZUE1d3BuaG16N1pweF96SUhGSkpKanZvSGhGRWRKeFFacHRBVmZBX05wMTVUcUZGVzA2ckc1Q25wb25tWlRwbnFFdHYwTEV5VVFKZ2pia3laa0JWMmNneklaMWpyNnI0dEFGTGw2TFE2VV85RHRhUnNneGFIaFhFLTJabllQSFFpdWlEUHc4aTZGYUFPdThWR2JnYnAwZElUQmU1Qm50X2FkMG44Uno5eExkdHFWX0M5VjI0VFdkemVMQ0YtVm5F0gGSAkFVX3lxTE5rTWRXR3hVcVd5RHlPX2tyZXZENmJGWG9RYTNfVnR1cHpYMkJWT1dybXVqdHotSGw5UzRpNVBZS3hyX29SbmlhNVRyU1RJNUdTM2pjZnJyS3AxamZZM0o1Y2RtN2R0eVlVWGVlVE9BY0xPdGRmWmZFaGJKOXhtbzlUWjZVZ09Sc3lXTzY3OUZGb1h1QjcwTm5rSS1ybngtcXVnZzdQX0ZpZVRzRmN1UlRYckRQMGhpTzNVNnhoLTNONEZQVWlxZmRXdlFwTnRZMDFsYVpCV1dQUHpQN3hNMVltR2xPUURxSXdTa3JxSWlISGlTZlk3bkdJWF9vcDBQWDZ6MVFWVzA2NjRTVlNqTU5VTEE?oc=5"
         },
         {
           "title": "FD interest up to 7.75%: Banks revise rates after RBI repo rate hike; check latest slabs for senior citizens - Livemint",
@@ -1374,8 +1372,16 @@
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWE1mQVJuVmVtWk4takdLZ0RPU3U2cDJqdDluX2lqcUthOTdINlcxOWx4eVJVNjVqTnI0THZxUFlqS0Jsalc0Zk5Rd1ZUNmVtcXpqaDZYZWhtMU9UQ2tGNm1paHFNNE1GbmRFWF9rWkJfeXZGVUZQSmRJdEF5c2ZFZENlVTRWcEMtNVJnY1BEX1JQWlFydi0wdktOX25fYUNWMHBYS3JUdnN4SlRRc3BaYVh5bFY1aWU4cTduRktZZXZzSk9HSXhPdml3S0xodjhzVzJHZFhKWHhCWlh0djNz0gHkAUFVX3lxTFBCNFlrWENmRHRSRXNBblpoZ25OMmNQMkl1QWhiX0JxUGpxdjRmaHFpQ1ZudVlWQUtGSFpiNDJRc3dsa1pYdzJ0UE9YdGhTVE1Kd3RFQUZlS1duYlJKYlBqNkF0YVNIenlvYVBhZU9tb3JteFVCckhMZHVhejI2ck0xUVk4aFlsUlBtOHk5ZG8wZ0tPOExXSGhoNE15UmU4SmFKcWJ3U1NXR0xSM3YxU0ZncG94cm9OeUpjRlZZdEF4c01CNDRSNEpJd1NfZVRGOEJSN3dOX2JRUTV2dDAxNDNTYnBZMw?oc=5"
         },
         {
-          "title": "Banks raise fixed deposit rates after RBI repo hike; highest return at 7.75% - ET BFSI",
-          "source": "ET BFSI",
+          "title": "FD interest rates: ICICI Bank, Canara Bank, Federal bank raise rates after RBI's 50 bps repo rate... - Moneycontrol.com",
+          "source": "Moneycontrol.com",
+          "source_url": "https://www.moneycontrol.com",
+          "tier": "B",
+          "published": "2026-12-10 16:38 IST",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPU053VFBHMEJOOW5HS0hDMGVseWliTnlSRWVncFN3ejBiS2pnd1NhaU05TWxWLWQ1QnBEU0JuRjBWLXY3TTV5Rk1WWlpuQ29HM0Z4aVBOdVRuMWNfSWVmd3VkWklDeGw0ZXNXYTBJb0xTNEl4dWJsUXk3MV94S19SS1h6Q19EUGw1VHFxeUo5OHM5YkFybk1vY2swTHNIX2p0MXZVc3M2bEtHeVlWZy1BanVobU4yNDVaalRUQ2syamJ1dVFDbmVYdG5zd3Q3ZzY3NDVKNmJqRXgxaGF4ckdORjg1WUY0NWFiVmFKbXlnaXgtX0Y1aU9kMHlmZ3R4VWNDRmtTRGpNckPSAY4CQVVfeXFMUHpESHl6OURFUnJCalFQV0ZIMXZaVC0wQXRjRWs0TzlDREZWZENjX1lMMVp1a3RDR0t6S2o3cDR5cWlvWnE1X0RZcHczVEJkbTQ4Z2FYd0V2MjVQMUU3NlByTHRrLTVwMDNPWHBZNzl2dGJJbUdnWXExeFhHT0xtaW56T2taRmdhWDRXZE9FUmo0SkdnSTR4NjRJQ0ZsUVVubkpLNFJHanl6WkEtOFJOVkhoaUhIVDRoS010czBoak5uSTZHUkY2NFZLcnFiTGpxWm1zcVhjQ1BBbTFLWlQzMGVlWmtndUlTbEh0X0g4ODVTTUY1SmFMVG5XV0Z3blZkM2NnWkl0aHRqMGN3Qjh3?oc=5"
+        },
+        {
+          "title": "Banks raise fixed deposit rates after RBI repo hike; highest return at 7.75% - bfsi.economictimes.indiatimes.com",
+          "source": "bfsi.economictimes.indiatimes.com",
           "source_url": "https://bfsi.economictimes.indiatimes.com",
           "tier": "B",
           "published": "2026-12-07 19:44 IST",
@@ -1388,19 +1394,11 @@
           "tier": "B",
           "published": "2026-12-09 16:52 IST",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUnZMcGxBczIwbUl5UFg0T3lVeDZaVnNtdFlZMEFfQS1wM0FsYmp6Vlg4MkhrcEJqWm10ZlZrRjMzTUk4YzFNXzU4UzZjenJLb0cxUVhqNTdIRHltU2dZV2U4U3M0ckE2eGlHT2xyaEN5NXVIQ2FKX3V1SDM1M0lkV2E1aXNwNlJtTFN1MFBwVVNqZVlZeFR3TmQycmJSdXpQTXBwWXJfOFQ1akNERFNvbG1tZjZ4ZDQ3SHFicmljZEdVX0ZwT0dXMVlkc9IB0gFBVV95cUxQRHN0ZzVPbWJ4VTZFWl9EMHRCNU0xT2JqV3hQck1UY0EtdG1PWW9DSU52NWdPLVp4MWE5R3JqaGJKTHA3eUtvdlVLUDN1aFplcS1hTmVKeXhYMThWX19VVWVCd19vdEp1UFR4aVlqV191QVRzRUpZbG9iUmxwQmVaMV9KWDlIS21ONkVMLVJyUXhuRFJ5dmFwbm5QM0tFZXRfVnU5UHJQRHJycVBIYWVLUUs3SnhXOU1JNGt3RnVqdG03UkhUQlJldFNYRFM0VmpwTVE?oc=5"
-        },
-        {
-          "title": "FD interest rates: ICICI Bank, Canara Bank, Federal bank raise rates after RBI's 50 bps repo rate... - Moneycontrol.com",
-          "source": "Moneycontrol.com",
-          "source_url": "https://www.moneycontrol.com",
-          "tier": "B",
-          "published": "2026-12-10 16:38 IST",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPU053VFBHMEJOOW5HS0hDMGVseWliTnlSRWVncFN3ejBiS2pnd1NhaU05TWxWLWQ1QnBEU0JuRjBWLXY3TTV5Rk1WWlpuQ29HM0Z4aVBOdVRuMWNfSWVmd3VkWklDeGw0ZXNXYTBJb0xTNEl4dWJsUXk3MV94S19SS1h6Q19EUGw1VHFxeUo5OHM5YkFybk1vY2swTHNIX2p0MXZVc3M2bEtHeVlWZy1BanVobU4yNDVaalRUQ2syamJ1dVFDbmVYdG5zd3Q3ZzY3NDVKNmJqRXgxaGF4ckdORjg1WUY0NWFiVmFKbXlnaXgtX0Y1aU9kMHlmZ3R4VWNDRmtTRGpNckPSAY4CQVVfeXFMUHpESHl6OURFUnJCalFQV0ZIMXZaVC0wQXRjRWs0TzlDREZWZENjX1lMMVp1a3RDR0t6S2o3cDR5cWlvWnE1X0RZcHczVEJkbTQ4Z2FYd0V2MjVQMUU3NlByTHRrLTVwMDNPWHBZNzl2dGJJbUdnWXExeFhHT0xtaW56T2taRmdhWDRXZE9FUmo0SkdnSTR4NjRJQ0ZsUVVubkpLNFJHanl6WkEtOFJOVkhoaUhIVDRoS010czBoak5uSTZHUkY2NFZLcnFiTGpxWm1zcVhjQ1BBbTFLWlQzMGVlWmtndUlTbEh0X0g4ODVTTUY1SmFMVG5XV0Z3blZkM2NnWkl0aHRqMGN3Qjh3?oc=5"
         }
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=542867&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=542867&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": [
@@ -1418,11 +1416,11 @@
       "name": "Marico",
       "price": {
         "status": "ok",
-        "close": 952.8,
-        "day_change_pct": 1.52,
-        "week_change_pct": 2.18,
-        "volume": 2165947,
-        "as_of": "2026-12-11"
+        "close": 939.65,
+        "day_change_pct": -1.38,
+        "week_change_pct": -0.02,
+        "volume": 967322,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
@@ -1432,22 +1430,20 @@
           "tier": "B",
           "published": "2026-12-08 11:13 IST",
           "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOTnV2eW0wcW45a29SNVBZbTk1ZEY4cXJ5UkpoMEhiRW54eURLVTZ2bENhWFlWN2k2TWc2TXR3SXVvYmJIclZmSDBNOE1iN2szQnphNXI5aU5MUzhJOF9UcWJ3bGZybl9Jd3pjZzNiSjBoaHdHMW1PdWdpQTZMQXl4OEFGSVp2bHVxeFBNeno2dXJaQVI5WndRY29aUllqN090X2l5NHQ1VFFPa2ppZnpaSDY0c1piVjhWdXpXeW4xajJwcjNCSG5WTTNBS0VzQ2dwWERWSGZmSkw4a1lrUGhYaUVPMUdxSklLZWxlUEJfTzZTVnhLR3U5cUM4dldpYUZJWEFmSG0yZWtGellaeGY5U3dUb1ZuakVPUndGNVJaVlA2MEpzZzNFeE1zYTMxM2FHVFJ1TzRscW1oUFdGS3NTM0k5Z9IByAJBVV95cUxPeFE0Tm4tSHZVRE5OZFJFWldyNkVXZWJHd196eldCUV9MOFBXdFVFckhHVmdjZ1J4RTFYVDFFMzBzb2MxeHBUVkZSamJTdWkwYmlJUW5yX2xLTWRQajJPTS1FeXR2RGh6dXNuZ3JUWFlwNW1EZEVvbHRQNzl2NjZzOHhTRmJoemhER1VJSjlfbGh0MnBWeDAzU2pLdGpsUlBTcVlvZjA2X1VoZlJMdi1uZERxMGg3SHdwV0lzZlRGcUFBU1I2dE5hVTNkUUpLMW5GZ2NTN3BVcnlXaExtODZqVUhDd2NJTUpreUgyRzlvYXpvVnR5UWltbjFRRDdoUFZFdEgySUE2UnFSM21rb0g2OWMwTjNpWTRIOEh4aFFKUTRRLWpaV09CZjVVSUF5N2d3cHJXOVpzUVVmM0VRdnNwRlNqbUluaUtT?oc=5"
-        },
-        {
-          "title": "Eicher Motors among 5 stocks hitting 52-week highs and rallying up to 9% in a month - The Economic Times",
-          "source": "The Economic Times",
-          "source_url": "https://m.economictimes.com",
-          "tier": "B",
-          "published": "2026-12-11 18:09 IST",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOM2lncURQZUxROU9MUzRWbk1VWEtuNkNfb0ZMb05FME9LSWdxYTg2ZkNYdXo5MXYtYWxHb1VGZG1Ba0xwbkhVSXJzVG51YmcxaWc3SmlSOGY4c3NRbzlnMTVpdmI3ZXoyLXpLakZ5QkJqa2NkU19VdHh5RUNtRUxvSWt3aWRCazRfX2hVQVhrYVVlYWROTVhzOUFYSEJnLUt0TE9yVF9zTG85Tl94U3RJZWM5UzdMMlRoMVRoRTE3RTdvRkJQWlZVRkhBLTlucV9QZ0NJU1UzazF3djFVd0l1WFBvd2JoUWVOSzdVZUtnS2NrdWZUTHY1NTV3?oc=5"
         }
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=531642&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=531642&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": [
+        {
+          "headline": "Press Release",
+          "detail": "Please find attached a press release by Marico Limited, titled \"Marico Limited Strengthens its Clean Energy Transition: Achieves 77.3% Renewable Energy Share; Jalgaon and Perundurai Facilities Declared Carbon Neutral\".",
+          "date": "2026-12-14",
+          "attachment": "https://nsearchives.nseindia.in/corporate/marico_14122026123018_SEint.pdf"
+        },
         {
           "headline": "ESOP/ESOS/ESPS",
           "detail": "The Securities Committee of the Board of Directors of the Company vide a resolution passed on December 9, 2026, has allotted 33,331 equity shares of face value of Re. 1 each of the Company under various Schemes of ESOP 2016, to the eligible grantees, pursuant to exercise of stock options granted thereunder.",
@@ -1474,20 +1470,28 @@
       "name": "Multi Commodity Exchange",
       "price": {
         "status": "ok",
-        "close": 4106.5,
+        "close": 4113.0,
         "day_change_pct": 0.16,
-        "week_change_pct": 2.69,
-        "volume": 1629124,
-        "as_of": "2026-12-11"
+        "week_change_pct": 1.61,
+        "volume": 1639912,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
-          "title": "India needs rupee-based commodity benchmarks to influence global price discovery: MCX CEO Praveena Rai - bfsi.economictimes.indiatimes.com",
-          "source": "bfsi.economictimes.indiatimes.com",
-          "source_url": "https://bfsi.economictimes.indiatimes.com",
+          "title": "BSE vs NSE vs MCX: Which exchange offers the best growth and risk-reward opportunity in 2027? - The Economic Times",
+          "source": "The Economic Times",
+          "source_url": "https://m.economictimes.com",
           "tier": "B",
-          "published": "2026-12-11 13:30 IST",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRHpLem4yei1aaUdqcE9zLWc5YzFWOUdLbDU5c2l4RHZ5YUZMLTZMclUzSE1LMU9NTjBMemVuTTF6aUhkMDZIbjBabWhDR2s3TVRRUVdSbS1xWndxRDd3Wkh1TWFnWFNLRG04OEJ6Qi12SGxKY3M1VWozd2xwRmpDMXV5cnZndWpTd0w1VVhwalFlWENxU2xVaWw0SXN1NndNN012QWFKZkNXeHRqdnh5TGdfM0dsT3VsVjNrWVFCallBWlpEUUZOYm5pZ3RkQVNwdGF0WmVOWDBuN3NYQTZubXBHc2kza01WcmVnbHd3WlRrOFln0gH6AUFVX3lxTFAwQ1prRW9jN1JlSjN3c0xfanE0eTBselZ1RUh6LTAxNFpLOTVxTFdGRlR6STB2aWV4Q25zWlN0SUMzZG1FZ3U3dkFEOGZNSWw2ejJEcjJlZDJxM1ZHa01DNzBRTi16Njhkd2NsV1lBcDBsZWZLbUdacG1lOTRkRjA3T0JsOXNxVmdUNWdsblNvbG1WWnM2dkhKc1d2dXFSX1VqTVNpSzZjRHlWTmRPampmUnFIY3VCRGhhWkRsNTNPbW53SnBsUXU3MWk5Nk9WNU1TZ0RfdW1pZ2ltQ3NDLXBleW93VUxUVUJ4Ty14ak1Oa2Roc1NrY1IwREE?oc=5"
+          "published": "2026-12-10 12:29 IST",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOU3BmVXdrb19nSjVIQXJxM2ptUmF1M2RxcTdNUllBZ1pDdnhyYWh1SC1vS3BlQ3loUTBtaUFhLUFISzdrT3NYLVl1QU9lVGZFU0E5QWdqMGVLSlVEcF82ejBqUkxTdVJmWjlVWjZKckt0aUtXVjU4bzF6VTBYVXpObUFMX2REaUNfWVF0cWwzQmtLdF90c0ZFY2Z2RWg4QVJLYkdYZ3EtT29GVy01ai1GeUVVQjM5STJNUWlVeUFPRUVWYTd1UGM4NXVGazhaR3Q4dkZxbkdYTlNpMG5hNl9PS3lxVmZhcW5SeWdkZXEyZlBaaGRFZWdCTdIB_gFBVV95cUxPaWdnUWl6eU1pbjBoSzRBMmdEUDlJdE95dlI4NHdQNUQ2SVNhemkwZlVUcVFCM0s1SVZBVWE4TF90Zl95M1RPZkdzN0hwdzlNZUdwMEo5andjWmU5NmJoUW9Rd28zLTRQdnZtbVhlNkNJbTVNYXBZWU81R3FMWl9jaGdqODBReUdpdUR3NjUwc2tBdHJIRFJrU1NLX1BqOF9RdDA1VTNZc3d2RHFPcEI2N21MSDNpelpMQ3YxMFBZdTVfV0ZBeXNhV0xEMzNhaU1maXEwaGt4bFBZaUh4S1Z0TFFXcUFwVkwtNGJub2pTSnotZFpQd2NxX0xYeUQtQQ?oc=5"
+        },
+        {
+          "title": "Gold, silver rates today India, 11 December: Test for MCX prices as soft inflation fails to ease US Fed rate hike buzz - Livemint",
+          "source": "Livemint",
+          "source_url": "https://www.livemint.com",
+          "tier": "B",
+          "published": "2026-12-11 09:06 IST",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNUkxnbkhuRWQ3WmRTMzd5ajVIM2tqZldsaWctRndOMlRsZ2k3TlR6NHVTVlNLZGZZaDhBV20tT2N0OXN2dFpuS3I2UUpJSERJNUZCOWt4SmRvekR0RlB5dlZKOWxFdGVuaXlLUDZiTGJHYlZmMlJKaFFyLUIwdGZ6ZzlrNG41NHhNcDZGVEhSRk11eWE3Rk1aaXlLbXVRcC0yMF96MUJ2eU10eGhoNGNpVThIQVBGZDg5ekZOVy1za29TNGk1dG53eXZHZG51LWRWbVRIU3B6R3V0bDY3OTB0eVE1VDFMdlVtMmFZMWNpVlVNajRDVE5WTFU0ZjhMSXl6amhOOW1UYWVhM3BfVnJBSFIzONIBmAJBVV95cUxNYmw1OGJEMWpwQVhWOVMzaXVhcnZVS2FsT2lOYy1BZTM3ZEIxMW5hUHdNbFJQUWJ6RmY3WXVLYy1WTy02Y1lPbXFtVUF4bV9MRHAxN3gzWWREMzNsM01qcWhMeU9WdnJJa0xOMlN3ZFd6ZlV1SFk0LWlRNkxydnJLT3lzRmpDNEhLRVktcjFvdnJhVW9saTMxeS1KTy1EQm9tNUFoemwxSU5qNjh4NDY4NnllZTNIWXotUlhEQUVwUFU0U2gzZWhobjM4UENsRVlIOW1BMzZ1QVg4bTNlQk53V2VGdEdqdTg3b1pkazltMmZiZ0FMSkNzWGRjOWJFdl93TjFhUDJEYS05UnlQQkU5SkczcF90eUs0?oc=5"
         },
         {
           "title": "Gold, silver prices fall on MCX after US Fed raises interest rates - Business Standard",
@@ -1498,12 +1502,36 @@
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdzVocExUQTNETEtGSGg2bnhuWGN2LV9GTVVHb0daZFZJb3dMZ2JiOExfd2hRRGoxVWZ5b2pYUTZiRmJDYWFQaFU3S3FPRnpsMlVuWkZxSlFZWkRWSmxSOGwxN3ZNNHJhYlNlbFpSX2htMER3ckZlXzY3REhud01GaWwwQzMwbzRZZ1JEZVhaSzYyT3gyVUxLQW8wa0w3REVRZkZFYzJGNi1jWVpCWlA1VERyMGI3UHZ3VHdGYTFzVld5cmV2RkhHVGttaVFYcHptdlF6MlhR0gHbAUFVX3lxTE5nNncwaWJSSUgtdnRmVVk3YVg3NnNoaHBhTzFkc3BiY3MyNmRwRWtJOUdCcll1X1VIVkZWczJNNmNHZXE2dHhaclRxN3kwQkxvQUhTb0l5ZkpRWFFWQ3I1SThFdGYtQmRDR2JnTVM1NWlVbjdIRDZfamdWU2NlSWRTMElKdldkU2QtNHEzYTlLeUZwWTIwSllCSGljQWdtUWFFN3lub19xdG01ekhpb3JhLWc1TGVMYUVuVnFmVnlXSmtzT0hfLWlwSTdIbWdpcGZ2VzJnQ1p0b3ltNA?oc=5"
         },
         {
-          "title": "MCX Natural Gas Futures: Wait for a range breakout - BusinessLine",
+          "title": "India needs rupee-based commodity benchmarks to influence global price discovery: MCX CEO Praveena Rai - bfsi.economictimes.indiatimes.com",
+          "source": "bfsi.economictimes.indiatimes.com",
+          "source_url": "https://bfsi.economictimes.indiatimes.com",
+          "tier": "B",
+          "published": "2026-12-11 13:30 IST",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRHpLem4yei1aaUdqcE9zLWc5YzFWOUdLbDU5c2l4RHZ5YUZMLTZMclUzSE1LMU9NTjBMemVuTTF6aUhkMDZIbjBabWhDR2s3TVRRUVdSbS1xWndxRDd3Wkh1TWFnWFNLRG04OEJ6Qi12SGxKY3M1VWozd2xwRmpDMXV5cnZndWpTd0w1VVhwalFlWENxU2xVaWw0SXN1NndNN012QWFKZkNXeHRqdnh5TGdfM0dsT3VsVjNrWVFCallBWlpEUUZOYm5pZ3RkQVNwdGF0WmVOWDBuN3NYQTZubXBHc2kza01WcmVnbHd3WlRrOFln0gH6AUFVX3lxTFAwQ1prRW9jN1JlSjN3c0xfanE0eTBselZ1RUh6LTAxNFpLOTVxTFdGRlR6STB2aWV4Q25zWlN0SUMzZG1FZ3U3dkFEOGZNSWw2ejJEcjJlZDJxM1ZHa01DNzBRTi16Njhkd2NsV1lBcDBsZWZLbUdacG1lOTRkRjA3T0JsOXNxVmdUNWdsblNvbG1WWnM2dkhKc1d2dXFSX1VqTVNpSzZjRHlWTmRPampmUnFIY3VCRGhhWkRsNTNPbW53SnBsUXU3MWk5Nk9WNU1TZ0RfdW1pZ2ltQ3NDLXBleW93VUxUVUJ4Ty14ak1Oa2Roc1NrY1IwREE?oc=5"
+        },
+        {
+          "title": "MCX Copper: Near-term picture unclear; stay out - BusinessLine",
           "source": "BusinessLine",
           "source_url": "https://www.thehindubusinessline.com",
           "tier": "B",
-          "published": "2026-12-07 12:13 IST",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcnJjUlNfQkFxQU0xTmxIbklKalRRUUxPcEtTNjdDenZFcGpjaTZtUnl0YUk0eWtKN0NJdFltMkpzQXBVTFRUcDRLbjZuc29GcnlXQjRpV05oX0wtY1kyV2htNjRWQ1hTNzZBTFI3ZGtRR29vNUJmbTJydVpxYVB4bjRtRHlIUFVSalBncjZfTlZiMzVVV3NUMi11VXM0ZG0zM1VmNlRFbTZ1STZ5RF93QmZfLXpkX2pHdzlaNWFyS0pNZXJab2tTQVJEY2pfdXNSdlI2MkdsNjdpMTBMVWh2akRnZVFvd9IB7AFBVV95cUxOMjlrVGdRWGRZekZ4NWlzcXdXWlNpOEN2eDZNWGpha0JhbzNjTk9SQmV6SG9UQ2o3WGN6ZGxjZ19EUWdPZ3N5Z0J4eUp4RVg2aGNWU1oxTWxJbGVtYWVGNUdUYW56LWlZaFBWdmxhdWhtRG5pRFB5SkRqaXd2Znp1Vm9ISXZiUHo4M2VqYzBfamlVUDVRRThjZDd3X1NrckFscUVMVHVPRjl3cThQbk5XREZ6Q3Qxa1g1UzgtdDdfWGVyay0zVHJwVXYyTlNJSFpCS3BBa1RLTkprM3ZndXdXbjE4bjA5bkd2SVRkaA?oc=5"
+          "published": "2026-12-09 11:10 IST",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeURYUXBLSG5KMjR2aUdmb3JEdDFfMXc4alZ6NWtXUkNOVVpIN0NJa2thOHQ5TzE3SVJPSGowMzhObndDbmxabE5xdTBKY291MXdFSjl0Zk5YVG91MDdmQ2NFLUNWdzlvSVBOc1RDNnRWUUE3dExyb2tvenVCYjg0bkctRTBraFlZOHByQWRkXzJ6bGNiNThyOG5DLS1vZC1JcE0yczl2VUdDZkZoWkh0TnNpd3VXdDY5RjJuelR3M1RhUnhnNl9yY3ZwNzZJSjd5QlFmTFVfMko5Z3JlZlpSbdIB5wFBVV95cUxNbWVVYzJXeW1ydXNBUkRHbWhWamtTaXR6Z2hiQk9VcEV3RzAtak04Uml4LXVpMW5YZHU5X0xNMW02SnZnQVI4ajVRQWlGa2p4NFpsYzhnaHdWVEE2MWVCakJSMzhURW1zS3JSdUxJVmVJQi1SeVBBMEZwdHI2MjZxdVloamprLURNYzByakVfYmNfUU5TQmV4bmtMTEN1SkRSdmZ1Z251SE5aUzZHYVZBLUFNRDRnWi0tNDY2N2FwYUwzbE5XVjFXOGxaVDZkODJQZWNBSHBhNEJlVFgxRVZ1T05HVEd3blU?oc=5"
+        },
+        {
+          "title": "MCX CEO sees commodity hedging demand staying strong even if volatility eases - CNBC TV18",
+          "source": "CNBC TV18",
+          "source_url": "https://www.cnbctv18.com",
+          "tier": "B",
+          "published": "2026-12-07 16:35 IST",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV2pldllSNzNfbEZVTElwa2FqZEFqTXNOcFlSWUdzNVhiYUNNajVuS3RINk8yT25ZcmlCYkFlU0lIUjhBVTdJeERmSWxNb3pYM3F6a2E4NkpXSUlzd3RucWhsOHJtTm5hcjQ2dVRPMl9vcWk4QVgzN0lBRzhNa241MEZBdkFSZy16aEx5QXItM3J0b2wyaUROcHp2d3cxcUx4V2dsM21GNWR6a0NnTk1Dd3JvQXJxZG_SAbwBQVVfeXFMTVBmcDJtTThWaFZ4bExsYk55dm1kQ3ZIRE9wSjVZX3E0a0Mxckh4UnV4U1BYUUh2cHBPcHI2WEh5eG5TUHo2RjlzSTdQUmhnVk4xX1EzNndLdnpHWjBnakpCSUVSbkhjVU1ZaU9tcmRlRDFOOXJYWFVKTEdzdVlvM1RSc051Njd3X09yTHhnd095TTZmZko2Y0FsZmUtNl8wazNjTnphVzJzRGNHLUZibUFueW8xM0J1YVVlM3E?oc=5"
+        },
+        {
+          "title": "Gold, silver rates today, 12 December 2026: MCX gold falls 2%, silver tanks 5% this week - Where are prices headed? - Livemint",
+          "source": "Livemint",
+          "source_url": "https://www.livemint.com",
+          "tier": "B",
+          "published": "2026-12-12 10:51 IST",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZUxBdDNWYklDazlFVUk5VDV2a3NhX2pDMHFpUDBNQ0JXaHI1N3RnREZZd2F4dTYxbDVlRkhidDVsb3liajZ2OV9aOU1hM2NabnU5MjBTeEFodnFiT2pfRzlTenNNMjVSNjZWUGlMWFRMWWxES1NyZWNPaEdvM0pGbmR6dFVxQkdyVk44a1VCVGtITVlZN2R3NVhObjJYUDdKMmpmaWhaMVh3eGpqZVRUUTIyS3JEQWJWYjByNU5QU082alNTSHREQ2o1RHFKSGRQMEhOVHhvVVIzYzQwMWxjcENZNUZ5YnVGN2JMNEhOY3NQLVhvOEF6MVZkSUZTSnPSAYQCQVVfeXFMTnFfQ0J4QmxYTkNyNmRLMnlEVGFaLXFyWGtXSFI2ZVpZUGFzVF9JM2RxaV80eEZwSXo0amphd012M2V6b0s3OGo0a1pvWExvU18zN1VtbXgtcE95cDNORzkwRXpNMEtYUFFBdVA2dnNsTk9WX3ZTMnZrc3FlREkweHV5ME1uVVVWTTFUaThjSHVQNlFxOWhOODFDRHFWUmZ3aVk5NEZjOG1XUmdfblRmT3REZUtpZWdRR1E0TGo2T0p1TXBXRjV4WjNvQ3doVUdTYUZvLXgtR0JuRndaczdadkxwQUNpMkc4WGJVcG1FbnJPdUtMX1BDcHVTOGkwR1BsY0pEOGc?oc=5"
         },
         {
           "title": "MCX gold, silver prices rise today; outlook and key levels for investors - CNBC TV18",
@@ -1514,17 +1542,81 @@
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS3pLOEJkMlN2M19JS2lJMXEwSkZ1amtVcXctV2JEeXZTV2Q5cFVWQlZlbzdVMURGbzZZcXZycWVLNTl4Rm5hOFpTTzVuVzY3ZnhoUERfbGE1TG03U2hVeURsZFVGb1lucWtwWTdjX2JucG9UT2tqV19JdnVzZ2dvdFpmeEZmN0hqTTUzWEgwNTY3bVZKdkFKTC1nRkJkejhzS1c4MEZVSmZVeW5uZEo4YUxzWXNtZ9IBuwFBVV95cUxOVGpONXQ3c2VMMEVBS1JRVWI5a2N3Y1Bzdi1HQzA1ZWJDUTdCcFpOQmZ1VVRhakxuemdvLXVxUjRqbkNhS3Y4cnZiZ094QUJqbnVMZEh4UmJiMDh5VlkzdmlpTTc5eHA2WkdRMEN0REZ0d0I0WFZYdlQwanhLNGJIeHR6SGZrMGZqR2VOX0JHeFRLdldaTXN4b29YUmdMX1BhVDEzdVQ1bGktZHc1SVVMT1h0M1Nta1R0bUw0?oc=5"
         },
         {
-          "title": "MCX Copper: Near-term picture unclear; stay out - BusinessLine",
+          "title": "Gold price forecast: Can MCX gold reclaim ₹1.50 lakh or fall towards ₹1 lakh after US Fed meeting? Experts' views - Livemint",
+          "source": "Livemint",
+          "source_url": "https://www.livemint.com",
+          "tier": "B",
+          "published": "2026-12-08 20:21 IST",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNN25mMDczdVp5NzZVeXlnSlVUMTFXdGRUMjdGYnhENFVJWXAxdHVTNnkwTElwZzhXeUliNWphb3Q3NjdGMHVqWF9seldCak5OTWllbjl4NlJ2ekk4VEtERUxhdG5lN0pHam5JVGxhdkV0LU01czNMaVZTYnlfc2ZnUWpIVEc4cHB3NUdCNU1yR19CRjc2R3hXMFVoYTBaS0hRZE14RG1QN1pwdnQ4RElDVHprV2pOOFdBS1dwLXQzLUJNaG1sbzdldjYxSzdWN2NESE9abjN4RzlNQjc2Um1wZVlVMFNYN18yeWthS1B2WVhzS1pSMnpkNEZHT2pWdnY5bkHSAYcCQVVfeXFMT3g3UjdreWpmNEFwWWtOcGhrMjZRVVFrSENiS3VPUjNkQkx6anBGdDBrajQyaW9WMW5RS256R1NtMW0zOXNsbmJzQ3ZqeHFkV1l0cmtsX2Z1UERmMlRrZDFWdFhqSVVIaDUwdFo2YlFweEZHejFpU1Y4VnJyVXZBazZvS3lJQkx3OWRaSlcyUFlUcGhpUHF2MmQwM0ZVZ2VtTFI5blFaRUw5amZpcDlWWFZub3ZtMV83Xy1CNm95djFiRGZUUjhwT3FZc1RyNDZVZkYyOU5tbm1XT3E4YkdpWXZKSFEwX19INFVTNkJkYWxLbE9kWGZBYk1QaVhISjZGTUdEVnBkU2s?oc=5"
+        },
+        {
+          "title": "Gold Price Outlook: Why MCX Near Rs 1.28 Lakh And $3,854 On COMEX Are Make-Or-Break Levels - NDTV Profit",
+          "source": "NDTV Profit",
+          "source_url": "https://www.ndtvprofit.com",
+          "tier": "B",
+          "published": "2026-12-13 22:34 IST",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUTNKY0hpSENxSkFqMTBabWRXZWxFaFVmeGhDVFdVN0Myc2hpbFpPQXFPRFo5VFdDalRSSnRzN1RxMnBZY1ZXc09YU2NLSnNNZmxENmNjTmtkRWdvTG1iQTRTMU9DeHpBTFI1MldjODAzeWNqNFdWZEdZckFrRF80N0ZJZS1pdXREdGpkQ1k3MlhScXZzZXY1dUdRYV80bk5pTVZ4RldHUWhVeUNlT0FNOW5OQVRyYVBZTUhEbS1DWDFTQkIybDJvajU1MFTSAdQBQVVfeXFMTWVsS1FNc0o2ZU41U25NZTczYzhOemd3cnllYjZXQTZYNHA4MjZEc1FzVUhLZ3E4WVNUS0RtbGlqODczbDJzNllQLWZvak9iWGgxejhPcnZZV1AxVF9fV2tXWG54OHNWdmZiOExYeW1aVzdaY2drSHNVNG0za2F6Tm5tb095VF9WSFM2NGdaVFRHNDZHNnlSeThjbWRtcWVxMjB1ZV9xRThiYzdUaklmbTZrYWE0QVJPMU9ZNFJ2WFgycklzekd3bXpha1UxSDJrU3lPTXQ?oc=5"
+        },
+        {
+          "title": "Gold, silver prices today, 10 Dec 2026: MCX gold, silver rates in India dips after US Fed meet, hawkish 2027 dot print - Livemint",
+          "source": "Livemint",
+          "source_url": "https://www.livemint.com",
+          "tier": "B",
+          "published": "2026-12-10 09:31 IST",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObkhORE5nY3RhNWVwcjBaT2p2dFQxRTlRVi03c0o3MVVYNlJxc29kdFVkQW9KV1N1SmhNVmJ5S0RxeFdYX3lXTEktYjRJLVdoUUlFWUl3OVdETHYyaDBISHMzWkZPMzVXSVh5OGRYNUtIbGwzcUlkcUlCeDRRaWtESXZzU0RJd2hFaXNXa0pTeFNEOTc5Y2pYSzZiRWdvLUVZeVQwUTl6WS1IZWtyQ19ESFlJV1kzbUVmNDBMSEdRTV9XYXVKN3JYaWhzS0Q2aGZmU2FYTTVsWWI3Y2EtMWJ2eHV6Vi14UjRxZ2s5YXlZUmtYbkVHSVhyRXdTbXZCWGk3RlVzRXdySHjSAY4CQVVfeXFMTVE4Z182eWNqSmNsWUQwRERCWjdwRzVheVhXRWx6M2FSNEtpTGFKOUw0MFdvemxoMEdya2xWeHNNTVlaYWVkeHFxUzE1RkZLUTM2LTBUTTd5cTliUmlJbmI2QVJack9YNUZJVlpITWVRTGRHOVhwbDFsSGQybnNab19iMTJram9GZjNSQWpRdV9hRmxLM1ZxSHpFTzJ3WGotV0dVRmhscHlwc21sMDhPcTFlX24tVjNiaVpZd0tKal9zbnZUVzBUT21ta1FGdFNDQnJIUXJQMWJOQkFhV3p4Q2xnUWRZbkJPZ1lVLV9YVmtvbnZNU1BoU0I4U280S2ItTXp6YzR3THlEQ1VDclZB?oc=5"
+        },
+        {
+          "title": "Gold price prediction 2027: 10% downside or 20% rally for MCX gold rate as US Fed signals 50 bps rate hike in 2027? - Livemint",
+          "source": "Livemint",
+          "source_url": "https://www.livemint.com",
+          "tier": "B",
+          "published": "2026-12-10 14:42 IST",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNYVFLalpiT0FIVUl1cllNMVZfQmNKUi0wWk10VW9vSjFPd3ZZZ0dlczFwejM4V1JTQnhXeHJXTnZDd3QzSjBicnltVFR6R3Y0dDVVRlpkeHNMVXdSLXNLbW9Ta1NEUXFDQWthTV9iWHhKOXZzc0dON09UdnVBSmxwZ21mRnpfM1FBNThjX1l0dDRTVUZaVEo5NmpuQnB6ZmtkYjdveEZoYWF0cHU4TEtIM1FndV93RjJpU1VBZkN3azRjSmJZclI4SzRFMHFoOFMya0hhU1hhV2hDRnZiYzVfR2JqYUN0bGlfSnNRY0JvdTUtTE9sRWRwNW4zR3hqNHgtbkxZQVJ0QU81NWJRakVN0gGUAkFVX3lxTE9jeHNZRlBoUlYwa1J3M3pzWVhvYmYxWFBiWkdESzYzZ1NzUGxsQXpMeXpMOEszaklVcHRBSmVCRVdiRjFLZmlHdFZvTU5uUFhsbG16RHlSeVM0RGFZdjhlMHpWbzVBTV8tQUI4MnpHX2VFUFg4SGdzd0QzUEg4QTVrVjQzQ0RNampvTVJXOGpUQU82VVN6ZzF3eHNSUF9TeGdtc05yZlFaX0ZfLUJpTWY4RTlISGtsOVdpemk3WGV0YVBvek1Ic1dkSWoxMS1tVlVkanA2QUpvMGozeExHTzc0ejJhQmFHdE5nMzlBRUJEcXhoVFBYQm44NnF2LUh6UlBYYVdqVlhscWd2VkdCNVhseWhORA?oc=5"
+        },
+        {
+          "title": "Gold, silver prices today, 11 Dec 2026: MCX Gold rate down to ₹1.25 lakh, silver falls 3.5%: Should you buy the dip? - Livemint",
+          "source": "Livemint",
+          "source_url": "https://www.livemint.com",
+          "tier": "B",
+          "published": "2026-12-11 11:13 IST",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVEtKTFBtMUl5Y2s4LS1scTR6TWFDY0NjVmh0Unk5Q3pmUmdXWFlKNV9XbWVvb280a3dnWWxOaXVmVGlVQXU0ZFNuRk9oYUJ6OG5UcGtUQ0NOb1RuWUZYTGVOLU1RUHBiVkk5Y2RaZHlBNW82ZVFqcXc2Q2Fmd2xsRDVjSW5YOHJvdHFCUXBSQVVNcmJyTWNsSGtweTdyd3VXSTVSOXQzSjNHeklWWXNPZGswbUVxUm9WVHVzdGtLY2V3TDVmU0p6eVl5dkcwVFM4UlplNXJOWkJpQUdOcUdNYWJobGpLTWhkQUNCbE1XeW44UTZieUo5ckJVdERiR1NPYkdQakVn0gGLAkFVX3lxTE9CLVBVeUt1ZEM1ZVZWTGo4SVlWaVpiTExhc0taY29icWtvZlBVZjF5STJERTlzZk9DV1RCazhod2FUeVlIdm5lZmJvMlFDWEJWT1BOOHNIZl9JbkN1TXJ2SFV4dWxSTjJmSHVZbUlYaEFMUC1tdFZiOUktdVlSRDR6akFJRmlObGJkdGZxZXZ4XzEwZ2d1YkktcXVIX21Mb1FzdlJ1YzJYSXVMSkNxVi1TRlp6VWc0anBjTGNDMGdFdlVDS3hYVlNhYmozYVRJbERKa1QyWmYwX0V4STlNeFNkWmhhZE40cTI4SnZ0UVY4TFR0RXlXUzRFbkpoRlZnMk5rSWdHc3JGeEswNA?oc=5"
+        },
+        {
+          "title": "Gold, silver prices today, 8 December 2026: MCX gold, silver rates in India shine amid 25 bps US Fed's rate hike buzz - Livemint",
+          "source": "Livemint",
+          "source_url": "https://www.livemint.com",
+          "tier": "B",
+          "published": "2026-12-08 09:49 IST",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQa0FobjlwRXRpNmRmRHpjNEdUMFZMNUV1SWNWTE12dEFFQ20wREFFQ0NvbG9JaW96VjVxOGpvWWVfZEpueXhqMVpJeTJUQktrNXFJYkNMdzdYd01mSGlONkp4UDhueks2Ti1NaURuQVpaNWt4TWxlanpBNUZHNjdOcVJCRWV2a3hfdGZvVWtFWTV4bUlZOW00eVR2dHBUVTNiUC1ybHZ0TGt3ZXdvRUtXTzdKeW1YWnV2cHlyazhJVnZQUXpmYS1sYmNRVmRJNlFMLVRfQ1BGXzdheVdHaGFoRjQ0VTBKZVBOeENUSmhnaU85cHFrVWc5c01MUmVqN1RPUDA4TmJMbldRbW90OUVz0gGUAkFVX3lxTE1WYWhJVXZ2ZFcwdlhXeS0ycjZYVnE2M2xEdW5JYU94R2ZhTEJaUTlDcVBrNnAtQ0dJTzhKV3F0NVFubWpFUEI2VWI3NnVXVHk4Q09OcXdZUl9fWGxRTml0U2xNdkQ5eXV2M1pPRVViVkFyeUs2aWNuWVlpTm1xck1oVDhPUTB0QTd4WFRZUXlmR25WNzZVQWE4dTJFWWRoak9iUlZFUGExWXd5T09TUTRNRWcwZlowTGpuMDlPVWZscVlSRVJpRWd0bXBITWZKSTZ1Q2M2LW9udDM4aERoMXZGWV9MdUVndkhYbW5iS1NEVGpSOFFSaUsyWTVxR1BlUWQtd055aEttTFhZbVlhZG1weldQaA?oc=5"
+        },
+        {
+          "title": "MCX gold, silver prices decline for another session; what explains the fall - CNBC TV18",
+          "source": "CNBC TV18",
+          "source_url": "https://www.cnbctv18.com",
+          "tier": "B",
+          "published": "2026-12-11 12:41 IST",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPekVUY1hZOWJaODA4Zy1qRUpPb1JEX3JRdjZ4WmhyNHZYbUxmak4xRDJCeXlRYU9oTVUwaEJPRUJBLXphWWprLUVmcGJsMlFLMzR4M2RfQTlnT0FyUG1QNFFyQTlkaU11MzFDd3FkZ2RNTUpHOFFCRGk3UjZWS3B3Wkg0MWdlLU96YWluenVuNlVzanlXZ1BUemZ3cmZ5RUxmbEVhN1JEeUh5MlpYNnRCSmVzNHV2UF9CZ3RqXzMxQWRYNlNP0gHKAUFVX3lxTE1jejBtaXRyZFpVek0wcmZ3N2RTVjN4RVF0S1FjazBjU3hMVUlTNkU1ZE51aEtSUTZOZmFHV2FkeXdmNG51bmdtMEpZRV8waFdGYXFVUk9BWUdyeUlMUUY1V0wwenRucmt1aF94R0lwUlhEWDBOY1JrZFpUZzBBS2hIalRFdmxuVmV2bGNZeHVQclg0Ymd6aEEzeFR2Rm5kWWRKcnpXMmNpQ054UFhEejBzUzNfWndIQTVfSU5EQVBtdXFlZW5KQTBNLVE?oc=5"
+        },
+        {
+          "title": "Gold, silver rate today, 10 December after 25 bps Fed rate hike; Can MCX gold, silver hit ₹1 lakh on FOMC hawkish tone? - Livemint",
+          "source": "Livemint",
+          "source_url": "https://www.livemint.com",
+          "tier": "B",
+          "published": "2026-12-10 01:57 IST",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNT21ockRhQ3d4WnlmR21JVDlEdUJWTVdvLTBteTBCWE11T3kzdnBOelNZN0M5a2U2akllOE9jN2VncTVPSjRwMDhHem1Yd2hzVGItekFWX29fVHJ5ejZyRkNCcm9wWmhacXFvS2drdTREaGpHYU84VHVwYUh0VmZ3RkVXbTZuRkVmRmdKMWRqWlNieDYwUDNKb1ByelVzSEhhVHNob1BPUFFCWkdVTGV0RllGWkZfX0twT0tTWURyLUdNa0FGdjJWZnhmb05vdW9XSFhfc0lCZklZRG9ZSHJvZHVNUnRUUVJFcmJjaDBYYjV3RjdxVm9mUzJsMktXMkRwRU1RanJpUznSAY4CQVVfeXFMTV95YmpPUkd6YUVnTVh0a2VxYk53RThaM0laQ2dGMUFweXpZejlHVWhWR29mMTFpUFF2Z1ZabXZzNjhHQnF1WDVycmkwdDZ2ZmlzS0g4TG1aMXpTOTk5eWxwMjI2VWw2UXVESTNzM0VRdEtyZFJqbGJnUE0zazdFVnRWZHdKT3NOZUxKc1RzWlR4WkV1WTRNaUpyeHp5Q0FGb29objliX0lLbWRpY0oyRE44d19DSmhtV1lWX2tNdWZzakRGb0x0LXQ3MXhCVWRJd2U2SW8xM1otdl9BVzJvdUZQSF9td3Q2eXEwTUVxUVMyUXFQNWZpLXU4U29DdGpheGtQUTVRMms2dWRmYWln?oc=5"
+        },
+        {
+          "title": "MCX Natural Gas Futures: Makes a bullish breakout - BusinessLine",
           "source": "BusinessLine",
           "source_url": "https://www.thehindubusinessline.com",
           "tier": "B",
-          "published": "2026-12-09 11:10 IST",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeURYUXBLSG5KMjR2aUdmb3JEdDFfMXc4alZ6NWtXUkNOVVpIN0NJa2thOHQ5TzE3SVJPSGowMzhObndDbmxabE5xdTBKY291MXdFSjl0Zk5YVG91MDdmQ2NFLUNWdzlvSVBOc1RDNnRWUUE3dExyb2tvenVCYjg0bkctRTBraFlZOHByQWRkXzJ6bGNiNThyOG5DLS1vZC1JcE0yczl2VUdDZkZoWkh0TnNpd3VXdDY5RjJuelR3M1RhUnhnNl9yY3ZwNzZJSjd5QlFmTFVfMko5Z3JlZlpSbdIB5wFBVV95cUxNbWVVYzJXeW1ydXNBUkRHbWhWamtTaXR6Z2hiQk9VcEV3RzAtak04Uml4LXVpMW5YZHU5X0xNMW02SnZnQVI4ajVRQWlGa2p4NFpsYzhnaHdWVEE2MWVCakJSMzhURW1zS3JSdUxJVmVJQi1SeVBBMEZwdHI2MjZxdVloamprLURNYzByakVfYmNfUU5TQmV4bmtMTEN1SkRSdmZ1Z251SE5aUzZHYVZBLUFNRDRnWi0tNDY2N2FwYUwzbE5XVjFXOGxaVDZkODJQZWNBSHBhNEJlVFgxRVZ1T05HVEd3blU?oc=5"
+          "published": "2026-12-14 11:12 IST",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPV2JmOUJHYV9rUUc1SFd6U0UyLWFGOFJoV1BYUWhGU1cxMDJzWHNxbUhGVDQtUmVpeWRJTy12YzFNVm9xelNtV2hEeTNUWXd0QzBCWnR1NW9GaVN1Qk03QmNHbHlIa3lraFVDQXdMMjZHVXh1SVJwOENiOVBFVEdoV2tBZ25NWWRLc2toelZjeVpmV3Y1Q2U3UjdPN3FITF9tcEJZSzFmdm53MDVaTndnbmlRTmtPdnZra3B6RTNCWlk1czA2WXE3Tkl3MjBOVlZhZXpmYUtiNlkwSXFHWGl4QlE3cDPSAesBQVVfeXFMT2xpV1dZUnJ3VDFnN2xJd3A0TEtmQ3kxMlh4aDhaaWtBVEpqTE5DZ1ZFaEY2RXUwOFVPNkxiTkl3X1dMZDBSTlE4MGV0QXRTdnRDZVlzUmFyaS1nNXRPU0VzcHlkWlRYNmVhajZTSjI5bGdadm1fOFB4TVd6enlPSHpJMl9qRXVjQkFHeUFaMEsxMjBsNi0zcmRWdVZMMFhRbG4zd05GQVZGZnlaUUZVSXNQWlNRbE5ubmhuVHdNeWpzUmpQMkdzcGhZRzVsSEhuVE5HNXVsSDNlWEs5ZDNwbXJDcHB1XzF4MnBIVQ?oc=5"
         }
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=534091&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=534091&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": []
@@ -1535,11 +1627,11 @@
       "name": "Garden Reach Shipbuilders",
       "price": {
         "status": "ok",
-        "close": 2223.0,
-        "day_change_pct": -1.0,
-        "week_change_pct": 1.74,
-        "volume": 277537,
-        "as_of": "2026-12-11"
+        "close": 2195.0,
+        "day_change_pct": -1.26,
+        "week_change_pct": -1.35,
+        "volume": 216084,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
@@ -1549,11 +1641,19 @@
           "tier": "B",
           "published": "2026-12-11 16:32 IST",
           "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQUHF0X2tLRHFNWEcxRUpIdVNDc004c3hwM2Q5VWs2aWZ5cHAtVU03a1V6Vk1xWnBDaXZSZGdQcVQ0SDZaMHQzLXVMMG9GZjUtZDJSbkZ4bWM4RnE5YkdnUlB6NE9VUHN4LVhiUEJPSlNrVHM2WHJ4dGs2TzB2eVo5V2xGWlhWMEllNzdIRUxBa01NMkFWT01IN3ZPMlpmSWJYblA1WGhSR0tIR25BaVA1Z3oyMVBXRHVqYmRRTWgxNXlKZk11dUtmR2QzZnZwZ2pwUFZqNW9yUXc1SHlsWnFzYW1PUzU3V0toaHZzenlPNU11TGZFblpwRDJaZ2M4cmZWVHI0RHktTXpmMktyMmFYNjF5YWJXOFBJ?oc=5"
+        },
+        {
+          "title": "Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains - Livemint",
+          "source": "Livemint",
+          "source_url": "https://www.livemint.com",
+          "tier": "B",
+          "published": "2026-12-12 14:01 IST",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOSFJHRk53N09PSHcwY3pDWkQtZVpZOUpuQ1BjU09jZ1YxelNFUWMzVWdpSFRDWkRjNkZsTG9FenRnTURVOVZLWDc4SlpISGlwRGFER1pQSUtyVy1aR0lDZUU1QkVRWHp3Zm9OT25sMThhMjk2bm93ZTZDckNuajZlMGxwOHRXS0ZWeV9GWFhBb0VDN3YzSXhhNHEyYzJWWGF4ZTVvWkJ0SVE1T2NtQ0xFUk40U3dZekMwZ1FPcjNoNjVFekZUSjhtYzJfdUJ5cnR3UGV3YUdvOUYtbzdwNGJiNnhmTjFCZjYxSWdBNUs4OU1vVHFncW1qYlNUcEZJei1DdEtEUVhueEVZU2w10gGSAkFVX3lxTE1fMlJyV1MzNGY3WUJWSFJTVVlzYnpFUktUT3o4OWRGQkMzM0IzeDdxQU5xM3JheGloS1ZWQlRseWhlRVBfOU91YmNSM1VfV1NpOHp5RHdVNmxDanZ4UmFJcFVoRmtUTHNNTlc4b2F6TV8yajNqdk1LLXVqd3BDYzNSdmFzNU1KV0RySzNyalhnM3d1cVdmejBLZHpRUktOZmZGLTctdGpqSzdYdzZLUENHMzZuQzZ3b0VaZHNGMm03NmxTS0NnUHZXTlo3NEFwRURZZ0RFTndsYmRZWDROcDJKX3A5WGpIWGNwWkk1TTU4bjZrWXBfVHFOSzZOM2pIOElQOVlXSndqU0ZwTHIxc2k1d1E?oc=5"
         }
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=542011&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=542011&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": []
@@ -1564,11 +1664,11 @@
       "name": "Bharat Electronics",
       "price": {
         "status": "ok",
-        "close": 421.0,
-        "day_change_pct": 0.41,
-        "week_change_pct": -0.11,
-        "volume": 8425618,
-        "as_of": "2026-12-11"
+        "close": 424.2,
+        "day_change_pct": 0.76,
+        "week_change_pct": 0.0,
+        "volume": 9265341,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
@@ -1580,12 +1680,12 @@
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWGg1QlVXOVJiQzR5VG9ubWpGRFdKdTVMQmttamlsRi04T3lDTXh3SDJlc0JFMkE3V0JCRDh0UFRMYV80M0RVakVBekNmdEZncWdvcFhrSFQtZFBpclAteEhIaEt0bExrUmhOakdlZEdnYTR3TS03VzJhLTJlTVY4NDBfZlhTMkRjY25jbXVEOVhMZFNPMWdldXYtTnBmbTJiY2FQWVMxdWZybzFPRlJYaWdFYmdlT2lEYl8wWjNPeHJHRjljdWNFU0o0YWZpT2UzQTJPZHdoY05Vd9IB3wFBVV95cUxPT0g5ZW1CcEZQVjEwRmZ4b2VaUGp5UmlsYVg0VW1vUVV0VGFkWFZEVnBxZXdBbmhvSzQyZlFhWmZHUFBMdnROcVQxNUluS0o2NkhRZVFyd192SDdFbUp4UWpvY3AzaUQ1OWtXdnBYQW9wWGJ6eVVIYnRDNGhKNF9jWmY4ZTc4V00xX0FNMXBaTGhlN1hsRE5WUlV6bG9zZ2RJT1ZLcXVBTTdkcWpSNjA1MHJBcHZZOGVFX2RkWDE2VDQ2dTdFdEpMNmtEeVlSMWpNZVprZDJpanZMeGdzVjBj?oc=5"
         },
         {
-          "title": "Defence stocks to buy: Nomura picks HAL, BEL and GE Vernova T&D; sees up to 43% gains | Check targets, rationale - Livemint",
-          "source": "Livemint",
-          "source_url": "https://www.livemint.com",
+          "title": "HAL, BEL, MDL among world’s top 100 arms producers despite slip in rankings - The Hindu",
+          "source": "The Hindu",
+          "source_url": "https://www.thehindu.com",
           "tier": "B",
-          "published": "2026-12-09 14:23 IST",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRG90NGpMcGs4VTItd2s1SFRRM2VJNVctcWZlMHJvNTNHdG1HUG9nN19hWUtUbXVjd3pSY1hkUGk5LTZpRm1HcUpOdFFmRVdSbUFxZTZtTG4xdDZ6cDRuUWwyXy0tSzcwM3BsbXl1SWZwOFN0Q25rOFVKRjVhM2RyTFoxWWxiWjl3Tnc2RHRrNVZaQ2dBSzJCQnlIb2tUSTJxNmJCLThIbDRpWWtWSkFfclZPaTFhWmNhUVFXWVc3VVBfVlNjWUhIazlqUmpVSldacjlHWW9kalZmSjBRSHhwU1NKMWVlbXoySnVrZW0zN1BGWUlQS3laY2pKSVJtUTF5aVFpZFl5SUFkSk3SAZACQVVfeXFMT29FREk2dS1ULWticHpUTmE1N0JBSmhPaGYyTDNfTFA3NU5ZUnNmYXlpTC02RV9scFZSdmhlbzNnejN6T2taMVZVOWVhbFlIY3g2eEpDbmJKTkdONnFEaENJdDN4LVlRdEJiMXR4M0lhTFE4TnFLZmY5MmJXVURva0VQak5xUzF0dFNPbTZMVzRzdk1zTm5nT2k5WmxTMVVvMTg1cnlnMktBTnp3dXRUNkhmcVFvS0lwMmk3Q0JTN1AxU3VWX0c0WXl6YXJaVFgtZFZ0Y0c3VFNidnhrTUVEOFlBMmdSM3BlZmRIM2dxSkR2Z05SVDk3dGVmQWx4TWg5cjFHaHBFRTlsMkhTcTdLZm0?oc=5"
+          "published": "2026-12-07 20:45 IST",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZHlRTFBIb1RLaDByTFdBd1MweDExemkyTjNhQnVlc3ltUkU4N0Nmc1JVaV9icW5ncjZBaV9qT3l4VkVVU0o3UWdZSHhTcDR2S3FKZmdIbzNuNXg5Q1NQN1d6bjJ6d2xYM0k2Q3lWYTUteTdrdHRSMC1vbE83ZjNoRE9nUlhPR1dNVERBMVFoSEQzYTNBVlluR0wzQUZJdHQzOGduaTI4T0tEX05hYmJVOENDMU1TSnNZVjJ6dEdzMmxwc1dvZEt5RVZpWdIB0gFBVV95cUxOaWVDTkZKR1NqczhmS0c0NEFsNFRYa2sxcVl4YXFPQ2pDQkEwZ1ptcjZ1OUNzS3VFVjdCMGVuYUxhN0xGQWliWGY1V2hYd0d3cGhlVzFCNkxnVElzcW53OXlzTEtuUFhSY2tTaG00TUJvTlRxNGZaQVMya180dEFrMHM0bTMxcVhRT3ltd2F4SFdGc04tYnBPQk96OWcyUEYzTXBLM0JzZFpkTkh4SEl1ekVaQmVQdW5nU2tRTHk4ZVBVd21HbjBJYmlVd1RuTWRMaXc?oc=5"
         },
         {
           "title": "Defence Stocks To Buy: HAL, BEL To Mazagon Dock Top Picks By Antique Stock Broking - NDTV Profit",
@@ -1596,22 +1696,6 @@
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdFJuY1ZYV0JVRDgxX2NSRnNoNlBKdXh4cGpVMWRzX2poOXctblZadWVNLWZNNkJDejU3LURkX29icWVOeTEtdGpLaG41ZjkwX2pEcDRyU19JMzh3QkxvQVRjV0M4Z0h4UEhoUlpPdmdvZGozdU45NTA0Z3hQV2h4Wkg2aGZHMi1wSVVxTTBfc3BWYkdPSnlMejVoVjFvNVluY0RUbURBV3JHZDA0bTkyYXVZaWlNQ0hPSDN4TWMzUVJrQdIBygFBVV95cUxPVVRvQkhXQVZtUzIxQmV2Rm1GQjU2TnZPMFh1X2t0Y0k2ZEw2U2xOWG5HTFE2NGN5YUtZbXB2dnJ4ZnJ0LW82UHBEd0VaV2xodlREbWtubWlCVzNRUmItZTBBQWdWdjdSRlpDRF8tVlVrRGgxdzBtcUtRZnlHRHZueldtRzAzYS12TVpVZ3pHYmVnc2lyX1NkaHZ1M2xyNWlRTnBNWkpTR1Q4U21XeEFrekd5czd6a0pJVU5jMGttWEZ3VXh1RTdTN1ln?oc=5"
         },
         {
-          "title": "HAL, BEL, MDL among world’s top 100 arms producers despite slip in rankings - The Hindu",
-          "source": "The Hindu",
-          "source_url": "https://www.thehindu.com",
-          "tier": "B",
-          "published": "2026-12-07 20:45 IST",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZHlRTFBIb1RLaDByTFdBd1MweDExemkyTjNhQnVlc3ltUkU4N0Nmc1JVaV9icW5ncjZBaV9qT3l4VkVVU0o3UWdZSHhTcDR2S3FKZmdIbzNuNXg5Q1NQN1d6bjJ6d2xYM0k2Q3lWYTUteTdrdHRSMC1vbE83ZjNoRE9nUlhPR1dNVERBMVFoSEQzYTNBVlluR0wzQUZJdHQzOGduaTI4T0tEX05hYmJVOENDMU1TSnNZVjJ6dEdzMmxwc1dvZEt5RVZpWdIB0gFBVV95cUxOaWVDTkZKR1NqczhmS0c0NEFsNFRYa2sxcVl4YXFPQ2pDQkEwZ1ptcjZ1OUNzS3VFVjdCMGVuYUxhN0xGQWliWGY1V2hYd0d3cGhlVzFCNkxnVElzcW53OXlzTEtuUFhSY2tTaG00TUJvTlRxNGZaQVMya180dEFrMHM0bTMxcVhRT3ltd2F4SFdGc04tYnBPQk96OWcyUEYzTXBLM0JzZFpkTkh4SEl1ekVaQmVQdW5nU2tRTHk4ZVBVd21HbjBJYmlVd1RuTWRMaXc?oc=5"
-        },
-        {
-          "title": "Bharat Electronics secures defence orders worth ₹755 crore since November 13 - CNBC TV18",
-          "source": "CNBC TV18",
-          "source_url": "https://www.cnbctv18.com",
-          "tier": "B",
-          "published": "2026-12-10 15:29 IST",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbDhxZkRPSWlVdjR6VVdJYVo2VUY4aE9YbWVwcU9ZeFBFcDExZnNSZktyMVA1WDNzTGkwVWdwZG9yNEUtOVBlZy1BZkZ0Q2U1QXMxUUY4MWhEejJ3R05USURQYkFPaUVrMDV2NDB4OXlQNEQ0U1cxY2ctNTBpQnB4ajMxdGltMUw0bDZxUDRla3RWN0RMaWJ0cUFId0FCZVJJeGRaaHJnVXZsdVJ2SEtQaGgzalNYMy1BSVNFbmdKY1ZuYVpYb1E5encydUtoVjNfcmNlMmJETHhud9IB3wFBVV95cUxQbm1nZ0FmMl90cWhmUWdCNTJVYzNoMm0zbnhyZWlDU2hfMTlsOGo4czZpUTBFRV9BOV9aT0x1RWh2X2l0T1ZGM3I0YW5TN3c4YTA3UTQ0Q21BYkhtcGRkWmh2VzYxUGxjd0VodHlCalAwM3loWXRjcjJrb2c5VnpZdENjcWxITFFyLVN6YmpOV085OWo5eWFHeDk5bFNvNVJ6NG9IY1NtdW1ZaXNjMGtmVm9ZblMteURpQ0xmQTVZeTdQbFFST1B0WUllQm52a3NNV2FRSlBCSzIwYWJxb2g0?oc=5"
-        },
-        {
           "title": "Stock to buy today: Bharat Electronics (₹409) - BusinessLine",
           "source": "BusinessLine",
           "source_url": "https://www.thehindubusinessline.com",
@@ -1620,44 +1704,20 @@
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMDBnczFuRHF5clY4YkVQVmVSQ0dUbjdRYzR4NmxqS05SbURnY3ZvZVVRdGtySVozM1NTSkNLTlhxVlkxbldwbjRxdlVBM1FBSmVOZGQxX1lQaGRjNGJSdUdnLWxZVXlRd1RjUjFEVlBoOEN5cXBTYUhkTUVpaTFrWjNMMnh6T0dFUVZwRUdiQ3pCSm9QNFl1YzBoMkZyajhRLTcxRV80TXhKMzR5bWd0eXNhRzl0aUJNd3BCSHdMd2pvdm5h0gHLAUFVX3lxTE1Ta09yS3U1QzYwQVJuRU82TW5CQ3lub2lqMVM2SF9oZXc5OVVyZkJTdmxCNENRWlM1ZjlsRVV0Z0dVa0cwTG5PU3c4dWktamJUNU5CT1VCbkEzNFY1VTkzdjF3V2hVR3NlcENLOWZFZlFxTFpsRHNkdW9rektSdUdSaW1OX3V3c1FVRVNaZXdVVW5adllNSm83cks5TWVNc1V5TUN5Yk1BamVHVVJDSkdzdTBUUlZIWnlZVkdJNHhCY2xyWUJNXzdjQ2dF?oc=5"
         },
         {
-          "title": "Why Bharat Electronics Share Price is Falling - Equitymaster",
-          "source": "Equitymaster",
-          "source_url": "https://www.equitymaster.com",
+          "title": "Stock Picks Today: BEL, Data Patterns, Titan, Dixon Tech, Paytm And More On Brokerages' Radar - NDTV Profit",
+          "source": "NDTV Profit",
+          "source_url": "https://www.ndtvprofit.com",
           "tier": "B",
-          "published": "2026-12-08 14:48 IST",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLTZnU1QtWHRtb0FJQWNjUTd5UjFSUmlrNG5wQmtWdGp0SWRsWW84V0FYUUg3YTQzbF9kZ3ptS014VURoNjBPNU9oU2h3TVRPYUhBZHduNTl3V1ZGcVY2RkxMeWlPZ1NiSk4xZXBwc0tGSnczd2ZHckgzdlNKbUNRSWsyWkIwWUhPX1NDRUs4UVN3bGVRV0I0RTRuQ0ZzWlNfc3RaVXFkdGNUeVZTamtCaE9CZXRnUQ?oc=5"
+          "published": "2026-12-11 06:49 IST",
+          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQWS1Ea1A0ZnhEMkgtVTlpM2stNVNqUmNhZTlYQzcyV01LcFpCeFdmY2QtNlRmX3ppaDZjaVQwSW1nR3FjMTF5ZXpkX2NORk1QWFNoSG1CMlVMdDhYUTdiZVZRN25oVVl3b1NibUxaOEhOcWp3Vko2dXdtTVo4MVFsZmtfYUEwRDlvUHlwWTNzNUxmWjdfeUEwRnl3VmVkU1ByNWp4YUtUQjRzRWl4cGsyUHFzVE1sa2N5QmVQREZScFo2NlZmcHBUSHM2S3dHUkh3YmJ2NWRTZUE2MnBESnRxaXNuSmNHTzlKbEwtdWV6cHBIUVpXYlFkbVhOcTA3MlBaUFZmb3ZyYTduNXljQk1QYUgzaFItWTB0UElTOEp6c9IBpwJBVV95cUxNbVV0ZHgzS0VuaW5NOW5KUmVJSm9UeWdXdjFjMnF2Y1RhREoyQXJDZzFKd0k5bGNWbjRhR2Z1LWo5SVFydWZjOXNkY0ppMlg5NVAxTTlVeEVZdzZkOTlCZUJac3d3RU5oVmxPdlJ5eGI0VF9wcDZTa0dEX0gxTjN1TEtFSkdRd05udVlDeEJyWWJCZUE2NHQwRmcteERocmwtRGhSTEJMNHNITjN5NHpiLTVCTVBnOHRSVHhYdGVCRVBUMF9UQ216dkdlRENBX1pMOG1DaUNIS3JnMEJGY1VkV0sxTVBxa3V5UFVKQTZzT3l3SW0tZnNicjBjTFVCNFBwbGMxazZvdExTSEtOWjQzYVZ6d0hocDZmcGZKUmsxb3VLM0RBRmVv?oc=5"
         },
         {
-          "title": "Defence stocks to buy: HAL, BEL, Mazagon Dock, Astra Microwave - Antique Broking lists 4 shares for up to 42% returns - Livemint",
-          "source": "Livemint",
-          "source_url": "https://www.livemint.com",
+          "title": "GE Vernova T&D, Adani Power, BEL: Motilal Oswal's Top 10 Fastest Wealth Creators Over Five Years; Full List Inside - NDTV Profit",
+          "source": "NDTV Profit",
+          "source_url": "https://www.ndtvprofit.com",
           "tier": "B",
-          "published": "2026-12-11 14:52 IST",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxObmhmZTlONmNTZGRsNWNiWVhyNmRhdGl4N2dVbmwyUG1nRXEtT2xlaW53SHJfSGVwUE51UmtKakFxNjdhYnRsUUpPc3lWQnJDRjJrem9yUU11Q2JIb05WNmRWS1VoU3gzemhucFVYZ3BZbWtrbTlMN1BDSHJjczZuUEZDdHdfa1pIN0cxWUNTeVA0dE56Qjh2WURPeGpPdm5sa2wxSk9OakpvcHZwZ1pTYXh4S19aVnl5VkVGZnB1R3FRNDdIMGhHUTZtMDZ0Zm5Nc0o1TEIzYnNoZ1BkaEk5dko1ZVEyRnZWTEdnWXFyMGlQdENlamg4ODJOb2Z1aXRkS0xoNV9zd1ZuTUQw0gGSAkFVX3lxTE9RQU1xbTc4Y183SDFsSUxEaFFWYXdoZlc4eUxpb25wRWRtZm5WNERYeEVRa1V4TXhpZG81WXplbmpTVlluRUR2eDU1eUFoS0VkbnM5clM5M0NPUmJXMVFmbGdhVHVZQXRNVXRZdm1UU2oySEpOOEJwREtXOHpRV2htclZHZjJwaWdGSkVldVFlMjdlM1JKV3FLLUxZLXdyUHNScXI1U1J2UG1YN2ZtU0J0TllBWmpQeDBfNVB5aTBZM1hsaHVLaGgzV0lrak5hYVZPcDR4dDJ5M2lqSG5RRy1odkM2Z1J0YkR0MHhibkJYZERlYXlwWEVzUEVQU2hvNlJOaTZZODk0azhEVHdSTERGOWc?oc=5"
-        },
-        {
-          "title": "Bharat Electronics shares lead Nifty 50 losses on Tuesday - Here is the key trigger why - CNBC TV18",
-          "source": "CNBC TV18",
-          "source_url": "https://www.cnbctv18.com",
-          "tier": "B",
-          "published": "2026-12-08 10:29 IST",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNelJyZEg2V2hZOVpVeXZoTTRQUzRkNWY3QXZYZlBmcUxyb3VNblNaVWlrUzJqdTBvR0liaDhxbnhEN2l4YnBjLU1lTjR3cUpsaXlFbklzMld4QVZfaHg2bDljMU1LMjRha3pLb3AyMlEtOEpxVTZja0VBaHBDLVYzZFFlT1hvOV9BZHpMeEsyNG9nMmJFcWoySnBlWTdFWjlnTU93S3BEZXMxTGg1WnJoU1R1V3BFZkNIRl9qS18wNVBELTZnUGhDdDF0Z9IB0AFBVV95cUxNTnV6eWI4aVRKSm5tQWlnTDN3SmFqWVB5SUpDNmRSZ0k3UWJkQnlLZFBnTTNFQTR6NE14VDVnc0cwSjlYd3V3OXVHYnBKUEhUQ2lSdjdIVjI1SkFoX180NTBuY05YZEdNNno3RUJOVkVYU3d3NVN5YjFYb3VZRGRKSWdyUUUzQjVSOTdtdDk1RVZQU3BZYWZuRWpMYlZuVmJEUVNObzFkU1JTNjQwVW9OV2dVOGRTSloxVnFrekwyOHJjNm13TmpRdzZ2Y2dwb09j?oc=5"
-        },
-        {
-          "title": "HAL, BEL, Mazagon Dock among world's top 100 arms producers: Check stocks' outlook and price targets - Livemint",
-          "source": "Livemint",
-          "source_url": "https://www.livemint.com",
-          "tier": "B",
-          "published": "2026-12-08 13:15 IST",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTS1BTGxmTzBadnlTNWYyTW41ZHhlbDFldjAtcy1tTU5fczJOeTFoVDg3OVlUbkdCUHBwOU44Znp0RWpNM0ZQLU5Pa1hEQW5vV0U3ZmZ2dGNyQlJZVFk0YzM0MGtKZlJERlItWFVNYUpadm1LYW13TzN0NEFUamRLT1RjTV9CdEpEX3l4LVJHWmQ2cE1HLU5VOFU0bzhOM3NkWUQ4bjVnWGNrbVEyMUx6Q1FXdHAzbzJpUVNZanJtd1g0WTgwSVNrbFRLWlRjRnJzUUttazdOQjNmM09oZ0lUZXJRNXJMWVdxaVJ2aGJlZUpfTDVOY2NVN9IB_gFBVV95cUxOcXhmSzlwZE55bGxIYjdTc2tvZGVFRWVza3MzTDdvaTdZMWc4anQ2aHJmMWxJVFVrOGg5azFOYkJIQ2oyakJweFFHaXAxT1R6TUJ6aThEM3pzeS1CV0ZKYUxRejVsOWxTMGxid2UzOHA4bGN5RU5UaENvX3JpMEk2UjUwVElxaHpBeDBmM3FzM3VfeGNfQ09rcFl5Nl9GV2V6WGE4ZmFoOFVzY3NSTGdkSGpDMVhzVVFRVkpfVVdHdVdwUHV3cjJRLTlnbGZtYWI3R1BYZjMzQWotOWZ5T2NEWS1nQXFLdFRNYk04T0Q0VWdGejdrTWtjQUplQjk5UQ?oc=5"
-        },
-        {
-          "title": "RVNL, BEL sign MoU to collaborate on railway electronics, power systems and AI projects - CNBC TV18",
-          "source": "CNBC TV18",
-          "source_url": "https://www.cnbctv18.com",
-          "tier": "B",
-          "published": "2026-12-10 14:11 IST",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR3F1UUxHSXNPREdGUDZPM2ljM0h3VXROT1RCYjR3UDQ4c0ZRN1VsOF9ZSEh2NXhNdUhwbkhnVUNVMVR3TnI2X1FTVmFVQ3Q1cU9lQzlyRThqMXFtRm1BZTZNLTFvdnRqWm9kUVh1VFpfbEFnVS1PcE5udVVWemhOV0s4MURna2JCYXZWQjVwXzBPRjZjb2N6VUtyOFpyWTJGNGpJSkZPMHJfOXlGYVNsZDY5eGVhN0h5eDlRUDQzcjdQNWZNR1oydEQzWGpuNFRweDFIM9IB2gFBVV95cUxNVGdWUE5sVjhSOTdUNDBFUEw5ek5sVWNnRzhEMGVFd3pVSnpiTUotVDkzUWExbnBtdVh6UlM5R1ZpMlc3TGJZLUliUUVSQi1mdEV2UTl3UVdpbGd5c3ZZUF93NDYtSm96YWJZM1Bqc1pUWjdjUkFIMWpMWXFrVksxLU9wcHczWUIxODRoaEdVME51VHhralRieklrYndMa0VLYUtOOTFkaDR5Y1FnNmI5Y3ZlbHN1LVAybjJVQXA5UHF0TTRzZmlCYzlSN0J5TTB4MkFFQ25TbTFRUQ?oc=5"
+          "published": "2026-12-14 07:59 IST",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOYW52eXZiX2xCWDJ1ZnB0aGY1c3BXb3ZIVFZwdTlDWmJwTnZmYzdkZ0hOU0FlbjhZTGJ0WGxnRmJjbDJuZnQ2U2t0amFIT0VGMTB0Ql9aemNjUnR3UDlzTEFtZzNwVE9abU5QTVhZaFVQa2lrUjd4cll2eWJFWlJNUGpqQnQ2SEM2YTk1UGNPNHZJZ3NXbzNMNkR3UGJLLWVZbkNjVF92LVBzeW9NNHhwNHdLQWptcmJnN2VsYWpVU0VJMGRIVzJCWDlJOXgwMkFvSGJOdFFscTJHTU5LcnNIaGQ2YWxqWTg0dnNBaUlOLVZhQmlyTnhyY2pMRHJvaXM5enhrcGc2b1dnX2YzMHlZ?oc=5"
         },
         {
           "title": "RVNL signs MoU with BEL to explore opportunities in rail electronics, power systems and AI - ET Infra",
@@ -1668,17 +1728,33 @@
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYkJyYnZYU0FaSkotdEgtcUo2UG9IREhCcVRhYVg5eGRQRHh6TTgzRWNqeGdvNWhtek1XeEpXbk4xbk9tZlRnQ0NsakVMUFRKR3BjTlJLdTN4c1ZVWW8yeS15OF91b1JLMmFFR3hJRjRaZnJyQkVIdTZLTXZBX21NMzYxaHVBRGk1SS1oQzVoVzF1SEt5R0tqQ2JCenVkZFkwdGZuWDFwVTdxZXJFZ19aak9veHZpcUxJYXBxcVA4SjFXS3F0YUtpOF9YVDdfNmY2WlQyQm0zYjhQaFNCMVNtcmVUZWNwalM3SEU2dtIB8gFBVV95cUxPUkhOWVI0WjZBSnlYWE9yOTQ4c0RVUGlBY1JrZmZ2SWg4clFYaTRycUlSMGFlNTdCRWlYdkNRSzJyT0preFo4NzVITzlGWmRJVldIZlVKanZhaEtSNXozSlJrY2VvQmtDaHhQNmtkNl9HYmNNbms1QVNELTFYblgwcWZKSEozYmpXc3BTdGRqYmtTMEJuNGhlSkpJR21VTDFyc0pqWDZKeTZrZ3ltNWJFM1dfanFxYjhhWENzcEdIVVRGT2JuTmNNYk5fQ0FKVnNNdDJlTzI1OUJwcTBxRklmdG42bUhjMTU5bFRuX1FIS0VFZw?oc=5"
         },
         {
-          "title": "Stock Picks Today: BEL, Data Patterns, Titan, Dixon Tech, Paytm And More On Brokerages' Radar - NDTV Profit",
-          "source": "NDTV Profit",
-          "source_url": "https://www.ndtvprofit.com",
+          "title": "HAL, BEL and Mazagon Dock make it to world's top 100 arms makers - ET Manufacturing",
+          "source": "ET Manufacturing",
+          "source_url": "https://manufacturing.economictimes.indiatimes.com",
           "tier": "B",
-          "published": "2026-12-11 06:49 IST",
-          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQWS1Ea1A0ZnhEMkgtVTlpM2stNVNqUmNhZTlYQzcyV01LcFpCeFdmY2QtNlRmX3ppaDZjaVQwSW1nR3FjMTF5ZXpkX2NORk1QWFNoSG1CMlVMdDhYUTdiZVZRN25oVVl3b1NibUxaOEhOcWp3Vko2dXdtTVo4MVFsZmtfYUEwRDlvUHlwWTNzNUxmWjdfeUEwRnl3VmVkU1ByNWp4YUtUQjRzRWl4cGsyUHFzVE1sa2N5QmVQREZScFo2NlZmcHBUSHM2S3dHUkh3YmJ2NWRTZUE2MnBESnRxaXNuSmNHTzlKbEwtdWV6cHBIUVpXYlFkbVhOcTA3MlBaUFZmb3ZyYTduNXljQk1QYUgzaFItWTB0UElTOEp6c9IBpwJBVV95cUxNbVV0ZHgzS0VuaW5NOW5KUmVJSm9UeWdXdjFjMnF2Y1RhREoyQXJDZzFKd0k5bGNWbjRhR2Z1LWo5SVFydWZjOXNkY0ppMlg5NVAxTTlVeEVZdzZkOTlCZUJac3d3RU5oVmxPdlJ5eGI0VF9wcDZTa0dEX0gxTjN1TEtFSkdRd05udVlDeEJyWWJCZUE2NHQwRmcteERocmwtRGhSTEJMNHNITjN5NHpiLTVCTVBnOHRSVHhYdGVCRVBUMF9UQ216dkdlRENBX1pMOG1DaUNIS3JnMEJGY1VkV0sxTVBxa3V5UFVKQTZzT3l3SW0tZnNicjBjTFVCNFBwbGMxazZvdExTSEtOWjQzYVZ6d0hocDZmcGZKUmsxb3VLM0RBRmVv?oc=5"
+          "published": "2026-12-08 20:35 IST",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZE4zZDAxSFRwUVJvY2UzVkppNGFxTGd4enNPZmZkMTBoUEpSbU9xaWtLXzdZU2IwUkZmMERrNkZGSnhlWHlKaGl1MUsydU1sYTIxMkZlcmRRcGlaMUhVTEEtUWRrWjFXaWpya0l0VHZ5OTFCN0g0YXQyRGYtTWhuLW5ZV05yMGNtaFNhZGsxSS1XZWU5aENMX21ST0Y3bjdQVWVjOVNLVzJYRU5vS2JsQWZUM0hCYXl2M0JXLUg1d1JqTHJJNWsxN3VaUGgwYkx5TUliVmZWTjVmcW56TkFn0gHkAUFVX3lxTE9wM29jS1RpN3JDc1hxLVRPOXZ5NUwwcnhQY3ZMc2FsVGlXcjBxRlVZRmpHdEs1Ny1MVkVUYl9aTFVIbHA1R1d4R1lCaXRYZGNEcHFibUZHOHdEa3p4R2ZMMVdlZkdtSGlocDJCcE9GQWYyYnI1TnFWOVNfalR0MnNRLXk2ZEpXQW9yWVUwd3RMS1FzMUlMTzlTSGtIbi1ibDNwZWY3bkVEeGd6YTZmSDc3ckowQjBFRUJJeFg0SEpHalRfbVVMLUxEczBjRGlFU0NJdEpzZUVDTEE3OVMzMV9iVUZKZQ?oc=5"
+        },
+        {
+          "title": "Why Bharat Electronics Share Price is Falling - Equitymaster",
+          "source": "Equitymaster",
+          "source_url": "https://www.equitymaster.com",
+          "tier": "B",
+          "published": "2026-12-08 14:48 IST",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLTZnU1QtWHRtb0FJQWNjUTd5UjFSUmlrNG5wQmtWdGp0SWRsWW84V0FYUUg3YTQzbF9kZ3ptS014VURoNjBPNU9oU2h3TVRPYUhBZHduNTl3V1ZGcVY2RkxMeWlPZ1NiSk4xZXBwc0tGSnczd2ZHckgzdlNKbUNRSWsyWkIwWUhPX1NDRUs4UVN3bGVRV0I0RTRuQ0ZzWlNfc3RaVXFkdGNUeVZTamtCaE9CZXRnUQ?oc=5"
+        },
+        {
+          "title": "Buy Bharat Electronics; target of Rs 517: Geojit Financial Services - Moneycontrol.com",
+          "source": "Moneycontrol.com",
+          "source_url": "https://www.moneycontrol.com",
+          "tier": "B",
+          "published": "2026-12-14 13:09 IST",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSWZRTElDeDBCdHQwck42dHNSa1MxY1UzNUxoaGU3S1RDNU9QZThSV252ZXlWQjdQbjFFSC1ZM1hlOWpLdWVyYXVBOGVxdmxNQ1VMVjBSNEctbjJKenFtX3N0OGF1VVVvV19VRU56UDN0RmlkckhKNGRKOGVfZ3MteFJjZXg3Q2pyMEFUZ3pJc2hxN1lqeklBYWpDcEZ4TDF1Y1cyUm51b2I4WWlKd0J4Y25FVUxyM0UwY3hza0tSeFBXZF9sSFFORtIBzgFBVV95cUxOOVY5NlVQbXRkeHRDelBudXZZN0lfeHFHaWV2SWphMU5RZFhOb21sdmdZVkt0OTZqYmhZNU9yalU1U0lJVXRWQWFUNHZ0Q1JBTmZaZFJyYUpCc2ZWOUxrN2RSUzZqaFJ0SUZaYlBZYU92MkpsMVpsN0hIV09vZm5OYUs3TWdzX0FsUjRkbE90cE5XV2hqV3RYUVBBU3dZcFlQMXJWUmZsNF81RV9pOTRWNTgtS29CZFVMRlRrN1pXUnBvTVc5ZlFTUVlFcEs1Zw?oc=5"
         }
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=500049&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=500049&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": [
@@ -1696,11 +1772,11 @@
       "name": "Computer Age Management Services",
       "price": {
         "status": "ok",
-        "close": 728.2,
-        "day_change_pct": -0.86,
-        "week_change_pct": 0.3,
-        "volume": 1132866,
-        "as_of": "2026-12-11"
+        "close": 759.75,
+        "day_change_pct": 4.33,
+        "week_change_pct": 5.23,
+        "volume": 4924348,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
@@ -1710,19 +1786,11 @@
           "tier": "B",
           "published": "2026-12-10 07:00 IST",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZEMxS01DaWY2NVJ4ZjlHSmpuQ00yUHhVVUlIOWFTVEhENVZmODlSbk8wQzFpMFhPMVdMSk13TlBvYjFqSWxfYjNHTlVNRmtZWExiYzZlaFhvLXVLdFRzUXR2TV9VVmVmTHpobmZrclRPWkNGd09JNGhxbUR6aUNyRjVsUDc0QXRUNDctWklac1FWZUFmRHZvVk92MlFTeS14R1hCN0lRYThNY3dLMjRyOHhR0gG4AUFVX3lxTFBBX1FsN0JpRjF4akpmODNaalhOQk1SU0daNzVEbmZzTDZPNmZfVE10eERoME1JYjVoZ2xwTzM5LXhFeVZZaG1rdjJzRVVfUzdfTkpZRXkyLVRNYUVRdVk3N1M1bVIxY1R1bG1fS2xrWjd3MDVLXzlzNHVyQ3hlSllnMUlyaHFwdjZ5S0llLV85aTZESmQ0czFYT3VIZGNxak44VUZJYnlKYTcwVm1CRnF3djlxMUdTUVc?oc=5"
-        },
-        {
-          "title": "Computer Age Management Services - Positive Breakout: These 7 stocks close above their 200 DMA - The Economic Times",
-          "source": "The Economic Times",
-          "source_url": "https://m.economictimes.com",
-          "tier": "B",
-          "published": "2026-12-07 09:45 IST",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPakJPN1NGMzNrNGtjY05IcVNQUmJxdVBGcDBITTFKTmQ3aC1UN2VWa2JjdlcxZGxyeWxTdURpR2w2UUJSWi01NU5uSFp3SkQwVU5nQmFGcW9aMWxSYkE0Nzh4UDdHMHhKcnZ5Ml9YOTRPYjB1b0VXbW9MUDY5REdyaGpCSEFJUTl4RHQ3OHNXOGxIU3B0cXJadXUyWTRZU1NwbzB2Zllvc2Q4UmpmM1I5UU1aWUJGcjJWUm14QVo5dFNnNUJfNjZidlZpWUR3N2VOdl9McDJJU0daRmZkQ1N3WnNadGJDTUpKWTlObE9QVWpSUEpScWc?oc=5"
         }
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=543232&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=543232&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": [
@@ -1758,11 +1826,11 @@
       "name": "AU Small Finance Bank",
       "price": {
         "status": "ok",
-        "close": 955.1,
-        "day_change_pct": 0.43,
-        "week_change_pct": -1.33,
-        "volume": 1479796,
-        "as_of": "2026-12-11"
+        "close": 970.4,
+        "day_change_pct": 1.6,
+        "week_change_pct": 1.19,
+        "volume": 2487180,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
@@ -1774,36 +1842,20 @@
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTnZVM0JZN2ZsWmZubzN3Y29DVUQ2eUJsTy13eGhGT091ZHJRWGRTY1FWdkZWRmhtNlFTYkdWcmtIWmRaclo5b3I3UnJPLVplNGQ5RVVsaWdDOGVLME9RRUJUYXZZVHE1RXJVSDl1ODloeC1DTDRyaHRyY2c1MFFhN0xoblhGbXYtVzdwS2xTaC1aMkF4c0R6bUZROXozOFdwems0X2ZPWHZ2UFVzV0V1TFRITFhjVjVqQ0lucDZYSHoyY2h6TGFRdWdibGdaM18xVzVrWUtvWdIB3AFBVV95cUxObjVNUG0wSFJuMzZFdVA4N3ZtQWU4MDFscnNkSnVad3ozTl9jQlA3NGtCdG5ILUxEN2tkdGRzOU51NDNaemFic0FVZ2Itbk53bDkwOWxRTkd2QjhzMzhucF9MVzl4UHJPT0g0dEZOOTZvLTlwY1FBdkQwdi1SOExXV0JGWmtoV2l5Y0MwQ3hsNzNoZ1hqTVRmZ04zUFd5YjY2d2pkU245UEp4WHk5c2w1ZFlZQ1RvdmRGNkRxaVJXOVFQVHZpT2tiRlFjdWN1ZFFPblhKNzkxNzd3RE1V?oc=5"
         },
         {
-          "title": "AIIB backs NaBFID, AU Small Finance Bank with $400 million for climate lending - climate.economictimes.indiatimes.com",
-          "source": "climate.economictimes.indiatimes.com",
-          "source_url": "https://climate.economictimes.indiatimes.com",
-          "tier": "B",
-          "published": "2026-12-07 18:23 IST",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPX1U5bktlTEZiN3VFdHZ1N2Z5TmdQWDJxNGU0QlRpcU5SSUtqS0RUS3VvdWNxNDBGbFpJakZ0ajhCRHFUTFFRR2g0ZktZSDFxUFBzcExOMEJEbTBIdkdMYmttbzFEY1RTaVhEcDc0R3ZzNjhZRUhEc3liWmMzZkttcDBxb1I0MDRNVUdsRGd5OTI1MU9Ua3J0b0xwaTRQcEdWQlJYdFJCZkptS2l6MEY4OE8yT2ZTbHUxNzZydnJmcFdHSE0zZ0k3Z1dnazNpZm91RjY1RTF5Y1ltQTBnMHZWeGRNelNJaGdqdlZjag?oc=5"
-        },
-        {
-          "title": "AU Small Finance Bank launches up to ₹6,000 crore QIP; floor price set at ₹950 - BusinessLine",
-          "source": "BusinessLine",
-          "source_url": "https://www.thehindubusinessline.com",
-          "tier": "B",
-          "published": "2026-12-07 20:02 IST",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON2xrT01fXzhVZk9jWEh2dzdrei02Nk83WnRjTlpMUlhUcmRZNFZXOGlFOTZyeWpWbXJLTW1RQUZZSllwdjRMaFBxdkcwdjhGV3lBSnE5ZWxLai1jYWlMVFZqaGJYSEFYODUyelNqRXMtbXViazhqNGlvOWNnR1l2LW9PbzRxci1Zc0oxZ0t2N3o1UFMtRExTYXAxUEJQOXh1T1FlYTJwX29tdVQ5OXBoRTE4X2szR0ZQUXBDRDB3dExqTmlUS0h5Zk12MnZmUmZ5TFFIR0ZB0gHcAUFVX3lxTE81cHFyVHZYMlBQZmVJSnBQUko2Z0Vxb2FEb01md29MMndJVlBaUHdTZDlCakszU3pLakxPX3FyZDF1WmRpaXJWcHpxeldwN0EtbXBLQlBtVmRoZXEzbTZOaEt4cG1SU0Z6ZGxyMlk0OW16cU9KNFlnbDhGbmQwOXFVVTg0WGtBcnpBYzBETThDX1JMc09BcjJJR29EM3JManN6eGh1eHFPTmVYT3F6U3J3WUdYNHNkdTdqZDFTRmxTVHF6QU9HTkJwajRYU0VrdHJJRVRSQ0FrN1I0dWM?oc=5"
-        },
-        {
-          "title": "AU Small Finance Bank raises ₹6,000 crore through QIP - CNBC TV18",
-          "source": "CNBC TV18",
-          "source_url": "https://www.cnbctv18.com",
-          "tier": "B",
-          "published": "2026-12-10 21:53 IST",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMGNXYUFCdkJ4aVVXWHNiOVU3cnZRbkM3aUw3WWg2RDh3cW5OY0VHWTIzY1JyRnRzZHA3UHFLQmVuOG1BdlRld0gxSVUtdzRUZGQ5WDBjak8yQmEyWE1KYkRHdzNJTUxJMlMyMHhsLVc1SDl6LXk2aEZPX2hZV3gxenBpMWFaT1FGU3hiaGZib09ZTXdURkVOZ0tOZXBnNGlEUzZJRmNnNWxQd9IBrwFBVV95cUxPV3E5LUZ3OXlUNUdkY0p5andvc2F6ZE1tbnQtaVVfbXkxaVNqNWkwMFF6S25JYXRVN2hzWVhtczZSc1l3WmptUHlTaE9BcktIR0dUbU8yODRQZllKdUEtbkVpLXVwdTV3cGVOdEtSY1NwM2lHNTRzSHQwYzY0T01UUkdJRmJEeVBfVHFmd256M3J4TTNwTkZ1T0pEZEZEU2ktQjVZNW5kcmRjcG1IaHZR?oc=5"
-        },
-        {
           "title": "AU Small Finance Bank Launches QIP To Raise Up To Rs 6,000 Crore: Sources - NDTV Profit",
           "source": "NDTV Profit",
           "source_url": "https://www.ndtvprofit.com",
           "tier": "B",
           "published": "2026-12-07 19:05 IST",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeFBuUzBHbzFCclZmMGMyaFJIdzNqMHBSZ2FIRVg5d2poejR0MmlReGNlMUc4akJEUFhpSmZZakNuUDNKb2pfSzJMa0pRTFVSMHk0elRTTnNEeEFnSDE3MXZianc2N1hhY0NvLVJ5SlF2ZU8wZS0zNjBGR2tZWXJYLS1nZjhpdjZnNEhXUWZtdDNlNDVrUTJ4a2wyeTh4dHRBVUNGWHNVbVY4cDZZOFB5cXRVSWlTUVnSAb8BQVVfeXFMTWpaYS1qRXZLSHRIak5lcERqazU2aHhaSkVibWZlU0c2aWYxZXhXY1VRbV90TDFQb3NLeHh2eGh0RUU0ODhiX1B2cGhlcWg1S0RzTTB1NVJlR0l6dmh4ekhFR1lubjVNckhpYy1jeUwyVzRGZXFKbGNtQl9XT1FmelZyYTdtN0NKeGx1bWluYWhUNDNZS2VENTUyTUtwZVJoNGdEaHhXMVNWVHNCTHktMjNLUnBWMEVPRkVDczBnSkE?oc=5"
+        },
+        {
+          "title": "AU Small Finance Bank opens Rs 4,000-cr QIP with upsize option, sets floor price at Rs 992.25/share - Moneycontrol.com",
+          "source": "Moneycontrol.com",
+          "source_url": "https://www.moneycontrol.com",
+          "tier": "B",
+          "published": "2026-12-07 20:12 IST",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd01sT0RHNDhDUURlODdnOHQ0TmF0ZUFCWnF6Q01hLUxuN0p0Uk9saXJwTVRtY2VYZVRXdWtvQ2k1Qml1b25aWXBrNnpkd2RucWNDdmdKM0NGS0lCRUdwMFcwTVNkVWZHdzJObllreHJuR3Nwa19MY01kUldKcWJZRWNEMjdMTnBHb1R6V1VObTZQNElRYzdmR2UwWjlwNE44Nm1GWVpXYWZhTWtzeEs3SHM5V2ZSRG50SkF1UDhTamNfOUg1QjkyZzN0ZmZmU1J6eVI4RmdNc2pxVXVrNUFyX3JmN3RTbUlXdGc3RzhnN2MxTGfSAfgBQVVfeXFMT1owMC1kVmVpMUozUFhETDFrb0pmZGw1R3FRWW1fN0tlSjgtYWczQmw0MFN4UVdFTDExaENTbW5ZalZEVTkta2NtRFBlLTU5MExsLW9LNWdGaFRCR2o0U05xdE1TaGR4Y2huUzYyellpLTl3ZzlwdzBGcVhRV3NWd1dDelgwLWl0VW5Pb25ZQzMyblZBa1BFUVdPUDBraE9lQ1V0N0tLVDRxdTQ1bURzVkVDQkE4R21wUFctTzd4OE9wZURFRUQxc3hQZzRMLUJaUUNHOWwtNTlJRmpZWVpfN1lnUFBwbkpvcWJpZmlBS0U3MmpveW53Nlc?oc=5"
         },
         {
           "title": "AU Small Finance Bank shares jump 3% after record ₹6,000-crore QIP - Business Standard",
@@ -1822,14 +1874,6 @@
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTU5rcGl3Y3BRLWkxVE91SGsyVHBVUmROUmROY1BWWTFrTGl5UktaZDNXeFdzeWxnUzBwbWctMjdYcGFkSi1ibmdkVlBRVWlXZW5oOS12NW42cDV3M0g1Wk1OZ2ZLRGZnSmdxY3lXcVZzNVZzMkFCNkV5cjNVVDhDTUVSRlVnbDFrOExNcVlNYXNFeDhKR0Q2Q2F3MmJnT24yMlN1UVpDbWhDWlh4X0QwTGl0MC1VUGFBUEQ4V3ZOQk1zYkxrbnZSYkNB0gHQAUFVX3lxTE96R2kxdE9kc0lGcmVsTW9FWWNKRG9hSEc5V1R1LU03NHg2bTh2cFF3ai0zeUc3Q3BvNWJodEQ0MktGMXJiZzdPZ2Y3NUdKN0J3TU01SFZ1dEFHWFJZc1hGSlpwZ1dBYzBPdkVaZ09VNWVpOGVibV9Za0pyQ09vbm15ZTBQVi12a3hzcnpXUWJHUEVXRWZyX3F0TjA5a1ZXYjZGVmZoR3pwaFI3d0pYRjNSRXJ4NkJVM0hzSHM3bDVrYXU3UzAyOGxXOVJZYTZfYTQ?oc=5"
         },
         {
-          "title": "AU Small Finance Bank raises $100 million from AIIB to finance small solar, EV projects - BusinessLine",
-          "source": "BusinessLine",
-          "source_url": "https://www.thehindubusinessline.com",
-          "tier": "B",
-          "published": "2026-12-07 15:55 IST",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQm5WYzgxQkNKUmlMRFdKcmpiVmhTbVpNYlk2Nlo2WkdiYVZwSUE2eWVzdmMxRHFTdWNKN3FEMExTZTVxaXcxNzhCSHNrWkYtdHFGa3Uydkp4dXBZVVFDREQwVldlbVJVVkUzYzRCeTJrM01YSnJCb0owem84RHlqRlpoMDFBd2cwV3RCcmJDbk81eERSclRwY3c5M2VjZ29YbzBUajcwMUc4dng1OEZzUzlIemcwdUJnWUdqeDkxRlo2QUd2ZlZyR3hBVm9uZGllRXVyNmE5N3pCcl9YLVhJbEhYY3hSdEJyS3cwbDZRdUZLUdIB-AFBVV95cUxPZ043Q2Y3Rkh0ZXJFZENuR0N0VENnOTlxYVFNTU1XdXBiT1liSGgxd2k3Y3M5OUJCQ0lpTmhFVmlnMjBid3phcUdWYmFRQzZaNjNwTkVIQlo0S1RpYUdWVHB2Z3FiM2pQblZsZDBmNDBwZDh6ZWRRN3o0NThiUzdaWjRLMzRqWHFtOElNQlE1YW9LOERRSXNXYmJyaHNhSDgxdDNYUkd2blhfOVZrWEsxTGtKRlNGOFhqRVdrZllOQnNwOVhUMXZPdmVjcHZCT2ZJUkVGZDRsN1RaR05tai1ZWGxRRHE1Q0lnV0tNSkY4LXo5V2FpYWExOQ?oc=5"
-        },
-        {
           "title": "NaBFID, AU Small Finance Bank get $400 mn from AIIB for climate projects - Business Standard",
           "source": "Business Standard",
           "source_url": "https://www.business-standard.com",
@@ -1846,33 +1890,17 @@
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUWVKQzNyMTUwb3JJMk9iNklOdTR4LXRFbFU3eC1TdDc0YldudmE0c3JWM21XQmVWb21RSEh2NW1nR21Dajl4R3dKaFdTcU02SnY2dHVMc3pQcGdqNXdsRnEyel9LQUNoVTFZWFBGYlZoUFpFTEFzVXNMSlhuUG9FWXdud1N4ZDNfS0E3ejhCc1dYVVZHVlVrQWU4NExRMkIxYWxlYkxpdTRiUWFJdEpZLVdycVRyajFrUnY3a1drZjZvNWptZ2pWd1ByRVNtV0NSRkZpY041TktVOV9jZXZISnhsZ9IB6gFBVV95cUxNQjd5OE4tbHQ0VVBoQjdvX2hpYzVEbUN1MVd2NFNySWpoRHZobWhGN3dLd1VPNk9waHR3U3ZMVWJ5Ty14cTJtNEJlU1VwWmZ3LTZTcmpxM3czcDNVRFNNVU14alBhODJTay1scHhvQlFmTlJFTGdGTjZZQTBraUg4N3pSR0NzY0tYeWJVWTh3WktHZmlVRDVfVnVOQU8yRURiei1tc21yTXlydENDeUxRanlVWDZic2ZtVmxGMmhZMklGT25aVldpVUo5Q0NkRVVkdmREblJKWWNIMnI2Yy05ZlYzTF9PeU9heXc?oc=5"
         },
         {
-          "title": "CNBC-TV18 Newsbreak Confirmed: AU Small Finance Bank opens ₹4,000 cr QIP, may upsize issue to ₹6,000 cr - CNBC TV18",
-          "source": "CNBC TV18",
-          "source_url": "https://www.cnbctv18.com",
+          "title": "AU Small Finance Bank raises $100 million from AIIB to finance small solar, EV projects - BusinessLine",
+          "source": "BusinessLine",
+          "source_url": "https://www.thehindubusinessline.com",
           "tier": "B",
-          "published": "2026-12-07 16:22 IST",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTW5saWFlYVBDaG5jRnlkTjFEb3dwajN3NXFmcEVYV2dUTDEyQ1RoTmc0TnNmMFJ5RVZzem4yWEVXenNydGxhWXBlb3picTFtY01OemZfMEpNUE5taG5wY21VZnFkdHozdWlxZEJKU3lyejVaOHByaDFGWVlzNUVvTnUwNVZCd25ldHR2eWZEOUluNGlibVlQRjkwZGRnSkxZbWVEc0NjVjhqbWdhS1pnRlNzdXJzWVnSAbwBQVVfeXFMTzVxSkp2U1FodlBObkktRl85ZmZsYXUzanQ4c3JxX3lfVmdmWjRBWDl0aTJ3SGxiSmNxdVU5MTNzMzhZajhBaTBFQW1yRFNmQ0dqSVo1cC1ldEx4R1lRb1d4Vl9KMzE4QjFjTGpFSDk4MzBSS2xWWWwzbW11YXZ3WDllVTE2VlNVZGh1bDVHSEZXZTNNS3gzRnRQdmdBUlM1X3hYUzBwVlV2eVNMUHFWcWN1S1FZbzNvTUNDd0I?oc=5"
-        },
-        {
-          "title": "AU Small Finance Bank opens Rs 4,000-cr QIP with upsize option, sets floor price at Rs 992.25/share - Moneycontrol.com",
-          "source": "Moneycontrol.com",
-          "source_url": "https://www.moneycontrol.com",
-          "tier": "B",
-          "published": "2026-12-07 20:12 IST",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd01sT0RHNDhDUURlODdnOHQ0TmF0ZUFCWnF6Q01hLUxuN0p0Uk9saXJwTVRtY2VYZVRXdWtvQ2k1Qml1b25aWXBrNnpkd2RucWNDdmdKM0NGS0lCRUdwMFcwTVNkVWZHdzJObllreHJuR3Nwa19MY01kUldKcWJZRWNEMjdMTnBHb1R6V1VObTZQNElRYzdmR2UwWjlwNE44Nm1GWVpXYWZhTWtzeEs3SHM5V2ZSRG50SkF1UDhTamNfOUg1QjkyZzN0ZmZmU1J6eVI4RmdNc2pxVXVrNUFyX3JmN3RTbUlXdGc3RzhnN2MxTGfSAfgBQVVfeXFMT1owMC1kVmVpMUozUFhETDFrb0pmZGw1R3FRWW1fN0tlSjgtYWczQmw0MFN4UVdFTDExaENTbW5ZalZEVTkta2NtRFBlLTU5MExsLW9LNWdGaFRCR2o0U05xdE1TaGR4Y2huUzYyellpLTl3ZzlwdzBGcVhRV3NWd1dDelgwLWl0VW5Pb25ZQzMyblZBa1BFUVdPUDBraE9lQ1V0N0tLVDRxdTQ1bURzVkVDQkE4R21wUFctTzd4OE9wZURFRUQxc3hQZzRMLUJaUUNHOWwtNTlJRmpZWVpfN1lnUFBwbkpvcWJpZmlBS0U3MmpveW53Nlc?oc=5"
-        },
-        {
-          "title": "AU Small Finance Bank plans to raise Rs 6,000 crore via QIP - The Economic Times",
-          "source": "The Economic Times",
-          "source_url": "https://m.economictimes.com",
-          "tier": "B",
-          "published": "2026-12-08 07:46 IST",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOem85cnV1NWZIYlhleG5fTUpZaVFFMkNKZ0I2WVpMS0JVLUsyRXRESWNKeTV6QzJONGo3SEVWc29KcmRYaEZCZmlld2RiQzZqRE05NERic0pyNTE3T0VVeHRKU0Q3eE9RaEpXNkNlbjdmYVdOSW9QbWlQcmFVajQxeUx0U01WUjFuOXVqUXQ2NHhVejJKMTZYWk9NdE54WFdEUEIzbENOd3BnTjQ4T0tQcGNnaVZNcE5RbVFJMXJUMUc5ZXpnNENTd0FsYUzSAdIBQVVfeXFMUFA1blVlUjBEeEE5Wmh3Nk9OT01xeUxUZ3BqUzljMmZpcnBaa1AzNFVqWXVLQVNYdk9HWUdIMUtzd0ZFcFdERlRiZmdNRkh4NFZjbkNvRzQ2cHV3NXdpX1d0aVRVQUVhWWVieS1PRkYtZ3pTZ3Bjd3I3emZhVURJelAwNEUzMGxNbUltQk1Rd2x1S21lV3JIT2d0UWRkSmRvZWRUckJ0b1FkMVhRV2M0QVlNVWMxVlhpMHJQQVAxMVF3ZnhMVmgycHRCdFpwMnB3bUxB?oc=5"
+          "published": "2026-12-07 15:55 IST",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQm5WYzgxQkNKUmlMRFdKcmpiVmhTbVpNYlk2Nlo2WkdiYVZwSUE2eWVzdmMxRHFTdWNKN3FEMExTZTVxaXcxNzhCSHNrWkYtdHFGa3Uydkp4dXBZVVFDREQwVldlbVJVVkUzYzRCeTJrM01YSnJCb0owem84RHlqRlpoMDFBd2cwV3RCcmJDbk81eERSclRwY3c5M2VjZ29YbzBUajcwMUc4dng1OEZzUzlIemcwdUJnWUdqeDkxRlo2QUd2ZlZyR3hBVm9uZGllRXVyNmE5N3pCcl9YLVhJbEhYY3hSdEJyS3cwbDZRdUZLUdIB-AFBVV95cUxPZ043Q2Y3Rkh0ZXJFZENuR0N0VENnOTlxYVFNTU1XdXBiT1liSGgxd2k3Y3M5OUJCQ0lpTmhFVmlnMjBid3phcUdWYmFRQzZaNjNwTkVIQlo0S1RpYUdWVHB2Z3FiM2pQblZsZDBmNDBwZDh6ZWRRN3o0NThiUzdaWjRLMzRqWHFtOElNQlE1YW9LOERRSXNXYmJyaHNhSDgxdDNYUkd2blhfOVZrWEsxTGtKRlNGOFhqRVdrZllOQnNwOVhUMXZPdmVjcHZCT2ZJUkVGZDRsN1RaR05tai1ZWGxRRHE1Q0lnV0tNSkY4LXo5V2FpYWExOQ?oc=5"
         }
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=540611&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=540611&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": [
@@ -1914,11 +1942,11 @@
       "name": "Lumax Industries",
       "price": {
         "status": "ok",
-        "close": 5412.0,
-        "day_change_pct": 0.83,
-        "week_change_pct": -1.1,
-        "volume": 3031,
-        "as_of": "2026-12-11"
+        "close": 5387.5,
+        "day_change_pct": -0.45,
+        "week_change_pct": -2.49,
+        "volume": 4872,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
@@ -1932,7 +1960,7 @@
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=517206&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=517206&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": []
@@ -1943,16 +1971,16 @@
       "name": "RACL Geartech",
       "price": {
         "status": "ok",
-        "close": 1877.2,
-        "day_change_pct": -2.59,
-        "week_change_pct": 11.66,
-        "volume": 32224,
-        "as_of": "2026-12-11"
+        "close": 1974.6,
+        "day_change_pct": 5.19,
+        "week_change_pct": 12.58,
+        "volume": 53284,
+        "as_of": "2026-12-14"
       },
       "news": [],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=520073&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=520073&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": []
@@ -1963,11 +1991,11 @@
       "name": "Vishnu Chemicals",
       "price": {
         "status": "ok",
-        "close": 554.8,
-        "day_change_pct": 1.22,
-        "week_change_pct": 7.51,
-        "volume": 30612,
-        "as_of": "2026-12-11"
+        "close": 541.55,
+        "day_change_pct": -2.39,
+        "week_change_pct": 3.29,
+        "volume": 23236,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
@@ -1981,10 +2009,17 @@
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=516072&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=516072&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
-      "nse_filings": []
+      "nse_filings": [
+        {
+          "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+          "detail": "Vishnu Chemicals Limited has informed the Exchange about Schedule of meet",
+          "date": "2026-12-13",
+          "attachment": "https://nsearchives.nseindia.in/corporate/VISHNU_13122026183200_Investor_Meeting_Intimation_16th17th_Dec_2026_Signed.pdf"
+        }
+      ]
     },
     "JAYNECOIND": {
       "nse": "JAYNECOIND",
@@ -1992,11 +2027,11 @@
       "name": "Jayaswal Neco Industries",
       "price": {
         "status": "ok",
-        "close": 95.59,
-        "day_change_pct": -1.57,
-        "week_change_pct": 7.12,
-        "volume": 1424370,
-        "as_of": "2026-12-11"
+        "close": 96.35,
+        "day_change_pct": 0.8,
+        "week_change_pct": 3.6,
+        "volume": 1975182,
+        "as_of": "2026-12-14"
       },
       "news": [
         {
@@ -2010,7 +2045,7 @@
       ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=500330&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=500330&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": []
@@ -2021,16 +2056,25 @@
       "name": "Shivalik Bimetal Controls",
       "price": {
         "status": "ok",
-        "close": 255.55,
-        "day_change_pct": -5.6,
-        "week_change_pct": -8.85,
-        "volume": 107565,
-        "as_of": "2026-12-11"
+        "close": 256.3,
+        "day_change_pct": 0.29,
+        "week_change_pct": -11.62,
+        "volume": 42837,
+        "as_of": "2026-12-14"
       },
-      "news": [],
+      "news": [
+        {
+          "title": "RBI should weigh cooperative principles before licensing more urban banks - Business Standard",
+          "source": "Business Standard",
+          "source_url": "https://www.business-standard.com",
+          "tier": "B",
+          "published": "2026-12-13 22:29 IST",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSXFLZUE3TllRbzZVYnNKRmpyYWtsc3NKMHRua3Jpc0JRWGNRZW1sNllscDVWeXhBY2JEeUhKTWx0eDRBanA1czBOaFBySXMzT0Y0NHhsNlhwODlQb0FKRVBxYUhWbXdXR1J4cmc0a1dfOVRHNlZ6T2N3UlJBU2x0bzV4aXRqWFBSVDRBWG05bTZOT2M5cERoNUxVbV8zY09qX1VfYjlEZTV2cGhvTFY4NW42OWRZUEMwSnNELVdyS2dsWS03TmdQRWJhbG4wMGtNTnZCWDEtLVZTVknSAeABQVVfeXFMTmJVRzRVdnhvdkREakw0R1Fkd3ZIejk5MGhtMzdwWm9sdExjUENteHQ2VTJ2Tm5lcUZ1NlZFRkJPby1nQnczSGZYaWFISnFEbnJWVnFKVEx4TjBsYWkwZm92Q0phMmF1d1J2Y2d5R2FPbzNtc0dIOXVpSnEtQnFSQ2x1RERiT01wbmE3Rm4tcGhza3M5NTlWTnVSWXpweEVjU3pMZ2gybmZBMmZLVXNwa2VnRGFMR180TThobTBkSnNDREo3TzNyNURKMksyN0FYNVhzeDlWQl84MGxnajVRMzY?oc=5"
+        }
+      ],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=513097&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=513097&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": [
@@ -2048,16 +2092,16 @@
       "name": "Aarti Pharmalabs",
       "price": {
         "status": "ok",
-        "close": 1184.8,
-        "day_change_pct": 1.7,
-        "week_change_pct": 13.38,
-        "volume": 669899,
-        "as_of": "2026-12-11"
+        "close": 1220.0,
+        "day_change_pct": 2.97,
+        "week_change_pct": 12.13,
+        "volume": 623019,
+        "as_of": "2026-12-14"
       },
       "news": [],
       "bse_filings": [
         {
-          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261206&strScrip=543748&strSearch=P&strToDate=20261213&strType=C"
+          "error": "403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnGetData/w?strCat=-1&strPrevDate=20261207&strScrip=543748&strSearch=P&strToDate=20261214&strType=C"
         }
       ],
       "nse_filings": []
